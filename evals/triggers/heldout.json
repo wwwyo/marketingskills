@@ -897,6 +897,14 @@
       "kind": "none",
       "expect": [],
       "prompt": "Walk me through completing the square for x squared plus 6x plus 2 equals zero."
+    },
+    {
+      "id": "marketing-mode-1",
+      "kind": "indirect",
+      "expect": [
+        "marketing-mode"
+      ],
+      "prompt": "I have a small SaaS and some budget to grow it, but I have no idea which marketing work matters most right now. Can you look at my numbers and tell me what to do first?"
     }
   ]
 }

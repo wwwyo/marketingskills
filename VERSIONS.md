@@ -34,6 +34,7 @@ Current versions of all skills. Agents can compare against local versions to che
 | marketing-council | 1.0.3 | 2026-11-09 |
 | marketing-ideas | 2.0.5 | 2026-11-09 |
 | marketing-loops | 1.8.4 | 2026-11-09 |
+| marketing-mode | 1.0.0 | 2026-11-28 |
 | marketing-plan | 1.2.5 | 2026-11-09 |
 | marketing-psychology | 2.0.3 | 2026-11-09 |
 | offers | 1.0.6 | 2026-11-09 |
@@ -59,6 +60,11 @@ Current versions of all skills. Agents can compare against local versions to che
 | video | 2.4.3 | 2026-11-09 |
 
 ## Recent Changes
+
+### 2.15.0 (2026-11-28)
+
+- **marketing-mode** (new, 1.0.0): an entry skill for marketing work when the right skill is not obvious yet. It pins the goal to a number, loads the product context, reads first-party data before advising (the `mcp-marketing` server when connected, otherwise the tool registry), routes to one skill, and keeps posting, sending, and spending behind the user's go-ahead.
+- **Plugin**: the Claude Code plugin manifest declares the `mcp-marketing` MCP server (GA4, Search Console, Bing Webmaster, keyword planner, and Buffer through one portal).
 
 ### 2.14.13 (2026-11-19)
 

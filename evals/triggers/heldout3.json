@@ -900,6 +900,14 @@
       "kind": "none",
       "expect": [],
       "prompt": "Should I knit a scarf with wool or cotton for a friend who lives in a cold, rainy climate? I already own 300 grams of each, and she wants something warm that doesn't stretch out quickly."
+    },
+    {
+      "id": "marketing-mode-1",
+      "kind": "indirect",
+      "expect": [
+        "marketing-mode"
+      ],
+      "prompt": "I'm a solo founder and marketing feels like a hundred things at once. What should I focus on this week to get more paying users?"
     }
   ]
 }

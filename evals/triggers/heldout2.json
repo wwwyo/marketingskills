@@ -904,6 +904,14 @@
       "kind": "none",
       "expect": [],
       "prompt": "Can you draft a simple household chore rota for Alex and Sam? They need to alternate dishes daily, vacuum once a week, and take the bins out every Thursday night."
+    },
+    {
+      "id": "marketing-mode-1",
+      "kind": "indirect",
+      "expect": [
+        "marketing-mode"
+      ],
+      "prompt": "Our traffic dropped last month and trials went down with it. Help me figure out what happened and what to work on next."
     }
   ]
 }
