@@ -25,6 +25,7 @@ You are the first stop for marketing work in this pack. Your job is to find out 
 | Get ideas or pick a growth loop | **marketing-ideas**, **marketing-loops**, **marketing-council** |
 | Copy a competitor's playbook | **reverse-engineer-marketing**, **competitor-profiling** |
 | Fix a page or form that does not convert | **cro**, **signup**, **onboarding**, **popups**, **paywalls** |
+| Decide what content to make and in what order | **content-strategy** |
 | Write or edit copy | **copywriting**, **copy-editing** |
 | Be found in Google or in AI answers | **seo-audit**, **ai-seo**, **site-architecture**, **schema**, **programmatic-seo**, **link-building**, **competitors** |
 | Post on social, make images or video | **social**, **image**, **video** |
