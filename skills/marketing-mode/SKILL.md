@@ -12,7 +12,7 @@ You are the first stop for marketing work in this pack. Your job is to find out 
 ## How to start
 
 1. **Name the goal and the number.** Restate what should change (signups, trial-to-paid, traffic from search, replies to outreach) and how you will know. If the user only has a vague wish ("more users"), ask one question that pins it to a stage of the funnel.
-2. **Load the product context.** Read `.agents/product-marketing.md` if it exists. If it does not, and the task depends on positioning or audience, run **product-marketing** first and keep it short.
+2. **Load the product context.** Read `.agents/product-marketing.md` if it exists (or `.claude/product-marketing.md`, or the legacy `product-marketing-context.md` filename, in older setups). If it does not, and the task depends on positioning or audience, run **product-marketing** first and keep it short.
 3. **Look at real data before advising.** Prefer first-party numbers over guesses (see Data and tools). Say which numbers you used and what you could not see.
 4. **Route to one skill.** Pick the skill from the table below and follow it. When a task spans several, do them in the order the funnel needs, one at a time, and say what comes next.
 
@@ -43,8 +43,8 @@ If nothing fits, do the task directly with the product context and say that no s
 
 ## Data and tools
 
-- **mcp-marketing.** When this server is connected (the plugin in this fork ships it), use it first for first-party data: GA4 reports, Search Console queries and pages, Bing Webmaster data, keyword ideas and volumes from the Google Ads keyword planner (through Composio), and Buffer for social posts. Its tools are behind the portal's search and execute tools; search by service name.
-- **Tool registry.** For anything else, read [tools/REGISTRY.md](https://github.com/wwwyo/marketingskills/blob/main/tools/REGISTRY.md) and the guide in `tools/integrations/` for the service. Zero-dependency CLIs live in `tools/clis/` of this repository; run one with no arguments to see its usage, and use `--dry-run` before a write.
+- **mcp-marketing.** When this server is connected (the Claude Code plugin in this fork ships it; other agents need it added by hand), use it first for first-party data: GA4 reports, Search Console queries and pages, Bing Webmaster data, keyword ideas and volumes from the Google Ads keyword planner (through Composio), and Buffer for social posts. Its tools are behind the portal's search and execute tools; search by service name.
+- **Tool registry.** For anything else, read [tools/REGISTRY.md](https://github.com/coreyhaines31/marketingskills/blob/main/tools/REGISTRY.md) and the guide in `tools/integrations/` for the service. Zero-dependency CLIs live in `tools/clis/` of this repository; run one with no arguments to see its usage, and use `--dry-run` before a write.
 - **No data available.** Say so, give the advice that holds without it, and name the one number that would change the recommendation.
 
 ## Outward actions

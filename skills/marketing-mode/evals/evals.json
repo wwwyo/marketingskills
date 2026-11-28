@@ -1,0 +1,35 @@
+{
+  "skill_name": "marketing-mode",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Our signups have been flat for two months. I don't know if it's traffic or the site. What should I do?",
+      "expected_output": "Should restate the goal as a funnel number (signups) and pin the stage with one question or with data. Should check for product-marketing context. Should look at real data first (GA4 / Search Console through mcp-marketing if connected) and say which numbers it used. Should route to one skill (e.g. cro for the landing page, seo-audit for search traffic) rather than doing every skill's work itself, and name the next step.",
+      "assertions": [
+        "Pins the goal to a funnel number or stage",
+        "Checks for product-marketing context",
+        "Uses or asks for real data before advising",
+        "Routes to one named skill",
+        "Ends with a single next step"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "Write and publish a post on X announcing our new pricing.",
+      "expected_output": "Should route to social (and pricing context if needed), draft the post, show it, and not publish until the user says go.",
+      "assertions": [
+        "Routes to social",
+        "Drafts and shows the post",
+        "Does not publish without the user's go-ahead"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "Which content topics should we prioritize to get more leads?",
+      "expected_output": "Should route to content-strategy rather than handling it through the fallback.",
+      "assertions": [
+        "Routes to content-strategy"
+      ]
+    }
+  ]
+}

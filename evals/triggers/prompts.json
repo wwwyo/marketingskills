@@ -1346,6 +1346,14 @@
       "kind": "none",
       "expect": [],
       "prompt": "Refactor this Python function to use a dictionary instead of a long if/elif chain."
+    },
+    {
+      "id": "marketing-mode-1",
+      "kind": "indirect",
+      "expect": [
+        "marketing-mode"
+      ],
+      "prompt": "We launched three months ago and signups are flat. I don't know if the problem is traffic, the landing page, or onboarding. Where should I even start?"
     }
   ]
 }

@@ -905,6 +905,14 @@
       "kind": "none",
       "expect": [],
       "prompt": "My apartment has a sunny south-facing window and a dim hallway. I bought a rosemary plant and a fern. Which plant should get the window, and is putting the rosemary in the hallway likely to work?"
+    },
+    {
+      "id": "marketing-mode-1",
+      "kind": "indirect",
+      "expect": [
+        "marketing-mode"
+      ],
+      "prompt": "Growth has stalled and I can't tell whether to fix the site, post more, or try ads. Point me at the right thing to do."
     }
   ]
 }
