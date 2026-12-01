@@ -912,6 +912,14 @@
         "marketing-mode"
       ],
       "prompt": "Our traffic dropped last month and trials went down with it. Help me figure out what happened and what to work on next."
+    },
+    {
+      "id": "demand-research-1",
+      "kind": "indirect",
+      "expect": [
+        "demand-research"
+      ],
+      "prompt": "Give me a shortlist of tool ideas for the Japanese market based on what people actually search for, with monthly volumes."
     }
   ]
 }
