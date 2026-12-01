@@ -22,6 +22,7 @@ Current versions of all skills. Agents can compare against local versions to che
 | copywriting | 2.3.5 | 2026-11-09 |
 | cro | 2.0.6 | 2026-11-09 |
 | customer-research | 2.0.8 | 2026-11-09 |
+| demand-research | 1.0.0 | 2026-12-01 |
 | directory-submissions | 2.1.7 | 2026-11-09 |
 | emails | 2.1.7 | 2026-11-09 |
 | events | 1.0.3 | 2026-11-09 |
@@ -34,7 +35,7 @@ Current versions of all skills. Agents can compare against local versions to che
 | marketing-council | 1.0.3 | 2026-11-09 |
 | marketing-ideas | 2.0.5 | 2026-11-09 |
 | marketing-loops | 1.8.4 | 2026-11-09 |
-| marketing-mode | 1.0.0 | 2026-11-28 |
+| marketing-mode | 1.1.0 | 2026-12-01 |
 | marketing-plan | 1.2.5 | 2026-11-09 |
 | marketing-psychology | 2.0.3 | 2026-11-09 |
 | offers | 1.0.6 | 2026-11-09 |
@@ -60,6 +61,11 @@ Current versions of all skills. Agents can compare against local versions to che
 | video | 2.4.3 | 2026-11-09 |
 
 ## Recent Changes
+
+### 2.16.0 (2026-12-01)
+
+- **demand-research** (new, 1.0.0): find product, tool, or site ideas from searches people already make. It starts from query pattern lists kept separately for the global (English) and Japanese markets, both extendable, pulls volumes and 12-month growth from the Google Ads keyword planner (through `mcp-marketing` when connected), checks who ranks for the top candidates, and ranks them by demand, growth, weak search results, and how easy they are to build. Numbers are never estimated.
+- **marketing-mode** (1.0.0 → 1.1.0): routes "find what to build from search demand" to demand-research.
 
 ### 2.15.0 (2026-11-28)
 

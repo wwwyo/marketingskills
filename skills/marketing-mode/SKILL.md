@@ -2,7 +2,7 @@
 name: marketing-mode
 description: "Entry point for marketing work. Use when the user brings a marketing goal or problem and the right skill is not obvious yet: growing signups or traffic, launching, choosing channels, reading marketing numbers, or asking what to do next. Routes to the skill for the job, pulls real data from the connected marketing tools before advising, and keeps outward actions (posting, sending, spending) behind the user's go-ahead. For a named task, use that skill directly."
 metadata:
-  version: 1.0.0
+  version: 1.1.0
 ---
 
 # Marketing Mode
@@ -22,6 +22,7 @@ You are the first stop for marketing work in this pack. Your job is to find out 
 | --- | --- |
 | Pin down positioning, audience, or messaging | **product-marketing**, **customer-research** |
 | Plan the whole marketing effort or a go-to-market | **marketing-plan**, **launch** |
+| Find what to build from what people already search for | **demand-research** |
 | Get ideas or pick a growth loop | **marketing-ideas**, **marketing-loops**, **marketing-council** |
 | Copy a competitor's playbook | **reverse-engineer-marketing**, **competitor-profiling** |
 | Fix a page or form that does not convert | **cro**, **signup**, **onboarding**, **popups**, **paywalls** |

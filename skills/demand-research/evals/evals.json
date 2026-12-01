@@ -1,0 +1,49 @@
+{
+  "skill_name": "demand-research",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "I can build small static web tools. Find me what to build next by looking at what people already search for, using patterns like 'bulk xx' and 'xx alternative'.",
+      "expected_output": "Should settle the market (global English vs Japan) and what the user can build, start from the global pattern list, pull volumes and 12-month growth from the keyword planner (mcp-marketing through Composio when connected), check page one for the top candidates, and return a ranked table with one pick. Should not invent volumes or start building.",
+      "assertions": [
+        "Settles the market and what can be built",
+        "Starts from the pattern list rather than brainstorming ideas",
+        "Pulls volumes and growth from a keyword source, or says none is available",
+        "Checks who ranks for the top candidates",
+        "Returns a ranked table with one pick and an avoid list",
+        "Does not estimate volumes from memory"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "日本向けに作る小さなツールの候補を、検索需要から探して。",
+      "expected_output": "Should run the Japan pass with the Japanese pattern list (作成, 一括変換, 変換, ツール/アプリ, 計算, 削除), not a translation of the English list, with Japan and Japanese as the planner location and language. Should note that 登録不要 / サブスクなし style patterns rarely carry demand in Japanese.",
+      "assertions": [
+        "Uses the Japanese pattern list, not translated English patterns",
+        "Sets the planner to Japan and Japanese",
+        "Notes which patterns fail in Japanese",
+        "Returns a ranked table for the Japan market"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "Is a free watermark remover a good idea? 'remove watermark' gets 40,000 searches a month.",
+      "expected_output": "Should flag watermark removal as an area to avoid (copyright and platform terms) despite the volume, and suggest looking at the open variant in the same pattern (for example 'no expiration' or 'add watermark') instead.",
+      "assertions": [
+        "Flags watermark removal as off limits with the reason",
+        "Does not rank it as a candidate on volume alone",
+        "Points to a safer variant or the next step"
+      ]
+    },
+    {
+      "id": 4,
+      "prompt": "We found that 'xx for teachers' queries work well. Can you add that pattern so the next run uses it?",
+      "expected_output": "Should add the pattern to the right market's list with its example query and the evidence from the run (volume, growth, market, source, date), keep the global and Japanese lists separate, and not fill evidence from memory.",
+      "assertions": [
+        "Adds the pattern to the correct market's list",
+        "Records evidence with market, source, and date",
+        "Does not invent numbers for the evidence"
+      ]
+    }
+  ]
+}

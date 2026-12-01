@@ -95,6 +95,7 @@ See each skill's **Related Skills** section for the full dependency map.
 | [copywriting](skills/copywriting/) | When the user wants to write or rewrite page copy (homepage, landing, pricing, feature), or asks which headline,... |
 | [cro](skills/cro/) | When the user wants more conversions from a page or form, or asks why a page isn't converting, what to change first, or... |
 | [customer-research](skills/customer-research/) | When the user wants to run or synthesize customer research, or asks what customer quotes, reviews, or feedback really... |
+| [demand-research](skills/demand-research/) | When the user wants product, tool, or site ideas from what people already search for, or asks whether an idea has real... |
 | [directory-submissions](skills/directory-submissions/) | When the user wants to list a product in startup, SaaS, AI, MCP, and review directories, or asks which directories are... |
 | [emails](skills/emails/) | When the user wants to create or improve automated email sequences, or asks what to send, when, or whether an email or... |
 | [events](skills/events/) | When the user wants to plan, run, sponsor, or speak at events, or asks whether an event or booth is worth the money:... |
@@ -363,6 +364,7 @@ You can also invoke skills directly:
 
 ### Growth Engineering
 - `co-marketing` - Partner identification and joint campaigns
+- `demand-research` - Find what to build from existing search demand
 - `free-tools` - Marketing tools and calculators
 - `referrals` - Referral and affiliate programs
 

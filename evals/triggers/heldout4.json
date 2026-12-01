@@ -913,6 +913,14 @@
         "marketing-mode"
       ],
       "prompt": "Growth has stalled and I can't tell whether to fix the site, post more, or try ads. Point me at the right thing to do."
+    },
+    {
+      "id": "demand-research-1",
+      "kind": "indirect",
+      "expect": [
+        "demand-research"
+      ],
+      "prompt": "Should I build the no-expiration QR code generator or the bulk barcode generator first? I want the one with more real search demand and an easier first page of results."
     }
   ]
 }

@@ -908,6 +908,14 @@
         "marketing-mode"
       ],
       "prompt": "I'm a solo founder and marketing feels like a hundred things at once. What should I focus on this week to get more paying users?"
+    },
+    {
+      "id": "demand-research-1",
+      "kind": "indirect",
+      "expect": [
+        "demand-research"
+      ],
+      "prompt": "'pdf to markdown' gets about 3,600 searches a month and grew 1.7x this year. Is that enough demand to build a free converter, or is it too crowded?"
     }
   ]
 }

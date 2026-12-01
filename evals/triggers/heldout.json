@@ -905,6 +905,14 @@
         "marketing-mode"
       ],
       "prompt": "I have a small SaaS and some budget to grow it, but I have no idea which marketing work matters most right now. Can you look at my numbers and tell me what to do first?"
+    },
+    {
+      "id": "demand-research-1",
+      "kind": "indirect",
+      "expect": [
+        "demand-research"
+      ],
+      "prompt": "I make little browser tools on weekends. Instead of guessing ideas, can you find problems people are already googling and tell me which one has growing demand and weak competition?"
     }
   ]
 }

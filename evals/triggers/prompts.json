@@ -1354,6 +1354,14 @@
         "marketing-mode"
       ],
       "prompt": "We launched three months ago and signups are flat. I don't know if the problem is traffic, the landing page, or onboarding. Where should I even start?"
+    },
+    {
+      "id": "demand-research-1",
+      "kind": "indirect",
+      "expect": [
+        "demand-research"
+      ],
+      "prompt": "Before I build another side project, I want to find small tools people already search for. Check search volume and yearly growth for queries like 'bulk barcode generator' and 'word to markdown' and rank which one I should build."
     }
   ]
 }
