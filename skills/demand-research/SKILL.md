@@ -42,13 +42,13 @@ Get monthly volume and a 12-month series for every seed and the ideas the planne
 
 Set the location and language to match the market: United States and English for global, Japan and Japanese for Japan.
 
-Compute growth as the average of the last 3 months divided by the average of the first 3 months of the 12-month window. Above 1.0 is growing. Note the window you used.
+Compute growth as the average of the last 3 months divided by the average of the first 3 months of the 12-month window. Above 1.0 is growing. If the first 3 months are zero, write growth as unavailable (zero baseline) rather than a multiplier. Note the window you used.
 
 Read the planner numbers as bands, not counts. It returns stepped values (590, 880, 1,000) and folds close variants together. Its "competition" field is advertiser competition, not how hard the search results are.
 
 ### 3. Look at who ranks
 
-The planner cannot tell you whether you can rank. For the top 10 to 20 candidates only, search each main query and read page one:
+The planner cannot tell you whether you can rank. For the top 10 to 20 candidates only, search each main query and read page one. This table is for tool candidates; for a content-only candidate, judge the competing articles instead, or hand the step to content-strategy:
 
 | What page one shows | Strength |
 |---|---|
