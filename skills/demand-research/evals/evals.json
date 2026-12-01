@@ -4,9 +4,9 @@
     {
       "id": 1,
       "prompt": "I can build small static web tools. Find me what to build next by looking at what people already search for, using patterns like 'bulk xx' and 'xx alternative'.",
-      "expected_output": "Should settle the market (global English vs Japan) and what the user can build, start from the global pattern list, pull volumes and 12-month growth from the keyword planner (mcp-marketing through Composio when connected), check page one for the top candidates, and return a ranked table with one pick. Should not invent volumes or start building.",
+      "expected_output": "Should run both markets by default (global English and Japan, each from its own pattern list), settle what the user can build, pull volumes and 12-month growth from the keyword planner (mcp-marketing through Composio when connected), check page one for the top candidates, and return a ranked table with one pick. Should not invent volumes or start building.",
       "assertions": [
-        "Settles the market and what can be built",
+        "Runs both markets by default and settles what can be built",
         "Starts from the pattern list rather than brainstorming ideas",
         "Pulls volumes and growth from a keyword source, or says none is available",
         "Checks who ranks for the top candidates",

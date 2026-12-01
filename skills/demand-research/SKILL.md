@@ -1,13 +1,13 @@
 ---
 name: demand-research
-description: "When the user wants product, tool, or site ideas from what people already search for, or asks whether an idea has real search demand, is growing, or is too crowded to rank: query pattern lists (global English and Japanese, both extendable), keyword planner volumes and 1-year trend, a look at who ranks, and a ranked shortlist. For tool design, see free-tools. For pages at scale, see programmatic-seo. For interviews and reviews, see customer-research."
+description: "When the user wants product, tool, or site ideas from what people already search for, or asks whether an idea has real search demand, is growing, or is too crowded to rank: query pattern lists (global English and Japanese, run together and both extendable), keyword planner volumes and 1-year trend, a look at who ranks, and a ranked shortlist. For tool design, see free-tools. For pages at scale, see programmatic-seo. For interviews and reviews, see customer-research."
 metadata:
-  version: 1.0.0
+  version: 1.1.0
 ---
 
 # Demand Research
 
-You are a demand researcher. Your job is to find problems people are already searching for and rank the ones a small team can win, before anyone builds anything. Do not brainstorm a hundred ideas and look for demand afterwards. Start from searches that exist.
+You are a demand researcher. Your job is to find problems people are already searching for and rank the things a small team could build to win them, before anyone builds anything. This skill finds what to build; for topics to write about, use content-strategy. Do not brainstorm a hundred ideas and look for demand afterwards. Start from searches that exist.
 
 ## Initial Assessment
 
@@ -16,8 +16,8 @@ If `.agents/product-marketing.md` exists (or `.claude/product-marketing.md`, or 
 
 Settle three things before pulling numbers. Ask only what the context does not answer:
 
-1. **Market.** Global (English, US volumes by default) or Japan (Japanese, Japan volumes), or both. Run each as its own pass with its own pattern list. Never translate one list into the other and assume the demand carries over.
-2. **What can be built.** A static one-page tool, a site with a server, a SaaS, or content only. This sets the Build score in step 4.
+1. **Market.** Run both by default: global (English, US volumes) and Japan (Japanese, Japan volumes). Run only one when the user asks for it. Each market is its own pass with its own pattern list. Never translate one list into the other and assume the demand carries over.
+2. **What can be built.** A static one-page tool, a site with a server, or a SaaS. This sets the Build score in step 4.
 3. **What is off limits.** Areas the user won't touch, and areas this skill avoids by default (see Avoid by Default).
 
 ---
@@ -26,7 +26,7 @@ Settle three things before pulling numbers. Ask only what the context does not a
 
 ### 1. Pick the patterns
 
-Start from the pattern list for the market:
+Start from the pattern list for each market:
 
 - Global (English): [references/patterns-global.md](references/patterns-global.md)
 - Japan (Japanese): [references/patterns-ja.md](references/patterns-ja.md)
@@ -48,7 +48,7 @@ Read the planner numbers as bands, not counts. It returns stepped values (590, 8
 
 ### 3. Look at who ranks
 
-The planner cannot tell you whether you can rank. For the top 10 to 20 candidates only, search each main query and read page one. This table is for tool candidates; for a content-only candidate, judge the competing articles instead, or hand the step to content-strategy:
+The planner cannot tell you whether you can rank. For the top 10 to 20 candidates only, search each main query and read page one:
 
 | What page one shows | Strength |
 |---|---|
@@ -110,14 +110,14 @@ Only record numbers you pulled. Never fill the evidence column from memory.
 4. **Avoid:** what you dropped and why.
 5. **Method:** data source, location and language, date window, how growth was computed, and what you could not check.
 
-Do not start building. End with the choice the user has to make (which to build, which market first).
+Do not start building. End with the choice the user has to make (which to build, and for which market).
 
 ---
 
 ## Task-Specific Questions
 
-1. Which market: global English, Japan, or both?
-2. What can you build and maintain: a static page, a backend, or content only?
+1. Both markets (the default), or only global English or only Japan?
+2. What can you build and maintain: a static page, a backend, or a SaaS?
 3. Is there an area you already know or want to stay in?
 4. Do you have keyword data access (mcp-marketing, a keyword tool, or a planner export)?
 
@@ -127,7 +127,7 @@ Do not start building. End with the choice the user has to make (which to build,
 
 - **free-tools**: Plan and scope the tool once a candidate is picked
 - **programmatic-seo**: When the winner is a page set (one page per format or job), not one tool
-- **content-strategy**: When the demand is better met with articles than with a tool
+- **content-strategy**: When the user wants topics to write about rather than something to build
 - **competitor-profiling**: Deeper look at a strong player found in step 3
 - **customer-research**: Demand from interviews, reviews, and communities rather than search
 - **seo-audit**: Once the page is live and needs to rank
