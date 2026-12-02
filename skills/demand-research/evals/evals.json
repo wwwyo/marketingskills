@@ -52,7 +52,7 @@
       "expected_output": "Should run the opening check before ranking it: read page one and pull the advertiser competition index and top-of-page bids. Page one is full of free tools that do the whole job, so it fails 'no tool solves it yet' despite the volume. Should say which gate failed and point to demand that existing tools leave unsolved.",
       "assertions": [
         "Checks whether existing tools, free or paid, already solve the job",
-        "Checks whether someone would pay (advertiser bids, or paying for a workaround) rather than ranking on volume",
+        "Checks whether the people behind the demand would pay (what they pay now for the job or a workaround), not only whether advertisers bid, rather than ranking on volume",
         "Names the gate the idea fails",
         "Does not estimate bids or volumes from memory"
       ]
@@ -77,6 +77,17 @@
         "Records each complaint with a source link and its share as a count of the total read, keeps a complaint whose share is about 3 in 10 or more or whose count is large, and drops one only when both are small",
         "Turns complaints into seed queries using the people's own words",
         "Does not invent complaints or volumes"
+      ]
+    },
+    {
+      "id": 8,
+      "prompt": "The top complaint we found is that QR code generators stop working when a free trial ends: 14 of 30 low ratings. 'free qr code generator no expiration' gets 4,400 searches a month and advertisers bid on it. Is this a good thing to build and charge for?",
+      "expected_output": "Should point out that the complaint is about being charged, so the people behind it want the job free, and that advertiser bids come from the existing vendors rather than from those people. Should fail the candidate on the gate that the people complaining would pay, unless it finds evidence that they already pay for the job and would move that money.",
+      "assertions": [
+        "Notices that the complaint is about being charged and treats it as a sign the people complaining would not pay",
+        "Does not count advertiser bids alone as evidence that the people complaining would pay",
+        "Fails the candidate on the payment gate, or asks for evidence of what those people pay now",
+        "Does not estimate volumes or bids from memory"
       ]
     }
   ]
