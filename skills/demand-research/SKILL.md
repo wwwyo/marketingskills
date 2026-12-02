@@ -45,7 +45,7 @@ Then turn each kept complaint into seed queries. Use the words people used in th
 - Global (English): [references/patterns-global.md](references/patterns-global.md)
 - Japan (Japanese): [references/patterns-ja.md](references/patterns-ja.md)
 
-Each pattern is a query shape with a slot, such as `bulk xx` or `〇〇 一括変換`. Fill the slot with the job from a complaint to make seed queries: a few per complaint and pattern, 20 to 50 in all, so a thin result means thin demand rather than too few seeds. If no complaints turn up in the user's area, say so, and fill the slots with nouns from the area instead, 20 to 50 per pattern, knowing that most of these will fail gate 1. If the user brings a new pattern, run it in the same pass and add it to the list when it earns a place (see Growing the lists).
+Each pattern is a query shape with a slot, such as `bulk xx` or `〇〇 一括変換`. Fill the slot with the job from a complaint to make seed queries: a few per complaint and pattern, 20 to 50 in all, so a thin result means thin demand rather than too few seeds. If no complaints turn up in the user's area, say so, and fill the slots with nouns from the area instead, 20 to 50 per pattern, knowing that most of these will fail gate 1. Mark these candidates unvalidated: write "none found" in their Complaint column, and do not make one the pick until a complaint backs it. If the user brings a new pattern, run it in the same pass and add it to the list when it earns a place (see Growing the lists).
 
 ### 2. Pull the numbers
 
