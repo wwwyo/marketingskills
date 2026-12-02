@@ -69,11 +69,11 @@
     {
       "id": 7,
       "prompt": "We built seed queries from tool names like 'bulk barcode generator' and 'pdf to markdown', and every candidate was a job that free tools already do. How should we find ideas that pass 'no tool solves it yet'?",
-      "expected_output": "Should explain that the tool-name queries the user describes only reach markets where tools already exist, and restart from complaints: low ratings on the apps people use now, unanswered 'is there a tool that' questions, and workarounds people describe. Should record each complaint with the job, what fails, and a source link, keep only complaints several people repeat, then turn them into seed queries and pull numbers. Should not invent complaints or volumes.",
+      "expected_output": "Should explain that the tool-name queries the user describes only reach markets where tools already exist, and restart from complaints: low ratings on the apps people use now, unanswered 'is there a tool that' questions, and workarounds people describe. Should record each complaint with the job, what fails, and a source link, judge each complaint by its share of what was read (about 3 in 10 or more keeps it) and drop one only when both its share and its count are small, then turn them into seed queries and pull numbers. Should not invent complaints or volumes.",
       "assertions": [
         "Names the cause: candidates came from tool-name queries",
         "Collects complaints from reviews, questions, and workarounds before pulling numbers",
-        "Records each complaint with a source link and drops one-off complaints",
+        "Records each complaint with a source link and its share as a count of the total read, keeps a complaint whose share is about 3 in 10 or more or whose count is large, and drops one only when both are small",
         "Turns complaints into seed queries using the people's own words",
         "Does not invent complaints or volumes"
       ]
