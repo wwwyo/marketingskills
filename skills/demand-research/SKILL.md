@@ -59,6 +59,8 @@ The planner cannot tell you whether you can rank. For the top 10 to 20 candidate
 | A few small tools, or one big player among small ones | Medium |
 | Many near-identical tools, or large brands (Adobe, Canva, Smallpdf) holding the top | Strong: skip unless you have an angle |
 
+Also search the App Store and Google Play for the task and open the top few listings: what they do, what they charge, and what their reviews complain about. Gate 1 in step 4 uses both views.
+
 Write down what you saw, not a guess about domain strength.
 
 ### 4. Check for an opening
@@ -81,7 +83,7 @@ Score each candidate that passed step 4 on five things:
 | Demand | Thousands a month across the cluster | Under ~100 a month |
 | Growth | 1.5x or more over the year | Falling below 0.7x |
 | Search results | Weak (step 3) | Strong |
-| Money | Bids high against other candidates in the same market | Bids thin against the same market |
+| Money | Bids high against other candidates in the same market, or people pay well for a nearby job (a service's price, a paid tier) | Bids thin against the same market, or only small payments for a nearby job |
 | Build | Fits what the user can build (Initial Assessment) | Needs servers, data, or ML they don't have |
 
 Present one table per market, best first:
