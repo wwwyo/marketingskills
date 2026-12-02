@@ -22,7 +22,7 @@ Current versions of all skills. Agents can compare against local versions to che
 | copywriting | 2.3.5 | 2026-11-09 |
 | cro | 2.0.6 | 2026-11-09 |
 | customer-research | 2.0.8 | 2026-11-09 |
-| demand-research | 1.4.2 | 2026-12-02 |
+| demand-research | 1.5.0 | 2026-12-02 |
 | directory-submissions | 2.1.7 | 2026-11-09 |
 | emails | 2.1.7 | 2026-11-09 |
 | events | 1.0.3 | 2026-11-09 |
@@ -61,6 +61,10 @@ Current versions of all skills. Agents can compare against local versions to che
 | video | 2.4.3 | 2026-11-09 |
 
 ## Recent Changes
+
+### 2.16.7 (2026-12-02)
+
+- **demand-research** (1.4.2 → 1.5.0): the payment gate now asks whether the people behind a complaint would pay the new tool. It records what they pay now, and does not count advertiser bids alone, complaints about being charged, or fees only a platform can redirect.
 
 ### 2.16.6 (2026-12-02)
 

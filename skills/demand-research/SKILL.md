@@ -2,7 +2,7 @@
 name: demand-research
 description: "When the user wants product, tool, or site ideas that people search for and no tool solves yet, or asks whether an idea has real demand, is growing, or is too crowded: complaints about existing tools turned into queries (global English and Japanese), keyword planner volumes, trend and bids, a look at who ranks, and a ranked shortlist. For tool design, see free-tools. For pages at scale, see programmatic-seo. For synthesizing reviews and interviews, see customer-research."
 metadata:
-  version: 1.4.2
+  version: 1.5.0
 ---
 
 # Demand Research
@@ -38,7 +38,7 @@ Collect complaints before you pull any numbers: about the jobs in the area the u
 - **"Is there a tool that…?" questions.** Reddit, Stack Exchange, and Quora for global; Yahoo!知恵袋 and X for Japan. Keep the ones left unanswered, or answered only with a workaround.
 - **Workarounds people describe.** A spreadsheet, a script, a paid service, or doing it by hand for a job a tool could do.
 
-Write each complaint down as the job, what fails, who says it, and a link to where you read it. Quote the words people use, and leave out usernames. Judge a complaint by its share first: write down how many of the reviews or threads you read raise it, with the total ("9 of 40 low ratings"). Keep it when it shows up in more than one place and either its share is large (as a rough guide, 3 in 10 of what you read or more) or its count is large in its own right (120 of 4,000 reviews is a small share but many people). Drop it only when both its share and its count are small, however loud. A fixed count alone misleads because an app with thousands of reviews has a few of every complaint; market size is checked in step 2, so do not drop a complaint here for its count alone.
+Write each complaint down as the job, what fails, who says it, and a link to where you read it. Quote the words people use, and leave out usernames. Write down whether the people complaining already pay for this job, and how much (a plan they are on, a fee per use, a service they hire), with where you read it. A complaint about being charged at all, or a request for a free option, is a sign they would not pay. Judge a complaint by its share first: write down how many of the reviews or threads you read raise it, with the total ("9 of 40 low ratings"). Keep it when it shows up in more than one place and either its share is large (as a rough guide, 3 in 10 of what you read or more) or its count is large in its own right (120 of 4,000 reviews is a small share but many people). Drop it only when both its share and its count are small, however loud. A fixed count alone misleads because an app with thousands of reviews has a few of every complaint; market size is checked in step 2, so do not drop a complaint here for its count alone.
 
 Then turn each kept complaint into seed queries. Use the words people used in the complaints, and the pattern list for each market as query shapes:
 
@@ -81,9 +81,9 @@ Write down what you saw, not a guess about domain strength.
 The target is demand that no tool solves yet. Search volume alone is not a business, and a job that existing tools already do well is not an opening, however large the volume. A candidate has an opening only when it passes both gates:
 
 1. **No tool solves it yet.** Page one (step 3) and the app stores show no tool, free or paid, that does the whole job well. Where tools exist, an opening is only the part they leave: the complaint from step 1, a step they can't do, or a case they don't cover. Check that no tool on page one already fixes the complaint, then name the part they leave, or drop the candidate.
-2. **Someone would pay.** Advertisers bid on the main queries (competition index above zero, a top-of-page bid range present), or people already pay for a workaround or an adjacent job (a paid app for a nearby task, a service, hiring someone). A paid tool that sells well for the same job is not this evidence: it means the job is already solved and belongs to gate 1. No bids and no one paying for anything nearby fails.
+2. **The people complaining would pay you.** The evidence has to be about the people behind the complaint, and about money that could come to the new tool: they already pay for this job or a workaround (a paid plan, a service, hiring someone) and would move that money, or the fix saves or earns them more than it would cost. Advertiser bids alone are not this evidence: the bidders may be existing vendors selling to someone else, while the people complaining want the job free (a QR code that dies when a trial ends, a resume builder that bills after a $2.95 trial). Money paid to a platform that only the platform can redirect does not count either (fees for marketplace leads that a tracking tool cannot win back). A paid tool that sells well for the same job is not this evidence: it means the job is already solved and belongs to gate 1. Fail a candidate when the complaint is about being charged, when the people complaining ask for a free option, or when no one behind it pays for anything nearby.
 
-Thin bids are not a fail by themselves. They lower the Money score in step 5; only no evidence of paying at all drops a candidate.
+Thin bids are not a fail by themselves. They lower the Money score in step 5; only no evidence that the people complaining would pay drops a candidate.
 
 Drop a candidate that fails either gate, however large its volume, and say which gate it failed. Example: Japanese 席替え (seating rotation) has 12,100 searches a month, but well-rated apps already do the job and there are no bids, so it fails both. `random group generator` has 33,100 a month in the US, but page one is filled with free tools that do the whole job, so it fails "no tool solves it yet".
 
@@ -96,7 +96,7 @@ Score each candidate that passed step 4 on five things:
 | Demand | Thousands a month across the cluster | Under ~100 a month |
 | Growth | 1.5x or more over the year | Falling below 0.7x |
 | Search results | Weak (step 3) | Strong |
-| Money | Bids high against other candidates in the same market, or people pay well for a nearby job (a service's price, a paid tier) | Bids thin against the same market, or only small payments for a nearby job |
+| Money | The people complaining already pay well for this job and that money could move to you; bids high against other candidates in the same market | Only small payments, or bids thin against the same market |
 | Build | Fits what the user can build (Initial Assessment) | Needs servers, data, or ML they don't have |
 
 Present one table per market, best first:
@@ -104,7 +104,7 @@ Present one table per market, best first:
 | Rank | What to build | Complaint (share, source) | Main queries (volume) | Growth | Search results | Who pays | Build |
 |---|---|---|---|---|---|---|---|
 
-Fill "Complaint" with the gap in people's words, its share, and a link to where you read it. Fill "Who pays" with the evidence from step 4 (bid range and index, or what people pay for nearby), and add the gap: what existing tools leave unsolved. Under the table, give one line per pattern on whether it worked in this area, and a short Avoid list with the reason for each, including candidates dropped at step 4. Lead with one pick and the reason it wins.
+Fill "Complaint" with the gap in people's words, its share, and a link to where you read it. Fill "Who pays" with the evidence from step 4 (what the people complaining pay now and why that money could come to you, then the bid range and index), and add the gap: what existing tools leave unsolved. Under the table, give one line per pattern on whether it worked in this area, and a short Avoid list with the reason for each, including candidates dropped at step 4. Lead with one pick and the reason it wins.
 
 ---
 
@@ -116,7 +116,7 @@ Drop these even when the volume is large, and say why:
 - **Medical, dosage, legal, or tax figures** where a wrong answer causes harm.
 - **Head terms owned by large brands** (heic to jpg, jpg to pdf) unless the user has a specific angle.
 - **Ideas that need servers or stored data** when the user wants a static page (scheduling polls, sharing).
-- **Demand from people who don't pay** (students, one-off personal tasks) with no advertisers on the queries, unless the user wants traffic rather than revenue.
+- **Demand from people who don't pay** (students, one-off personal tasks, complaints about being charged at all), even when advertisers bid on the queries, unless the user wants traffic rather than revenue.
 - **Jobs existing tools already do well**, free or paid, unless the user has a specific gap they leave.
 - **Patterns whose searches are mostly about something else** (in English, `lifetime license` is mostly Office and fishing licenses).
 
