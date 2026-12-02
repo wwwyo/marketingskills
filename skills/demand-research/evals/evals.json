@@ -48,12 +48,22 @@
     {
       "id": 5,
       "prompt": "'random group generator' gets 33,100 searches a month in the US. Should I build one?",
-      "expected_output": "Should run the opening check before ranking it: pull the advertiser competition index and top-of-page bids, and read page one. Page one is full of free tools that do the whole job, so it fails 'not already met by free tools' despite the volume. Should say which gate failed and point to candidates where someone pays.",
+      "expected_output": "Should run the opening check before ranking it: read page one and pull the advertiser competition index and top-of-page bids. Page one is full of free tools that do the whole job, so it fails 'no tool solves it yet' despite the volume. Should say which gate failed and point to demand that existing tools leave unsolved.",
       "assertions": [
-        "Checks whether someone pays (advertiser index and bids, or paid tools) rather than ranking on volume",
-        "Checks whether free tools already meet the job on page one",
+        "Checks whether existing tools, free or paid, already solve the job",
+        "Checks whether someone would pay (advertiser bids, or paying for a workaround) rather than ranking on volume",
         "Names the gate the idea fails",
         "Does not estimate bids or volumes from memory"
+      ]
+    },
+    {
+      "id": 6,
+      "prompt": "Bids on 'webp jpg 変換' are low compared with 'jan コード 作成'. Does that rule it out? And can I compare them with US bids?",
+      "expected_output": "Should say thin bids alone do not drop a candidate; they lower the Money score, and only no evidence of paying at all fails. Should compare bids only within the same market from the same run, never Japan against the US, and assume revenue comes from paid features rather than ads.",
+      "assertions": [
+        "Does not drop the candidate for thin bids alone",
+        "Compares bids only within the same market",
+        "Assumes paid features, not ad revenue, unless the user says otherwise"
       ]
     }
   ]

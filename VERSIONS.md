@@ -22,7 +22,7 @@ Current versions of all skills. Agents can compare against local versions to che
 | copywriting | 2.3.5 | 2026-11-09 |
 | cro | 2.0.6 | 2026-11-09 |
 | customer-research | 2.0.8 | 2026-11-09 |
-| demand-research | 1.2.0 | 2026-12-02 |
+| demand-research | 1.3.0 | 2026-12-02 |
 | directory-submissions | 2.1.7 | 2026-11-09 |
 | emails | 2.1.7 | 2026-11-09 |
 | events | 1.0.3 | 2026-11-09 |
@@ -61,6 +61,10 @@ Current versions of all skills. Agents can compare against local versions to che
 | video | 2.4.3 | 2026-11-09 |
 
 ## Recent Changes
+
+### 2.16.3 (2026-12-02)
+
+- **demand-research** (1.2.0 → 1.3.0): the opening check now targets demand no tool solves yet (a paid tool that already does the job counts against the idea), assumes revenue from paid features, treats thin bids as a lower score rather than a fail, and compares bids only within one market.
 
 ### 2.16.2 (2026-12-02)
 

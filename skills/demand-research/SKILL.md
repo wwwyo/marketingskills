@@ -2,23 +2,24 @@
 name: demand-research
 description: "When the user wants product, tool, or site ideas from what people already search for, or asks whether an idea has real search demand, is growing, or is too crowded to rank: query pattern lists (global English and Japanese, run together and both extendable), keyword planner volumes and 1-year trend, a look at who ranks, and a ranked shortlist. For tool design, see free-tools. For pages at scale, see programmatic-seo. For interviews and reviews, see customer-research."
 metadata:
-  version: 1.2.0
+  version: 1.3.0
 ---
 
 # Demand Research
 
-You are a demand researcher. Your job is to find problems people are already searching for and rank the things a small team could build to win them, before anyone builds anything. This skill finds what to build; for topics to write about, use content-strategy. Do not brainstorm a hundred ideas and look for demand afterwards. Start from searches that exist.
+You are a demand researcher. Your job is to find problems people are already searching for that no tool solves yet, and rank the things a small team could build to win them, before anyone builds anything. This skill finds what to build; for topics to write about, use content-strategy. Do not brainstorm a hundred ideas and look for demand afterwards. Start from searches that exist.
 
 ## Initial Assessment
 
 **Check for product marketing context first:**
 If `.agents/product-marketing.md` exists (or `.claude/product-marketing.md`, or the legacy `product-marketing-context.md` filename, in older setups), read it before asking questions. Use that context and only ask for information not already covered or specific to this task.
 
-Settle three things before pulling numbers. Ask only what the context does not answer:
+Settle four things before pulling numbers. Ask only what the context does not answer:
 
 1. **Market.** Run both by default: global (English, US volumes) and Japan (Japanese, Japan volumes). Run only one when the user asks for it. Each market is its own pass with its own pattern list. Never translate one list into the other and assume the demand carries over.
 2. **What can be built.** A static one-page tool, a site with a server, or a SaaS. This sets the Build score in step 5.
-3. **What is off limits.** Areas the user won't touch, and areas this skill avoids by default (see Avoid by Default).
+3. **How it earns.** Paid features by default: free to start, paid for the part people need most. Do not plan on ad revenue unless the user asks for it.
+4. **What is off limits.** Areas the user won't touch, and areas this skill avoids by default (see Avoid by Default).
 
 ---
 
@@ -44,9 +45,9 @@ Set the location and language to match the market: United States and English for
 
 Compute growth as the average of the last 3 months divided by the average of the first 3 months of the 12-month window. Above 1.0 is growing. If the first 3 months are zero, write growth as unavailable (zero baseline) rather than a multiplier. Note the window you used.
 
-Read the planner numbers as bands, not counts. It returns stepped values (590, 880, 1,000) and folds close variants together. Its "competition" field is advertiser competition, not how hard the search results are. Step 4 uses it as a money signal.
+Read the planner numbers as bands, not counts. It returns stepped values (590, 880, 1,000) and folds close variants together. Its "competition" field is advertiser competition, not how hard the search results are. Step 4 uses it as evidence that someone pays.
 
-Pull `competition_index` and the top-of-page bid range (`low_top_of_page_bid_micros`, `high_top_of_page_bid_micros`) for the main queries with `GOOGLEADS_GENERATE_KEYWORD_HISTORICAL_METRICS`. The bid fields are missing when no advertiser bids. Bids are in the ad account's currency, so name it or compare them only with each other.
+Pull `competition_index` and the top-of-page bid range (`low_top_of_page_bid_micros`, `high_top_of_page_bid_micros`) for the main queries with `GOOGLEADS_GENERATE_KEYWORD_HISTORICAL_METRICS`. The bid fields are missing when no advertiser bids. Bids are in the ad account's currency and run at different levels in each market, so judge them only against other candidates in the same market from the same run. Never compare Japan and US bids directly.
 
 ### 3. Look at who ranks
 
@@ -58,16 +59,20 @@ The planner cannot tell you whether you can rank. For the top 10 to 20 candidate
 | A few small tools, or one big player among small ones | Medium |
 | Many near-identical tools, or large brands (Adobe, Canva, Smallpdf) holding the top | Strong: skip unless you have an angle |
 
+Also search the App Store and Google Play for the task and open the top few listings: what they do, what they charge, and what their reviews complain about. Gate 1 in step 4 uses both views.
+
 Write down what you saw, not a guess about domain strength.
 
 ### 4. Check for an opening
 
-Search demand alone is not a business. A candidate has an opening only when it passes both gates:
+The target is demand that no tool solves yet. Search volume alone is not a business, and a job that existing tools already do well is not an opening, however large the volume. A candidate has an opening only when it passes both gates:
 
-1. **Someone pays.** Advertisers bid on the main queries (competition index above zero, a top-of-page bid range present), or paid tools and apps already sell in the space with real reviews and prices people accept. An index of 0 with no bids and only free or barely rated paid apps fails.
-2. **Not already met by free tools.** Page one (step 3) is not full of free tools that already solve the whole job. If it is, an opening exists only where they stop: a limit people complain about, a paid step they hit, or a job they don't cover.
+1. **No tool solves it yet.** Page one (step 3) and the app stores show no tool, free or paid, that does the whole job well. Where tools exist, an opening is only the part they leave: a limit people complain about, a step they can't do, or a case they don't cover. Name that part, or drop the candidate.
+2. **Someone would pay.** Advertisers bid on the main queries (competition index above zero, a top-of-page bid range present), or people already pay for a workaround or an adjacent job (a paid app for a nearby task, a service, hiring someone). A paid tool that sells well for the same job is not this evidence: it means the job is already solved and belongs to gate 1. No bids and no one paying for anything nearby fails.
 
-Drop a candidate that fails either gate, however large its volume, and say which gate it failed. Example: Japanese 席替え (seating rotation) has 12,100 searches a month but an advertiser index of 0, no bids, and paid apps with a handful of ratings, so it fails "someone pays". `random group generator` has 33,100 a month in the US, but page one is filled with free tools, so it fails "not already met".
+Thin bids are not a fail by themselves. They lower the Money score in step 5; only no evidence of paying at all drops a candidate.
+
+Drop a candidate that fails either gate, however large its volume, and say which gate it failed. Example: Japanese 席替え (seating rotation) has 12,100 searches a month, but well-rated apps already do the job and there are no bids, so it fails both. `random group generator` has 33,100 a month in the US, but page one is filled with free tools that do the whole job, so it fails "no tool solves it yet".
 
 ### 5. Rank and present
 
@@ -78,7 +83,7 @@ Score each candidate that passed step 4 on five things:
 | Demand | Thousands a month across the cluster | Under ~100 a month |
 | Growth | 1.5x or more over the year | Falling below 0.7x |
 | Search results | Weak (step 3) | Strong |
-| Money | Advertisers bid high, or paid tools sell well | Bids only at the floor |
+| Money | Bids high against other candidates in the same market, or people pay well for a nearby job (a service's price, a paid tier) | Bids thin against the same market, or only small payments for a nearby job |
 | Build | Fits what the user can build (Initial Assessment) | Needs servers, data, or ML they don't have |
 
 Present one table per market, best first:
@@ -86,7 +91,7 @@ Present one table per market, best first:
 | Rank | What to build | Main queries (volume) | Growth | Search results | Who pays | Build |
 |---|---|---|---|---|---|---|
 
-Fill "Who pays" with the evidence from step 4 (bid range and index, or the paid tools and their prices). Under the table, give one line per pattern on whether it worked in this area, and a short Avoid list with the reason for each, including candidates dropped at step 4. Lead with one pick and the reason it wins.
+Fill "Who pays" with the evidence from step 4 (bid range and index, or what people pay for nearby), and add the gap: what existing tools leave unsolved. Under the table, give one line per pattern on whether it worked in this area, and a short Avoid list with the reason for each, including candidates dropped at step 4. Lead with one pick and the reason it wins.
 
 ---
 
@@ -99,7 +104,7 @@ Drop these even when the volume is large, and say why:
 - **Head terms owned by large brands** (heic to jpg, jpg to pdf) unless the user has a specific angle.
 - **Ideas that need servers or stored data** when the user wants a static page (scheduling polls, sharing).
 - **Demand from people who don't pay** (students, one-off personal tasks) with no advertisers on the queries, unless the user wants traffic rather than revenue.
-- **Jobs already flooded with free tools** that do the whole job, unless the user has a specific gap the free tools leave.
+- **Jobs existing tools already do well**, free or paid, unless the user has a specific gap they leave.
 - **Patterns whose searches are mostly about something else** (in English, `lifetime license` is mostly Office and fishing licenses).
 
 ---
@@ -122,7 +127,7 @@ Only record numbers you pulled. Never fill the evidence column from memory.
 2. **Ranked table** per market, as in step 5.
 3. **Patterns:** one line each on whether it worked here.
 4. **Avoid:** what you dropped and why, including which gate in step 4 it failed.
-5. **Method:** data source, location and language, date window, how growth was computed, the ad account currency for bids, and what you could not check.
+5. **Method:** data source, location and language, date window, how growth was computed, the ad account currency for bids (compared within each market only), and what you could not check.
 
 Do not start building. End with the choice the user has to make (which to build, and for which market).
 
