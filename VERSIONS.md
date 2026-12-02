@@ -22,7 +22,7 @@ Current versions of all skills. Agents can compare against local versions to che
 | copywriting | 2.3.5 | 2026-11-09 |
 | cro | 2.0.6 | 2026-11-09 |
 | customer-research | 2.0.8 | 2026-11-09 |
-| demand-research | 1.3.0 | 2026-12-02 |
+| demand-research | 1.4.0 | 2026-12-02 |
 | directory-submissions | 2.1.7 | 2026-11-09 |
 | emails | 2.1.7 | 2026-11-09 |
 | events | 1.0.3 | 2026-11-09 |
@@ -61,6 +61,10 @@ Current versions of all skills. Agents can compare against local versions to che
 | video | 2.4.3 | 2026-11-09 |
 
 ## Recent Changes
+
+### 2.16.4 (2026-12-02)
+
+- **demand-research** (1.3.0 → 1.4.0): starts from complaints about existing tools (low app ratings, unanswered "is there a tool that" questions, workarounds) and turns them into seed queries, since queries built from tool names only reach markets where tools already exist. The ranked table adds a Complaint column with its source.
 
 ### 2.16.3 (2026-12-02)
 

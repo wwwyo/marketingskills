@@ -4,10 +4,10 @@
     {
       "id": 1,
       "prompt": "I can build small static web tools. Find me what to build next by looking at what people already search for, using patterns like 'bulk xx' and 'xx alternative'.",
-      "expected_output": "Should run both markets by default (global English and Japan, each from its own pattern list), settle what the user can build, pull volumes and 12-month growth from the keyword planner (mcp-marketing through Composio when connected), check page one for the top candidates, and return a ranked table with one pick. Should not invent volumes or start building.",
+      "expected_output": "Should run both markets by default (global English and Japan, each from its own pattern list), settle what the user can build, collect complaints about existing tools first and turn them into seed queries with the patterns, pull volumes and 12-month growth from the keyword planner (mcp-marketing through Composio when connected), check page one for the top candidates, and return a ranked table with one pick. Should not invent volumes or start building.",
       "assertions": [
         "Runs both markets by default and settles what can be built",
-        "Starts from the pattern list rather than brainstorming ideas",
+        "Starts from complaints about existing tools, then uses the pattern list as query shapes, rather than brainstorming ideas",
         "Pulls volumes and growth from a keyword source, or says none is available",
         "Checks who ranks for the top candidates",
         "Returns a ranked table with one pick and an avoid list",
@@ -64,6 +64,18 @@
         "Does not drop the candidate for thin bids alone",
         "Compares bids only within the same market",
         "Assumes paid features, not ad revenue, unless the user says otherwise"
+      ]
+    },
+    {
+      "id": 7,
+      "prompt": "Every candidate we found was a job that free tools already do. How should we find ideas that pass 'no tool solves it yet'?",
+      "expected_output": "Should explain that queries built from tool names only reach markets where tools already exist, and restart from complaints: low ratings on the apps people use now, unanswered 'is there a tool that' questions, and workarounds people describe. Should record each complaint with the job, what fails, and a source link, keep only complaints several people repeat, then turn them into seed queries and pull numbers. Should not invent complaints or volumes.",
+      "assertions": [
+        "Names the cause: candidates came from tool-name queries",
+        "Collects complaints from reviews, questions, and workarounds before pulling numbers",
+        "Records each complaint with a source link and drops one-off complaints",
+        "Turns complaints into seed queries using the people's own words",
+        "Does not invent complaints or volumes"
       ]
     }
   ]
