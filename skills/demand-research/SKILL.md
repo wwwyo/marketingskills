@@ -58,7 +58,7 @@ Set the location and language to match the market: United States and English for
 
 Compute growth as the average of the last 3 months divided by the average of the first 3 months of the 12-month window. Above 1.0 is growing. If the first 3 months are zero, write growth as unavailable (zero baseline) rather than a multiplier. Note the window you used.
 
-Read the planner numbers as bands, not counts. It returns stepped values (590, 880, 1,000) and folds close variants together. Its "competition" field is advertiser competition, not how hard the search results are. Step 4 uses it as evidence that someone pays.
+Read the planner numbers as bands, not counts. It returns stepped values (590, 880, 1,000) and folds close variants together. Its "competition" field is advertiser competition, not how hard the search results are. Step 5 uses it only as a secondary signal for the Money score; it is not evidence that the people complaining pay.
 
 Pull `competition_index` and the top-of-page bid range (`low_top_of_page_bid_micros`, `high_top_of_page_bid_micros`) for the main queries with `GOOGLEADS_GENERATE_KEYWORD_HISTORICAL_METRICS`. The bid fields are missing when no advertiser bids. Bids are in the ad account's currency and run at different levels in each market, so judge them only against other candidates in the same market from the same run. Never compare Japan and US bids directly.
 
@@ -81,11 +81,11 @@ Write down what you saw, not a guess about domain strength.
 The target is demand that no tool solves yet. Search volume alone is not a business, and a job that existing tools already do well is not an opening, however large the volume. A candidate has an opening only when it passes both gates:
 
 1. **No tool solves it yet.** Page one (step 3) and the app stores show no tool, free or paid, that does the whole job well. Where tools exist, an opening is only the part they leave: the complaint from step 1, a step they can't do, or a case they don't cover. Check that no tool on page one already fixes the complaint, then name the part they leave, or drop the candidate.
-2. **The people complaining would pay you.** The evidence has to be about the people behind the complaint, and about money that could come to the new tool: they already pay for this job or a workaround (a paid plan, a service, hiring someone) and would move that money, or the fix saves or earns them more than it would cost. Advertiser bids alone are not this evidence: the bidders may be existing vendors selling to someone else, while the people complaining want the job free (a QR code that dies when a trial ends, a resume builder that bills after a $2.95 trial). Money paid to a platform that only the platform can redirect does not count either (fees for marketplace leads that a tracking tool cannot win back). A paid tool that sells well for the same job is not this evidence: it means the job is already solved and belongs to gate 1. Fail a candidate when the complaint is about being charged, when the people complaining ask for a free option, or when no one behind it pays for anything nearby.
+2. **The people complaining would pay you.** The evidence has to be about the people behind the complaint, and about money that could come to the new tool: they already pay for this job or a workaround (a paid plan, a service, hiring someone) and would move that money, or the fix saves or earns them more than it would cost. Advertiser bids alone are not this evidence: the bidders may be existing vendors selling to someone else, while the people complaining want the job free (a QR code that dies when a trial ends, a resume builder that bills after a $2.95 trial). Money paid to a platform that only the platform can redirect does not count either (fees for marketplace leads that a tracking tool cannot win back). A paid tool that sells well for the same job is not this evidence: it means the job is already solved and belongs to gate 1. Fail a candidate when the complaint is about being charged at all or the people complaining ask for a free option, unless they already pay for this job and would move that money, and fail it when no one behind it pays for anything nearby.
 
 Thin bids are not a fail by themselves. They lower the Money score in step 5; only no evidence that the people complaining would pay drops a candidate.
 
-Drop a candidate that fails either gate, however large its volume, and say which gate it failed. Example: Japanese 席替え (seating rotation) has 12,100 searches a month, but well-rated apps already do the job and there are no bids, so it fails both. `random group generator` has 33,100 a month in the US, but page one is filled with free tools that do the whole job, so it fails "no tool solves it yet".
+Drop a candidate that fails either gate, however large its volume, and say which gate it failed. Example: Japanese 席替え (seating rotation) has 12,100 searches a month, but well-rated apps already do the job and nothing shows that the teachers searching for it pay for this job, so it fails both. `random group generator` has 33,100 a month in the US, but page one is filled with free tools that do the whole job, so it fails "no tool solves it yet".
 
 ### 5. Rank and present
 
@@ -96,7 +96,7 @@ Score each candidate that passed step 4 on five things:
 | Demand | Thousands a month across the cluster | Under ~100 a month |
 | Growth | 1.5x or more over the year | Falling below 0.7x |
 | Search results | Weak (step 3) | Strong |
-| Money | The people complaining already pay well for this job and that money could move to you; bids high against other candidates in the same market | Only small payments, or bids thin against the same market |
+| Money | The people complaining already pay well for this job and that money could move to you (high bids against other candidates in the same market only break ties) | They pay only small amounts for it (thin bids against the same market only break ties) |
 | Build | Fits what the user can build (Initial Assessment) | Needs servers, data, or ML they don't have |
 
 Present one table per market, best first:
