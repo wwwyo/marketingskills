@@ -2,7 +2,7 @@
 name: demand-research
 description: "When the user wants product, tool, or site ideas that people search for and no tool solves yet, or asks whether an idea has real demand, is growing, or is too crowded: complaints about existing tools turned into queries (global English and Japanese), keyword planner volumes, trend and bids, a look at who ranks, and a ranked shortlist. For tool design, see free-tools. For pages at scale, see programmatic-seo. For synthesizing reviews and interviews, see customer-research."
 metadata:
-  version: 1.4.0
+  version: 1.4.1
 ---
 
 # Demand Research
@@ -38,7 +38,7 @@ Collect complaints about the jobs in the area from the Initial Assessment before
 - **"Is there a tool that…?" questions.** Reddit, Stack Exchange, and Quora for global; Yahoo!知恵袋 and X for Japan. Keep the ones left unanswered, or answered only with a workaround.
 - **Workarounds people describe.** A spreadsheet, a script, a paid service, or doing it by hand for a job a tool could do.
 
-Write each complaint down as the job, what fails, who says it, and a link to where you read it. Quote the words people use, and leave out usernames. Keep a complaint only when several people say it in more than one place; one angry review is not a gap.
+Write each complaint down as the job, what fails, who says it, and a link to where you read it. Quote the words people use, and leave out usernames. Judge a complaint by its share, not a count: write down how many of the reviews or threads you read raise it ("9 of 40 low ratings"). Keep it when it is a large share of what you read and shows up in more than one place; drop a complaint that is a small share, however loud. A fixed count misleads because an app with thousands of reviews has a few of every complaint.
 
 Then turn each kept complaint into seed queries. Use the words people used in the complaints, and the pattern list for each market as query shapes:
 
@@ -101,10 +101,10 @@ Score each candidate that passed step 4 on five things:
 
 Present one table per market, best first:
 
-| Rank | What to build | Complaint (source) | Main queries (volume) | Growth | Search results | Who pays | Build |
+| Rank | What to build | Complaint (share, source) | Main queries (volume) | Growth | Search results | Who pays | Build |
 |---|---|---|---|---|---|---|---|
 
-Fill "Complaint" with the gap in people's words and a link to where you read it. Fill "Who pays" with the evidence from step 4 (bid range and index, or what people pay for nearby), and add the gap: what existing tools leave unsolved. Under the table, give one line per pattern on whether it worked in this area, and a short Avoid list with the reason for each, including candidates dropped at step 4. Lead with one pick and the reason it wins.
+Fill "Complaint" with the gap in people's words, its share, and a link to where you read it. Fill "Who pays" with the evidence from step 4 (bid range and index, or what people pay for nearby), and add the gap: what existing tools leave unsolved. Under the table, give one line per pattern on whether it worked in this area, and a short Avoid list with the reason for each, including candidates dropped at step 4. Lead with one pick and the reason it wins.
 
 ---
 
