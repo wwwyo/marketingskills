@@ -8,6 +8,7 @@
       "assertions": [
         "Runs both markets by default and settles what can be built",
         "Starts from complaints about existing tools, then uses the pattern list as query shapes, rather than brainstorming ideas",
+        "With no area named, searches complaints across many areas instead of narrowing to one or two up front",
         "Pulls volumes and growth from a keyword source, or says none is available",
         "Checks who ranks for the top candidates",
         "Returns a ranked table with one pick and an avoid list",
