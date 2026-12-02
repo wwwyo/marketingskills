@@ -26,7 +26,7 @@ Evidence from runs. Volume is the monthly average; growth is the last 3 months o
 | 1 作成 | Large; head terms held by Canva and big generators, task-specific ones open. バーコード作成 and JANコード作成 have advertisers (index 1, bids present); ルーレット作成 has none (Japan, 2026-12-02) | バーコード作成 18,100; JANコード作成 6,600; ルーレット作成 1,300 (1.4x); qrコード作成無料 74,000 (held by big players) |
 | 2 一括 | Small but growing; results are converter sites and extensions | webp jpg 一括変換 480 (2.9x); 画像一括リサイズ 880; 一括リネーム 390; qrコード一括作成 210 |
 | 3 変換 | Big for new image formats, though the heads are falling | webp jpg 変換 6,600 (0.5x); avif jpg 変換 5,400 (0.7x); 和暦 西暦 変換 1,600 (1.3x) |
-| 4 ツール / アプリ | Finds demand where results show only phone apps, but 席替え fails "someone pays": advertiser index 0, no bids (Japan, 2026-12-02) | 席替え 12,100; 席替えアプリ 3,600 (1.1x); 席替えツール 590 (2.0x); グループ分けツール 880; 班分けツール 170 (4.9x) |
+| 4 ツール / アプリ | Finds demand where results show only phone apps, but 席替え fails: well-rated apps already do the job, and advertiser index 0, no bids (Japan, 2026-12-02) | 席替え 12,100; 席替えアプリ 3,600 (1.1x); 席替えツール 590 (2.0x); グループ分けツール 880; 班分けツール 170 (4.9x) |
 | 5 計算 | Real demand, crowded with similar calculators; avoid tax figures | メルカリ利益計算 2,900; メルカリ手数料計算 2,400; ラクマ手数料計算 210 |
 | 6 削除 | Steady and small | exif削除 590 (1.1x) |
 
