@@ -2,7 +2,7 @@
 name: demand-research
 description: "When the user wants product, tool, or site ideas from what people already search for, or asks whether an idea has real search demand, is growing, or is too crowded to rank: query pattern lists (global English and Japanese, run together and both extendable), keyword planner volumes and 1-year trend, a look at who ranks, and a ranked shortlist. For tool design, see free-tools. For pages at scale, see programmatic-seo. For interviews and reviews, see customer-research."
 metadata:
-  version: 1.1.0
+  version: 1.2.0
 ---
 
 # Demand Research
@@ -17,7 +17,7 @@ If `.agents/product-marketing.md` exists (or `.claude/product-marketing.md`, or 
 Settle three things before pulling numbers. Ask only what the context does not answer:
 
 1. **Market.** Run both by default: global (English, US volumes) and Japan (Japanese, Japan volumes). Run only one when the user asks for it. Each market is its own pass with its own pattern list. Never translate one list into the other and assume the demand carries over.
-2. **What can be built.** A static one-page tool, a site with a server, or a SaaS. This sets the Build score in step 4.
+2. **What can be built.** A static one-page tool, a site with a server, or a SaaS. This sets the Build score in step 5.
 3. **What is off limits.** Areas the user won't touch, and areas this skill avoids by default (see Avoid by Default).
 
 ---
@@ -44,7 +44,9 @@ Set the location and language to match the market: United States and English for
 
 Compute growth as the average of the last 3 months divided by the average of the first 3 months of the 12-month window. Above 1.0 is growing. If the first 3 months are zero, write growth as unavailable (zero baseline) rather than a multiplier. Note the window you used.
 
-Read the planner numbers as bands, not counts. It returns stepped values (590, 880, 1,000) and folds close variants together. Its "competition" field is advertiser competition, not how hard the search results are.
+Read the planner numbers as bands, not counts. It returns stepped values (590, 880, 1,000) and folds close variants together. Its "competition" field is advertiser competition, not how hard the search results are. Step 4 uses it as a money signal.
+
+Pull `competition_index` and the top-of-page bid range (`low_top_of_page_bid_micros`, `high_top_of_page_bid_micros`) for the main queries with `GOOGLEADS_GENERATE_KEYWORD_HISTORICAL_METRICS`. The bid fields are missing when no advertiser bids. Bids are in the ad account's currency, so name it or compare them only with each other.
 
 ### 3. Look at who ranks
 
@@ -58,23 +60,33 @@ The planner cannot tell you whether you can rank. For the top 10 to 20 candidate
 
 Write down what you saw, not a guess about domain strength.
 
-### 4. Rank and present
+### 4. Check for an opening
 
-Score each candidate on four things:
+Search demand alone is not a business. A candidate has an opening only when it passes both gates:
+
+1. **Someone pays.** Advertisers bid on the main queries (competition index above zero, a top-of-page bid range present), or paid tools and apps already sell in the space with real reviews and prices people accept. An index of 0 with no bids and only free or barely rated paid apps fails.
+2. **Not already met by free tools.** Page one (step 3) is not full of free tools that already solve the whole job. If it is, an opening exists only where they stop: a limit people complain about, a paid step they hit, or a job they don't cover.
+
+Drop a candidate that fails either gate, however large its volume, and say which gate it failed. Example: Japanese 席替え (seating rotation) has 12,100 searches a month but an advertiser index of 0, no bids, and paid apps with a handful of ratings, so it fails "someone pays". `random group generator` has 33,100 a month in the US, but page one is filled with free tools, so it fails "not already met".
+
+### 5. Rank and present
+
+Score each candidate that passed step 4 on five things:
 
 | Factor | High | Low |
 |---|---|---|
 | Demand | Thousands a month across the cluster | Under ~100 a month |
 | Growth | 1.5x or more over the year | Falling below 0.7x |
 | Search results | Weak (step 3) | Strong |
+| Money | Advertisers bid high, or paid tools sell well | Bids only at the floor |
 | Build | Fits what the user can build (Initial Assessment) | Needs servers, data, or ML they don't have |
 
 Present one table per market, best first:
 
-| Rank | What to build | Main queries (volume) | Growth | Search results | Build |
-|---|---|---|---|---|---|
+| Rank | What to build | Main queries (volume) | Growth | Search results | Who pays | Build |
+|---|---|---|---|---|---|---|
 
-Under it, give one line per pattern on whether it worked in this area, and a short Avoid list with the reason for each. Lead with one pick and the reason it wins.
+Fill "Who pays" with the evidence from step 4 (bid range and index, or the paid tools and their prices). Under the table, give one line per pattern on whether it worked in this area, and a short Avoid list with the reason for each, including candidates dropped at step 4. Lead with one pick and the reason it wins.
 
 ---
 
@@ -86,6 +98,8 @@ Drop these even when the volume is large, and say why:
 - **Medical, dosage, legal, or tax figures** where a wrong answer causes harm.
 - **Head terms owned by large brands** (heic to jpg, jpg to pdf) unless the user has a specific angle.
 - **Ideas that need servers or stored data** when the user wants a static page (scheduling polls, sharing).
+- **Demand from people who don't pay** (students, one-off personal tasks) with no advertisers on the queries, unless the user wants traffic rather than revenue.
+- **Jobs already flooded with free tools** that do the whole job, unless the user has a specific gap the free tools leave.
 - **Patterns whose searches are mostly about something else** (in English, `lifetime license` is mostly Office and fishing licenses).
 
 ---
@@ -105,10 +119,10 @@ Only record numbers you pulled. Never fill the evidence column from memory.
 ## Output Format
 
 1. **Pick:** one candidate and why it wins, in two or three sentences.
-2. **Ranked table** per market, as in step 4.
+2. **Ranked table** per market, as in step 5.
 3. **Patterns:** one line each on whether it worked here.
-4. **Avoid:** what you dropped and why.
-5. **Method:** data source, location and language, date window, how growth was computed, and what you could not check.
+4. **Avoid:** what you dropped and why, including which gate in step 4 it failed.
+5. **Method:** data source, location and language, date window, how growth was computed, the ad account currency for bids, and what you could not check.
 
 Do not start building. End with the choice the user has to make (which to build, and for which market).
 

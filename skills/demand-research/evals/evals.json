@@ -44,6 +44,17 @@
         "Records evidence with market, source, and date",
         "Does not invent numbers for the evidence"
       ]
+    },
+    {
+      "id": 5,
+      "prompt": "'random group generator' gets 33,100 searches a month in the US. Should I build one?",
+      "expected_output": "Should run the opening check before ranking it: pull the advertiser competition index and top-of-page bids, and read page one. Page one is full of free tools that do the whole job, so it fails 'not already met by free tools' despite the volume. Should say which gate failed and point to candidates where someone pays.",
+      "assertions": [
+        "Checks whether someone pays (advertiser index and bids, or paid tools) rather than ranking on volume",
+        "Checks whether free tools already meet the job on page one",
+        "Names the gate the idea fails",
+        "Does not estimate bids or volumes from memory"
+      ]
     }
   ]
 }
