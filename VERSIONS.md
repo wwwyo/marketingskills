@@ -57,10 +57,14 @@ Current versions of all skills. Agents can compare against local versions to che
 | signup | 2.0.3 | 2026-11-09 |
 | site-architecture | 2.1.3 | 2026-11-09 |
 | sms | 1.1.3 | 2026-11-09 |
-| social | 2.5.4 | 2026-11-19 |
+| social | 2.5.5 | 2026-12-03 |
 | video | 2.4.3 | 2026-11-09 |
 
 ## Recent Changes
+
+### 2.16.8 (2026-12-03)
+
+- **social** (2.5.4 → 2.5.5): when the MCP portal offers an `fxtwitter_post` tool, read X post URLs through it instead of calling the FxTwitter API directly.
 
 ### 2.16.7 (2026-12-02)
 
