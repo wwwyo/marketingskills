@@ -9,7 +9,7 @@ The single-post (v1) facts below were checked against the live API on 2026-11-19
 | Integration | Available | Notes |
 |-------------|-----------|-------|
 | API | ✓ | REST, `https://api.fxtwitter.com`, GET only |
-| MCP | ✓ | wwwyo's `mcp-marketing` portal: `fxtwitter_post`, `fxtwitter_search`, `fxtwitter_replies` |
+| MCP | ✓ | wwwyo's `mcp-marketing` portal. `fxtwitter_post` is there; `fxtwitter_search` and `fxtwitter_replies` only once the portal lists them, so check its tool list before planning around them and fall back to `curl` when a tool is absent |
 | CLI | - | Use `curl` + `jq` |
 | SDK | - | Plain HTTP |
 
@@ -22,7 +22,7 @@ None. No key, no account, no published quota.
 Use it whenever the user hands you an `x.com` or `twitter.com` post URL and you need what it says. Opening the URL directly with a fetch tool usually returns a login wall or an empty JavaScript shell, not the post.
 
 - **Reading one post** (to quote it, reply to it, analyze its hook, or log a competitor's post): use FxTwitter
-- **Search and replies**: the unofficial v2 endpoints `/2/search` and `/2/conversation/<id>` (used by the MCP tools) cover these, with no guarantees. Search indexes only part of X and can be switched off on X's side (it returns 503 with a message), so an empty or failed search is not evidence of anything
+- **Search and replies**: the unofficial v2 endpoints `/2/search` and `/2/conversation/<id>` (the endpoints behind the portal's `fxtwitter_search` and `fxtwitter_replies`) cover these, with no guarantees. Search indexes only part of X and can be switched off on X's side (it returns 503 with a message), so an empty or failed search is not evidence of anything
 - **A profile's recent posts or bulk pulls**: FxTwitter cannot do these. Use [ScrapeCreators](scrapecreators.md) or an Apify X actor, or the official X API
 - **Protected (locked) accounts and deleted posts**: not available. On v1 a thread comes back as the single post you asked for; use `/2/conversation/<id>` for its replies
 
