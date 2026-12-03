@@ -23,7 +23,7 @@ Use it whenever the user hands you an `x.com` or `twitter.com` post URL and you 
 
 - **Reading one post** (to quote it, reply to it, analyze its hook, or log a competitor's post): use FxTwitter
 - **Search and replies**: the unofficial v2 endpoints `/2/search` and `/2/conversation/<id>` (the endpoints behind the portal's `fxtwitter_search` and `fxtwitter_replies`) cover these, with no guarantees. Search indexes only part of X and can be switched off on X's side (it returns 503 with a message), so an empty or failed search is not evidence of anything
-- **A profile's recent posts or bulk pulls**: FxTwitter cannot do these. Use [ScrapeCreators](scrapecreators.md) or an Apify X actor, or the official X API
+- **A profile's recent posts or bulk pulls**: v1 has no endpoint for these, and the portal has no tool for them. For a reliable pull, use [ScrapeCreators](scrapecreators.md) or an Apify X actor, or the official X API
 - **Protected (locked) accounts and deleted posts**: not available. On v1 a thread comes back as the single post you asked for; use `/2/conversation/<id>` for its replies
 
 ## Common Agent Operations
