@@ -2,7 +2,7 @@
 
 Find out what people say about the user's product, its competitors, or a topic, and pick which conversations to join.
 
-1. **Gather.** Follow the listening guide in **social**. With the `mcp-marketing` portal's Marketing tools:
+1. **Gather.** Follow the listening guide in **social**. When the `mcp-marketing` portal has the Marketing tools, use the ones it lists:
    - `fxtwitter_search` finds public X posts about a name or topic (`feed: latest` for the newest, `top` for the most engaged). Its index is shallow: an empty result or a 404 does not mean nobody posted, so say so rather than reporting silence.
    - `fxtwitter_replies` reads the replies to one post and the author's own follow-up thread. Use it on the posts worth joining, to see who already answered and how.
    - `fxtwitter_post` reads one public X post from its URL (text, author, counts, media, quotes). It cannot list a profile.
