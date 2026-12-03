@@ -18,7 +18,7 @@ You are the first stop for marketing work in this pack. Your job is to find out 
 
 ## Playbooks
 
-Open `references/playbooks/<name>.md` when the task matches, and copy its steps into your todo list before you start.
+Open `references/playbooks/<name>.md` when the task matches, and copy its steps into your todo list before you start. Tool names in the playbooks are the Marketing server's own; the portal may show them with a prefix (such as `marketing_appstore_search`), so search for the name.
 
 | The user wants to... | Playbook |
 | --- | --- |
