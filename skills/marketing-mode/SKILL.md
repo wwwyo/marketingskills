@@ -2,7 +2,7 @@
 name: marketing-mode
 description: "Entry point for marketing work. Use when the user brings a marketing goal or problem and the right skill is not obvious yet: growing signups or traffic, launching, choosing channels, reading marketing numbers, or asking what to do next. Routes to the skill for the job, pulls real data from the connected marketing tools before advising, and keeps outward actions (posting, sending, spending) behind the user's go-ahead. For a named task, use that skill directly."
 metadata:
-  version: 1.2.0
+  version: 1.2.1
 ---
 
 # Marketing Mode
@@ -55,7 +55,7 @@ If nothing fits, do the task directly with the product context and say that no s
 
 ## Data and tools
 
-- **mcp-marketing.** When this server is connected (the Claude Code plugin in this fork ships it; other agents need it added by hand), use it first for first-party data: GA4 reports, Search Console queries and pages, Bing Webmaster data, keyword ideas and volumes from the Google Ads keyword planner (through Composio), and Buffer for social posts. Its tools are behind the portal's search and execute tools; search by service name. The portal also reads public market data (Product Hunt, X posts, Hacker News, Stack Exchange, the App Store); the playbooks say when to use each.
+- **mcp-marketing.** When this server is connected (the Claude Code plugin in this fork ships it; other agents need it added by hand), use it first for first-party data: GA4 reports, Search Console queries and pages, Bing Webmaster data, keyword ideas and volumes from the Google Ads keyword planner (through Composio), and Buffer for social posts. Its tools are behind the portal's search and execute tools; search by service name. The portal also reads public market data (Product Hunt, X posts and replies, Hacker News, Stack Exchange, the App Store); the playbooks say when to use each.
 - **Tool registry.** For anything else, read [tools/REGISTRY.md](https://github.com/coreyhaines31/marketingskills/blob/main/tools/REGISTRY.md) and the guide in `tools/integrations/` for the service. Zero-dependency CLIs live in `tools/clis/` of this repository; run one with no arguments to see its usage, and use `--dry-run` before a write.
 - **No data available.** Say so, give the advice that holds without it, and name the one number that would change the recommendation.
 

@@ -3,7 +3,10 @@
 Find out what people say about the user's product, its competitors, or a topic, and pick which conversations to join.
 
 1. **Gather.** Follow the listening guide in **social**. With the `mcp-marketing` portal's Marketing tools:
-   - `fxtwitter_post` reads one public X post from its URL (text, author, counts, media, quotes). It cannot list a profile, search, or read a whole thread.
+   - `fxtwitter_search` finds public X posts about a name or topic (`feed: latest` for the newest, `top` for the most engaged). Its index is shallow: an empty result or a 404 does not mean nobody posted, so say so rather than reporting silence.
+   - `fxtwitter_replies` reads the replies to one post and the author's own follow-up thread. Use it on the posts worth joining, to see who already answered and how.
+   - `fxtwitter_post` reads one public X post from its URL (text, author, counts, media, quotes). It cannot list a profile.
+   - These three use FxTwitter's unofficial API, and search and replies use its v2, which has no published contract. If they fail, tell the user and continue with the other sources.
    - `hn_search` (`sort: date`, `since_days`) finds recent Hacker News stories and comments about a name or topic.
    - `appstore_reviews` reads the newest App Store reviews of an app, from `appstore_search`'s `app_id`.
 2. **Turn it into a view of competitors.** Follow **competitor-profiling**, keeping what people said apart from your inference.

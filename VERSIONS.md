@@ -35,7 +35,7 @@ Current versions of all skills. Agents can compare against local versions to che
 | marketing-council | 1.0.3 | 2026-11-09 |
 | marketing-ideas | 2.0.5 | 2026-11-09 |
 | marketing-loops | 1.8.4 | 2026-11-09 |
-| marketing-mode | 1.2.0 | 2026-12-03 |
+| marketing-mode | 1.2.1 | 2026-12-03 |
 | marketing-plan | 1.2.5 | 2026-11-09 |
 | marketing-psychology | 2.0.3 | 2026-11-09 |
 | offers | 1.0.6 | 2026-11-09 |
@@ -61,6 +61,10 @@ Current versions of all skills. Agents can compare against local versions to che
 | video | 2.4.3 | 2026-11-09 |
 
 ## Recent Changes
+
+### 2.16.11 (2026-12-03)
+
+- **marketing-mode** (1.2.0 → 1.2.1): the listen and find-demand playbooks use the MCP portal's `fxtwitter_search` and `fxtwitter_replies` to find X posts and read their replies, and say that X search is a shallow index.
 
 ### 2.16.10 (2026-12-03)
 
