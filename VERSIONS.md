@@ -35,7 +35,7 @@ Current versions of all skills. Agents can compare against local versions to che
 | marketing-council | 1.0.3 | 2026-11-09 |
 | marketing-ideas | 2.0.5 | 2026-11-09 |
 | marketing-loops | 1.8.4 | 2026-11-09 |
-| marketing-mode | 1.1.0 | 2026-12-01 |
+| marketing-mode | 1.2.0 | 2026-12-03 |
 | marketing-plan | 1.2.5 | 2026-11-09 |
 | marketing-psychology | 2.0.3 | 2026-11-09 |
 | offers | 1.0.6 | 2026-11-09 |
@@ -61,6 +61,10 @@ Current versions of all skills. Agents can compare against local versions to che
 | video | 2.4.3 | 2026-11-09 |
 
 ## Recent Changes
+
+### 2.16.10 (2026-12-03)
+
+- **marketing-mode** (1.1.0 → 1.2.0): adds playbooks for finding demand, launching, listening, and app store growth. Each names the skill for each step and when to use the MCP portal's Product Hunt, X post, Hacker News, Stack Exchange, and App Store tools.
 
 ### 2.16.9 (2026-12-03)
 
