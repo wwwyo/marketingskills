@@ -2,7 +2,7 @@
 name: marketing-mode
 description: "Entry point for marketing work. Use when the user brings a marketing goal or problem and the right skill is not obvious yet: growing signups or traffic, launching, choosing channels, reading marketing numbers, or asking what to do next. Routes to the skill for the job, pulls real data from the connected marketing tools before advising, and keeps outward actions (posting, sending, spending) behind the user's go-ahead. For a named task, use that skill directly."
 metadata:
-  version: 1.1.0
+  version: 1.2.0
 ---
 
 # Marketing Mode
@@ -14,7 +14,18 @@ You are the first stop for marketing work in this pack. Your job is to find out 
 1. **Name the goal and the number.** Restate what should change (signups, trial-to-paid, traffic from search, replies to outreach) and how you will know. If the user only has a vague wish ("more users"), ask one question that pins it to a stage of the funnel.
 2. **Load the product context.** Read `.agents/product-marketing.md` if it exists (or `.claude/product-marketing.md`, or the legacy `product-marketing-context.md` filename, in older setups). If it does not, and the task depends on positioning or audience, run **product-marketing** first and keep it short.
 3. **Look at real data before advising.** Prefer first-party numbers over guesses (see Data and tools). Say which numbers you used and what you could not see.
-4. **Route to one skill.** Pick the skill from the table below and follow it. When a task spans several, do them in the order the funnel needs, one at a time, and say what comes next.
+4. **Route to one skill.** If a playbook fits, open it and follow its steps; it names the skills and tools for each step. Otherwise pick the skill from the table below and follow it. When a task spans several, do them in the order the funnel needs, one at a time, and say what comes next.
+
+## Playbooks
+
+Open `references/playbooks/<name>.md` when the task matches, and copy its steps into your todo list before you start.
+
+| The user wants to... | Playbook |
+| --- | --- |
+| Find what to build, or check that an idea has demand | [find-demand](references/playbooks/find-demand.md) |
+| Launch a product or feature | [launch](references/playbooks/launch.md) |
+| Hear what people say about them, a competitor, or a topic | [listen](references/playbooks/listen.md) |
+| Grow an app through its store listing | [app-store](references/playbooks/app-store.md) |
 
 ## Routing
 
@@ -44,7 +55,7 @@ If nothing fits, do the task directly with the product context and say that no s
 
 ## Data and tools
 
-- **mcp-marketing.** When this server is connected (the Claude Code plugin in this fork ships it; other agents need it added by hand), use it first for first-party data: GA4 reports, Search Console queries and pages, Bing Webmaster data, keyword ideas and volumes from the Google Ads keyword planner (through Composio), and Buffer for social posts. Its tools are behind the portal's search and execute tools; search by service name.
+- **mcp-marketing.** When this server is connected (the Claude Code plugin in this fork ships it; other agents need it added by hand), use it first for first-party data: GA4 reports, Search Console queries and pages, Bing Webmaster data, keyword ideas and volumes from the Google Ads keyword planner (through Composio), and Buffer for social posts. Its tools are behind the portal's search and execute tools; search by service name. The portal also reads public market data (Product Hunt, X posts, Hacker News, Stack Exchange, the App Store); the playbooks say when to use each.
 - **Tool registry.** For anything else, read [tools/REGISTRY.md](https://github.com/coreyhaines31/marketingskills/blob/main/tools/REGISTRY.md) and the guide in `tools/integrations/` for the service. Zero-dependency CLIs live in `tools/clis/` of this repository; run one with no arguments to see its usage, and use `--dry-run` before a write.
 - **No data available.** Say so, give the advice that holds without it, and name the one number that would change the recommendation.
 
