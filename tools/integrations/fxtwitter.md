@@ -23,7 +23,8 @@ Use it whenever the user hands you an `x.com` or `twitter.com` post URL and you 
 
 - **Reading one post** (to quote it, reply to it, analyze its hook, or log a competitor's post): use FxTwitter
 - **Search and replies**: the unofficial v2 endpoints `/2/search` and `/2/conversation/<id>` (the endpoints behind the portal's `fxtwitter_search` and `fxtwitter_replies`) cover these, with no guarantees. Search indexes only part of X and can be switched off on X's side (it returns 503 with a message), so an empty or failed search is not evidence of anything
-- **A profile's recent posts or bulk pulls**: v1 has no endpoint for these, and the portal has no tool for them. For a reliable pull, use [ScrapeCreators](scrapecreators.md) or an Apify X actor, or the official X API
+- **A profile's recent posts**: `/2/profile/<handle>/statuses` returns the newest ~20 posts of a profile, reposts included, with a `cursor` to page back. It is v2 and unofficial like search, so treat it as best effort; an unknown handle comes back as `404` with an empty `results`. The portal has no tool for it
+- **Bulk pulls, and anything you monitor over time**: use [ScrapeCreators](scrapecreators.md) or an Apify X actor, or the official X API
 - **Protected (locked) accounts and deleted posts**: not available. On v1 a thread comes back as the single post you asked for; use `/2/conversation/<id>` for its replies
 
 ## Common Agent Operations
@@ -52,9 +53,18 @@ curl -s "https://api.fxtwitter.com/i/status/<id>" \
     }'
 ```
 
+### A profile's recent posts
+
+```bash
+curl -s "https://api.fxtwitter.com/2/profile/<handle>/statuses" \
+  | jq '.results[] | {url, created_at, text: .text[0:100], likes, reposts, replies}'
+```
+
+Paging takes the `cursor.bottom` of one response as a `cursor` parameter; `count` is ignored.
+
 ## Response Notes
 
-- Success is `{"code": 200, "message": "OK", "tweet": {...}}`. Check `.code == 200` before trusting the body
+- v1 success is `{"code": 200, "message": "OK", "tweet": {...}}`; v2 returns `{"code": 200, "results": [...], "cursor": {...}}` instead. Check `.code == 200` before trusting the body
 - A post that does not exist, is deleted, or is protected may come back as an HTML page with HTTP 200 rather than JSON. If `jq` fails to parse, treat the post as unavailable instead of retrying
 - `views` is often `null`, especially on older posts
 - `created_at` is in X's legacy format (`Tue Mar 21 20:50:14 +0000 2006`); `created_timestamp` is Unix seconds
