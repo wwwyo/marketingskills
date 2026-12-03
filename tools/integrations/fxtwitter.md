@@ -2,7 +2,7 @@
 
 Free, keyless JSON API for reading a single public X (Twitter) post from its URL: text, author, timestamps, engagement counts, media, quoted post, and poll. Run by the open-source [FixTweet](https://github.com/FixTweet/FxTwitter) project, the service behind `fxtwitter.com` link embeds. It is unofficial and volunteer-run, not an X product.
 
-Facts below were checked against the live API on 2026-11-19.
+The single-post (v1) facts below were checked against the live API on 2026-11-19. The v2 search and conversation notes were added on 2026-12-03; those endpoints are unofficial and can change or stop without notice.
 
 ## Capabilities
 
