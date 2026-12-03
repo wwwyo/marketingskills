@@ -8,7 +8,7 @@ Current versions of all skills. Agents can compare against local versions to che
 | ad-creative | 2.12.5 | 2026-11-09 |
 | ai-seo | 2.12.4 | 2026-11-12 |
 | analytics | 2.2.5 | 2026-11-09 |
-| aso | 2.0.6 | 2026-11-09 |
+| aso | 2.0.7 | 2026-12-03 |
 | attribution | 1.1.9 | 2026-11-09 |
 | churn-prevention | 2.0.6 | 2026-11-09 |
 | co-marketing | 2.0.6 | 2026-11-09 |
@@ -22,7 +22,7 @@ Current versions of all skills. Agents can compare against local versions to che
 | copywriting | 2.3.5 | 2026-11-09 |
 | cro | 2.0.6 | 2026-11-09 |
 | customer-research | 2.0.8 | 2026-11-09 |
-| demand-research | 1.5.0 | 2026-12-02 |
+| demand-research | 1.5.1 | 2026-12-03 |
 | directory-submissions | 2.1.7 | 2026-11-09 |
 | emails | 2.1.7 | 2026-11-09 |
 | events | 1.0.3 | 2026-11-09 |
@@ -57,10 +57,16 @@ Current versions of all skills. Agents can compare against local versions to che
 | signup | 2.0.3 | 2026-11-09 |
 | site-architecture | 2.1.3 | 2026-11-09 |
 | sms | 1.1.3 | 2026-11-09 |
-| social | 2.5.5 | 2026-12-03 |
+| social | 2.5.6 | 2026-12-03 |
 | video | 2.4.3 | 2026-11-09 |
 
 ## Recent Changes
+
+### 2.16.9 (2026-12-03)
+
+- **aso** (2.0.6 → 2.0.7): when the MCP portal offers `appstore_search` and `appstore_reviews`, read App Store ratings and reviews through them.
+- **demand-research** (1.5.0 → 1.5.1): when the MCP portal offers them, collect complaints with `appstore_search`, `appstore_reviews`, `stackexchange_search` and `hn_search` instead of reading pages by hand.
+- **social** (2.5.5 → 2.5.6): when the MCP portal offers an `hn_search` tool, search Hacker News with it instead of curl.
 
 ### 2.16.8 (2026-12-03)
 

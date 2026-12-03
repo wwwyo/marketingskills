@@ -2,7 +2,7 @@
 name: demand-research
 description: "When the user wants product, tool, or site ideas that people search for and no tool solves yet, or asks whether an idea has real demand, is growing, or is too crowded: complaints about existing tools turned into queries (global English and Japanese), keyword planner volumes, trend and bids, a look at who ranks, and a ranked shortlist. For tool design, see free-tools. For pages at scale, see programmatic-seo. For synthesizing reviews and interviews, see customer-research."
 metadata:
-  version: 1.5.0
+  version: 1.5.1
 ---
 
 # Demand Research
@@ -37,6 +37,8 @@ Collect complaints before you pull any numbers: about the jobs in the area the u
 - **Low ratings on the apps people use now.** 1 to 3 star reviews of the top free and paid apps in the App Store, Google Play, the Chrome Web Store, and G2 or Capterra. The lines that say "it can't do X" or "I still have to do Y by hand" are the gaps.
 - **"Is there a tool that…?" questions.** Reddit, Stack Exchange, and Quora for global; Yahoo!知恵袋 and X for Japan. Keep the ones left unanswered, or answered only with a workaround.
 - **Workarounds people describe.** A spreadsheet, a script, a paid service, or doing it by hand for a job a tool could do.
+
+If the `mcp-marketing` MCP portal has these tools, use them rather than reading pages by hand: `appstore_search` and `appstore_reviews` (set `max_rating: 3` for the low ratings) for the App Store, `stackexchange_search` (`site: softwarerecs`, `no_accepted_answer: true`) for unanswered "is there a tool" questions, and `hn_search` for Hacker News.
 
 Write each complaint down as the job, what fails, who says it, and a link to where you read it. Quote the words people use, and leave out usernames. Write down whether the people complaining already pay for this job, and how much (a plan they are on, a fee per use, a service they hire), with where you read it. A complaint about being charged at all, or a request for a free option, is a sign they would not pay. Judge a complaint by its share first: write down how many of the reviews or threads you read raise it, with the total ("9 of 40 low ratings"). Keep it when it shows up in more than one place and either its share is large (as a rough guide, 3 in 10 of what you read or more) or its count is large in its own right (120 of 4,000 reviews is a small share but many people). Drop it only when both its share and its count are small, however loud. A fixed count alone misleads because an app with thousands of reviews has a few of every complaint; market size is checked in step 2, so do not drop a complaint here for its count alone.
 
