@@ -2,7 +2,7 @@
 name: aso
 description: "When the user wants to audit or optimize an App Store or Google Play listing, or asks which title, keywords, or screenshots to pick or why downloads are low: subtitle, description, ratings, and comparing listings with competitors."
 metadata:
-  version: 2.0.6
+  version: 2.0.7
 ---
 
 # ASO Audit
@@ -39,7 +39,7 @@ If the user gives an app name instead of a URL, search the web for:
 
 ### Fetch the listing
 
-Use WebFetch to retrieve the listing page. Extract every available field:
+Use WebFetch to retrieve the listing page. Extract every available field. For an App Store app, if the `mcp-marketing` MCP portal has `appstore_search` and `appstore_reviews` tools, use them for the rating, rating count, and recent reviews (up to 500, newest first, per country):
 
 **Apple App Store fields:**
 
