@@ -23,7 +23,7 @@ Use it whenever the user hands you an `x.com` or `twitter.com` post URL and you 
 
 - **Reading one post** (to quote it, reply to it, analyze its hook, or log a competitor's post): use FxTwitter
 - **Search and replies**: the unofficial v2 endpoints `/2/search` and `/2/conversation/<id>` (the endpoints behind the portal's `fxtwitter_search` and `fxtwitter_replies`) cover these, with no guarantees. Search indexes only part of X and can be switched off on X's side (it returns 503 with a message), so an empty or failed search is not evidence of anything
-- **A profile's recent posts**: `/2/profile/<handle>/statuses` returns the newest ~20 posts of a profile, reposts included, with a `cursor` to page back. It is v2 and unofficial like search, so treat it as best effort; an unknown handle comes back as `404` with an empty `results`. The portal has no tool for it
+- **A profile's recent posts**: `/2/profile/<handle>/statuses` returns the newest ~20 posts of a profile, reposts included, with a `cursor` to page back. It is v2 and unofficial like search, so treat it as best effort: the same handle came back `200`, then `404`, then `200` on repeat, so wait and retry a `404` before you conclude the handle does not exist. The portal has no tool for it
 - **Bulk pulls, and anything you monitor over time**: use [ScrapeCreators](scrapecreators.md) or an Apify X actor, or the official X API
 - **Protected (locked) accounts and deleted posts**: not available. On v1 a thread comes back as the single post you asked for; use `/2/conversation/<id>` for its replies
 
