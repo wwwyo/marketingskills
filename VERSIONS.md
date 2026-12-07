@@ -35,7 +35,7 @@ Current versions of all skills. Agents can compare against local versions to che
 | marketing-council | 1.0.3 | 2026-11-09 |
 | marketing-ideas | 2.0.5 | 2026-11-09 |
 | marketing-loops | 1.8.4 | 2026-11-09 |
-| marketing-mode | 1.3.0 | 2026-12-03 |
+| marketing-mode | 1.3.1 | 2026-12-07 |
 | marketing-plan | 1.2.5 | 2026-11-09 |
 | marketing-psychology | 2.0.3 | 2026-11-09 |
 | offers | 1.0.6 | 2026-11-09 |
@@ -61,6 +61,11 @@ Current versions of all skills. Agents can compare against local versions to che
 | video | 2.4.3 | 2026-11-09 |
 
 ## Recent Changes
+
+### 2.16.12 (2026-12-07)
+
+- **Plugin**: the Claude Code plugin manifest no longer declares the `mcp-marketing` MCP server. In Claude Code, connect it as a claude.ai connector instead; the plugin's copy of the same server showed up as a duplicate that asked for authentication. The Codex plugin is unchanged.
+- **marketing-mode** (1.3.0 → 1.3.1): says to connect `mcp-marketing` in Claude Code as a claude.ai connector rather than through the plugin.
 
 ### 2.16.11 (2026-12-03)
 
