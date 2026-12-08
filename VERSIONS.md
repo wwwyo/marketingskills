@@ -35,7 +35,7 @@ Current versions of all skills. Agents can compare against local versions to che
 | marketing-council | 1.0.3 | 2026-11-09 |
 | marketing-ideas | 2.0.5 | 2026-11-09 |
 | marketing-loops | 1.8.4 | 2026-11-09 |
-| marketing-mode | 1.3.0 | 2026-12-03 |
+| marketing-mode | 1.4.0 | 2026-12-08 |
 | marketing-plan | 1.2.5 | 2026-11-09 |
 | marketing-psychology | 2.0.3 | 2026-11-09 |
 | offers | 1.0.6 | 2026-11-09 |
@@ -61,6 +61,10 @@ Current versions of all skills. Agents can compare against local versions to che
 | video | 2.4.3 | 2026-11-09 |
 
 ## Recent Changes
+
+### 2.16.12 (2026-12-08)
+
+- **marketing-mode** (1.3.0 → 1.4.0): adds Monid, the paid data endpoints on the MCP portal, for sources the free tools do not reach (Reddit, LinkedIn, TikTok, Instagram, Google results, scraping, enrichment). The listen and find-demand playbooks point to it, and `references/monid.md` says to show the estimated cost and wait for the user's go before each run.
 
 ### 2.16.11 (2026-12-03)
 
