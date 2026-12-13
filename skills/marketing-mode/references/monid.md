@@ -19,7 +19,7 @@ Reach for Monid only after the free sources. Use the Marketing tools (App Store,
 3. **Run with a cap.** `monid_run` without asking the user first, with `maxCost` set to the price from `monid_inspect` and a `tag` naming the task so the runs can be found later. If it returns `RUNNING`, poll `monid_get_run`.
 4. **Handle the answer.**
    - `BLOCKED` with an insufficient balance: tell the user and stop. Topping up is theirs to do in the Monid dashboard; do not call `monid_topup` or `monid_redeem_promo_code` unless they ask.
-   - `MAX_COST_EXCEEDED`: run again with `maxCost` at the new estimate.
+   - `MAX_COST_EXCEEDED`: run again once with `maxCost` at the new estimate. If that run is refused for cost too, stop and tell the user the endpoint and the latest estimate.
    - Empty or wrong output on correct input: report it, and use `monid_dispute` only if the user agrees.
 
 In your report, say which endpoints you ran and what they cost.

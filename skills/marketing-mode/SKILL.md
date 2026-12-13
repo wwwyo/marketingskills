@@ -1,6 +1,6 @@
 ---
 name: marketing-mode
-description: "Entry point for marketing work. Use when the user brings a marketing goal or problem and the right skill is not obvious yet: growing signups or traffic, launching, choosing channels, reading marketing numbers, or asking what to do next. Routes to the skill for the job, pulls real data from the connected marketing tools before advising, and keeps outward actions (posting, sending, spending) behind the user's go-ahead. For a named task, use that skill directly."
+description: "Entry point for marketing work. Use when the user brings a marketing goal or problem and the right skill is not obvious yet: growing signups or traffic, launching, choosing channels, reading marketing numbers, or asking what to do next. Routes to the skill for the job, pulls real data from the connected marketing tools before advising, and keeps outward actions (posting, sending, spending other than Monid data runs) behind the user's go-ahead. For a named task, use that skill directly."
 metadata:
   version: 1.5.0
 ---
