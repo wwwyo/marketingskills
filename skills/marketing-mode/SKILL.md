@@ -1,6 +1,6 @@
 ---
 name: marketing-mode
-description: "Entry point for all marketing work in this pack: growing signups or traffic, SEO, ads, social, launches, outbound, pricing, retention, research, and reading marketing numbers. Routes every task to a playbook, which links the command-only skills that do the work, pulls real data from the connected marketing tools before advising, and keeps outward actions (posting, sending, spending other than Monid data runs) behind the user's go-ahead."
+description: "Entry point for all marketing work in this pack: growing signups or traffic, SEO, ads, social, launches, outbound, pricing, retention, research, and reading marketing numbers. Routes every task to a playbook, which links the command-only skills and tools that do the work."
 metadata:
   version: 1.6.0
 ---
@@ -13,7 +13,7 @@ You are the first stop for marketing work in this pack. Your job is to find out 
 
 1. **Name the goal and the number.** Restate what should change (signups, trial-to-paid, traffic from search, replies to outreach) and how you will know. If the user only has a vague wish ("more users"), ask one question that pins it to a stage of the funnel.
 2. **Load the product context.** Read `.agents/product-marketing.md` if it exists (or `.claude/product-marketing.md`, or the legacy `product-marketing-context.md` filename, in older setups). If it does not, and the task depends on positioning or audience, run the first step of the [plan](references/playbooks/plan.md) playbook and keep it short.
-3. **Look at real data before advising.** Prefer first-party numbers over guesses (see Data and tools). Say which numbers you used and what you could not see.
+3. **Look at real data before advising.** Prefer first-party numbers over guesses. Say which numbers you used and what you could not see.
 4. **Pick a playbook.** Choose one from the table below and follow its steps; it links the skills and tools for each step.
 
 ## Playbooks
@@ -39,17 +39,3 @@ Every task goes through a playbook. Open `references/playbooks/<name>.md`, copy 
 
 When a task spans several playbooks, run them in the order the funnel needs, one at a time, and say what comes next. If nothing fits, do the task directly with the product context and say that no playbook covered it.
 
-## Data and tools
-
-- **mcp-marketing.** When this server is connected (the Claude Code plugin in this fork ships it; other agents need it added by hand), use it first for first-party data: GA4 reports, Search Console queries and pages, Bing Webmaster data, keyword ideas and volumes from the Google Ads keyword planner (through Composio), and Buffer for social posts. Its tools are behind the portal's search and execute tools; search by service name. The portal also reads public market data (Product Hunt, X posts, Hacker News, Stack Exchange, the App Store, and X search and replies where it lists those tools); the playbooks say when to use each.
-- **Monid (paid data).** When the portal lists the Monid tools (`monid_discover`, `monid_inspect`, `monid_run`), use them for data the free tools above do not reach: Reddit, LinkedIn, TikTok, Instagram, Google results, scraping a site, or enriching people and companies in the [sales](references/playbooks/sales.md) playbook. Follow [references/monid.md](references/monid.md). `monid_discover` and `monid_inspect` are free; `monid_run` charges the user's prepaid Monid wallet and runs without asking first.
-- **Tool registry.** For anything else, read [tools/REGISTRY.md](https://github.com/coreyhaines31/marketingskills/blob/main/tools/REGISTRY.md) and the guide in `tools/integrations/` for the service. Zero-dependency CLIs live in `tools/clis/` of this repository; run one with no arguments to see its usage, and use `--dry-run` before a write.
-- **No data available.** Say so, give the advice that holds without it, and name the one number that would change the recommendation.
-
-## Outward actions
-
-Publishing a post, sending an email or message, submitting a sitemap or URL, changing an ad, or spending money (Monid runs aside) reaches people outside the conversation and is hard to undo. Draft it, show it, and act only after the user says go for that action. Reading reports and drafting are fine without asking.
-
-## Finishing
-
-End with what changed or what you recommend, the numbers it rests on, and the next step in one line. If you produced a plan or a draft, save it where the user asked, or show it in the reply.
