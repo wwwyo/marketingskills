@@ -1,8 +1,14 @@
 ---
 name: marketing-mode
+<<<<<<< HEAD
 description: "Entry point for all marketing work in this pack: growing signups or traffic, SEO, ads, social, launches, outbound, pricing, retention, research, and reading marketing numbers. Routes every task to a playbook, which links the command-only skills that do the work, pulls real data from the connected marketing tools before advising, and keeps outward actions (posting, sending, spending other than Monid data runs) behind the user's go-ahead."
 metadata:
   version: 1.6.0
+=======
+description: "Entry point for marketing work. Use when the user brings a marketing goal or problem and the right skill is not obvious yet: growing signups or traffic, launching, choosing channels, reading marketing numbers, or asking what to do next. Routes to the skill for the job, pulls real data from the connected marketing tools before advising, and keeps outward actions (posting, sending, spending other than Monid data runs) behind the user's go-ahead. For a named task, use that skill directly."
+metadata:
+  version: 1.5.0
+>>>>>>> origin/main
 ---
 
 # Marketing Mode
@@ -20,6 +26,7 @@ You are the first stop for marketing work in this pack. Your job is to find out 
 
 Every task goes through a playbook. Open `references/playbooks/<name>.md`, copy its steps into your todo list, and follow the skills it links. The other skills in this pack are command only: you reach them through those links, not by name. Tool names in the playbooks are the Marketing server's own; the portal may show them with a prefix (such as `marketing_appstore_search`), so search for the name.
 
+<<<<<<< HEAD
 | Stage | The user wants to... | Playbook |
 | --- | --- | --- |
 | Discover | Find what to build from unmet demand, or check that an idea has demand | [find-demand](references/playbooks/find-demand.md) |
@@ -36,13 +43,25 @@ Every task goes through a playbook. Open `references/playbooks/<name>.md`, copy 
 | Convert | Decide what to charge and how to ask for it | [monetize](references/playbooks/monetize.md) |
 | Retain | Activate, keep, and grow through customers | [retain](references/playbooks/retain.md) |
 | Measure | Track, attribute, test, or check whether a number is right | [measure](references/playbooks/measure.md) |
+=======
+| The user wants to... | Playbook |
+| --- | --- |
+| Find what to build from unmet demand, or check that an idea has demand | [find-demand](references/playbooks/find-demand.md) |
+| Launch a product or feature | [launch](references/playbooks/launch.md) |
+| Hear what people say about them, a competitor, or a topic, or collect precedents (posts, videos, products) for something they plan | [research](references/playbooks/research.md) |
+| Grow an app through its store listing | [app-store](references/playbooks/app-store.md) |
+>>>>>>> origin/main
 
 When a task spans several playbooks, run them in the order the funnel needs, one at a time, and say what comes next. If nothing fits, do the task directly with the product context and say that no playbook covered it.
 
 ## Data and tools
 
 - **mcp-marketing.** When this server is connected (the Claude Code plugin in this fork ships it; other agents need it added by hand), use it first for first-party data: GA4 reports, Search Console queries and pages, Bing Webmaster data, keyword ideas and volumes from the Google Ads keyword planner (through Composio), and Buffer for social posts. Its tools are behind the portal's search and execute tools; search by service name. The portal also reads public market data (Product Hunt, X posts, Hacker News, Stack Exchange, the App Store, and X search and replies where it lists those tools); the playbooks say when to use each.
+<<<<<<< HEAD
 - **Monid (paid data).** When the portal lists the Monid tools (`monid_discover`, `monid_inspect`, `monid_run`), use them for data the free tools above do not reach: Reddit, LinkedIn, TikTok, Instagram, Google results, scraping a site, or enriching people and companies in the [sales](references/playbooks/sales.md) playbook. Follow [references/monid.md](references/monid.md). `monid_discover` and `monid_inspect` are free; `monid_run` charges the user's prepaid Monid wallet and runs without asking first.
+=======
+- **Monid (paid data).** When the portal lists the Monid tools (`monid_discover`, `monid_inspect`, `monid_run`), use them for data the free tools above do not reach: Reddit, LinkedIn, TikTok, Instagram, Google results, scraping a site, or enriching people and companies for **prospecting**. Follow [references/monid.md](references/monid.md). `monid_discover` and `monid_inspect` are free; `monid_run` charges the user's prepaid Monid wallet and runs without asking first.
+>>>>>>> origin/main
 - **Tool registry.** For anything else, read [tools/REGISTRY.md](https://github.com/coreyhaines31/marketingskills/blob/main/tools/REGISTRY.md) and the guide in `tools/integrations/` for the service. Zero-dependency CLIs live in `tools/clis/` of this repository; run one with no arguments to see its usage, and use `--dry-run` before a write.
 - **No data available.** Say so, give the advice that holds without it, and name the one number that would change the recommendation.
 
