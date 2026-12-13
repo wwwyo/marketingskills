@@ -2,7 +2,7 @@
 name: marketing-mode
 description: "Entry point for marketing work. Use when the user brings a marketing goal or problem and the right skill is not obvious yet: growing signups or traffic, launching, choosing channels, reading marketing numbers, or asking what to do next. Routes to the skill for the job, pulls real data from the connected marketing tools before advising, and keeps outward actions (posting, sending, spending) behind the user's go-ahead. For a named task, use that skill directly."
 metadata:
-  version: 1.4.1
+  version: 1.5.0
 ---
 
 # Marketing Mode
@@ -22,9 +22,9 @@ Open `references/playbooks/<name>.md` when the task matches, and copy its steps 
 
 | The user wants to... | Playbook |
 | --- | --- |
-| Find what to build, or check that an idea has demand | [find-demand](references/playbooks/find-demand.md) |
+| Find what to build from unmet demand, or check that an idea has demand | [find-demand](references/playbooks/find-demand.md) |
 | Launch a product or feature | [launch](references/playbooks/launch.md) |
-| Hear what people say about them, a competitor, or a topic | [listen](references/playbooks/listen.md) |
+| Hear what people say about them, a competitor, or a topic, or collect precedents (posts, videos, products) for something they plan | [research](references/playbooks/research.md) |
 | Grow an app through its store listing | [app-store](references/playbooks/app-store.md) |
 
 ## Routing
