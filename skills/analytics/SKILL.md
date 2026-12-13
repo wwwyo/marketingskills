@@ -242,7 +242,7 @@ Partner links break most often because each deal gets named on the spot. Fix the
 | Affiliate | `{partner}` | `affiliate` | `{partner}-affiliate` | placement, if they have several |
 | Community | `{community}` | `community` | `{community}-{program}` | the channel or post, if known |
 
-- **Use `creator` as the medium for paid creator deals**, not [social](../social/SKILL.md) (which mixes them with your organic posts) or [video](../video/SKILL.md) (which mixes them with paid video ads). The platform goes in `utm_source`.
+- **Use `creator` as the medium for paid creator deals**, not `social` (which mixes them with your organic posts) or `video` (which mixes them with paid video ads). The platform goes in `utm_source`.
 - **One link per placement.** A newsletter that runs you on two dates gets two links, so each date's clicks stay separate. The monthly `utm_campaign` rolls them up.
 - **Add a custom channel group in GA4.** GA4's default grouping sends mediums like `newsletter`, `creator`, `podcast`, and `community` to Unassigned (only `affiliate` and `email` map to a default channel). Create a channel group with a rule per medium so partner traffic shows up as its own channels.
 - Podcast and video links often aren't clickable, so pair the UTM link with a promo code or vanity URL. See [influencer-marketing](../influencer-marketing/SKILL.md) for the rest of partner measurement.

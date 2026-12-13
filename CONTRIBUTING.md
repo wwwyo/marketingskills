@@ -22,6 +22,7 @@ Every skill needs a `SKILL.md` file with YAML frontmatter:
 ---
 name: your-skill-name
 description: When to use this skill. Include trigger phrases and keywords that help agents identify relevant tasks.
+disable-model-invocation: true
 ---
 
 # Your Skill Name
@@ -30,6 +31,8 @@ Instructions for the agent go here...
 ```
 
 Optional frontmatter fields: `license` (default: MIT), `metadata` (author, version, etc.)
+
+Every skill except `marketing-mode` sets `disable-model-invocation: true`, so only the entry skill loads by itself. Link your new skill from at least one playbook in `skills/marketing-mode/references/playbooks/` (as `../../../your-skill-name/SKILL.md`); `scripts/check-versions.mjs` fails the PR if the flag or the link is missing.
 
 ### 3. Follow the naming conventions
 
