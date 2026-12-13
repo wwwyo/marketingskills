@@ -40,10 +40,10 @@ The 13-section plan structure stays consistent across client types. What changes
 - Tier upgrades, seat expansion, usage-based add-ons
 
 ### Skills emphasis
-- `cold-email`, `programmatic-seo`, `competitors`, `seo-audit`, `ai-seo`
-- `ads` weighted toward LinkedIn + Google
-- `emails` for trial nurture + lifecycle
-- `pricing` for tier optimization
+- [cold-email](../../cold-email/SKILL.md), [programmatic-seo](../../programmatic-seo/SKILL.md), [competitors](../../competitors/SKILL.md), [seo-audit](../../seo-audit/SKILL.md), [ai-seo](../../ai-seo/SKILL.md)
+- [ads](../../ads/SKILL.md) weighted toward LinkedIn + Google
+- [emails](../../emails/SKILL.md) for trial nurture + lifecycle
+- [pricing](../../pricing/SKILL.md) for tier optimization
 
 ### Tier-1 budget priority
 - SEO + content > everything else
@@ -93,10 +93,10 @@ The 13-section plan structure stays consistent across client types. What changes
 - In-app upsells
 
 ### Skills emphasis
-- `onboarding`, `paywalls`, `emails`
-- `ads`, `ad-creative` (heavy creative iteration)
-- `referrals`
-- `pricing` for annual default + tier consolidation
+- [onboarding](../../onboarding/SKILL.md), [paywalls](../../paywalls/SKILL.md), [emails](../../emails/SKILL.md)
+- [ads](../../ads/SKILL.md), [ad-creative](../../ad-creative/SKILL.md) (heavy creative iteration)
+- [referrals](../../referrals/SKILL.md)
+- [pricing](../../pricing/SKILL.md) for annual default + tier consolidation
 
 ### Tier-1 budget priority
 - ASO first (highest organic leverage)
@@ -143,11 +143,11 @@ The 13-section plan structure stays consistent across client types. What changes
 - Annual plan default for software
 
 ### Skills emphasis
-- `seo-audit` for Shopify product pages
-- `emails` for both hardware post-purchase and software lifecycle
-- `referrals` with gifting layer
-- `pricing` for blended-bundle math
-- `ads` with creative-heavy Meta presence
+- [seo-audit](../../seo-audit/SKILL.md) for Shopify product pages
+- [emails](../../emails/SKILL.md) for both hardware post-purchase and software lifecycle
+- [referrals](../../referrals/SKILL.md) with gifting layer
+- [pricing](../../pricing/SKILL.md) for blended-bundle math
+- [ads](../../ads/SKILL.md) with creative-heavy Meta presence
 
 ### Tier-1 budget priority
 - Shopify product page optimization
@@ -194,10 +194,10 @@ The 13-section plan structure stays consistent across client types. What changes
 - Lead-gen vs. transaction-fee monetization
 
 ### Skills emphasis
-- `programmatic-seo` for city pages, vertical pages
-- `cold-email` for supply-side recruitment
-- `referrals` for both sides
-- `pricing` for take-rate decisions
+- [programmatic-seo](../../programmatic-seo/SKILL.md) for city pages, vertical pages
+- [cold-email](../../cold-email/SKILL.md) for supply-side recruitment
+- [referrals](../../referrals/SKILL.md) for both sides
+- [pricing](../../pricing/SKILL.md) for take-rate decisions
 
 ### Tier-1 budget priority
 - Programmatic SEO build for one side
@@ -243,10 +243,10 @@ The 13-section plan structure stays consistent across client types. What changes
 - Support / SLA upsells
 
 ### Skills emphasis
-- `programmatic-seo` for docs
-- Less emphasis on traditional `ads`
-- Heavy `content-strategy` + technical content
-- `cold-email` to engineering leads at target companies
+- [programmatic-seo](../../programmatic-seo/SKILL.md) for docs
+- Less emphasis on traditional [ads](../../ads/SKILL.md)
+- Heavy [content-strategy](../../content-strategy/SKILL.md) + technical content
+- [cold-email](../../cold-email/SKILL.md) to engineering leads at target companies
 
 ### Tier-1 budget priority
 - Docs + technical content production
@@ -294,8 +294,8 @@ The 13-section plan structure stays consistent across client types. What changes
 
 ### Skills emphasis
 - Light traditional marketing
-- Heavy `product-marketing`, `sales-enablement`, `pricing`
-- `cold-email` to specific researchers / practitioners
+- Heavy [product-marketing](../../product-marketing/SKILL.md), [sales-enablement](../../sales-enablement/SKILL.md), [pricing](../../pricing/SKILL.md)
+- [cold-email](../../cold-email/SKILL.md) to specific researchers / practitioners
 - PR + investor marketing
 
 ### Tier-1 budget priority
@@ -342,10 +342,10 @@ The 13-section plan structure stays consistent across client types. What changes
 - Subscription option for repeat purchases
 
 ### Skills emphasis
-- `ads` + `ad-creative` (heavy weight)
-- `emails` for post-purchase + abandoned cart
-- `referrals` with gifting
-- `pricing` for bundles + subscription option
+- [ads](../../ads/SKILL.md) + [ad-creative](../../ad-creative/SKILL.md) (heavy weight)
+- [emails](../../emails/SKILL.md) for post-purchase + abandoned cart
+- [referrals](../../referrals/SKILL.md) with gifting
+- [pricing](../../pricing/SKILL.md) for bundles + subscription option
 
 ### Tier-1 budget priority
 - Shopify storefront optimization

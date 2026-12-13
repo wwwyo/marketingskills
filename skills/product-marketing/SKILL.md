@@ -1,8 +1,9 @@
 ---
 name: product-marketing
 description: "When the user wants to create or update the product marketing context doc (.agents/product-marketing.md), or asks what belongs in it or whether positioning or ICP is clear enough: product, ICP, positioning, competitors, customer language, brand voice. Use it before other marketing skills on a new project, when the audience or positioning changes, and to log learnings."
+disable-model-invocation: true
 metadata:
-  version: 2.2.3
+  version: 2.2.4
 ---
 
 # Product Marketing Context
@@ -128,7 +129,7 @@ Build this from copy that already performed and from the founder's own writing, 
 - Current metrics (if known)
 
 ### 13. Paid Ads (optional, only if they run ads)
-The **ads** skill reads this so the user doesn't re-explain the account every session.
+The [ads](../ads/SKILL.md) skill reads this so the user doesn't re-explain the account every session.
 - Margin reality: the target CPA or ROAS that keeps the business profitable, and the hard floor (the ROAS below which, or CPA above which, to flag immediately)
 - Budget and pacing: monthly budget and acceptable daily variance
 - Conversion truth: which conversion actions count and what each is worth, known tracking weaknesses (lag, double counting, offline gaps), and what separates a good lead from a form fill
@@ -307,7 +308,7 @@ The Changelog records how the document changed. **Learnings** records what the t
 
 **When to retire an entry:** a later test contradicts it, the product or market changed underneath it (new pricing, new ICP), or it hasn't been relevant for two quarters. Change the status to `retired` and add a line saying why, rather than deleting it, so nobody re-tests a settled question. Move retired rows to the bottom, and archive them once the table passes about 20 active rows.
 
-**Who writes it:** any skill that finishes a test, campaign, or postmortem may propose a row. Show the proposed row to the user and add it on approval, with a version bump and a Changelog line like any other substantive change. Loops that run on a schedule do this through their session-end step (see **marketing-loops**).
+**Who writes it:** any skill that finishes a test, campaign, or postmortem may propose a row. Show the proposed row to the user and add it on approval, with a version bump and a Changelog line like any other substantive change. Loops that run on a schedule do this through their session-end step (see [marketing-loops](../marketing-loops/SKILL.md)).
 
 ---
 

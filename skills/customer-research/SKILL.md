@@ -1,8 +1,9 @@
 ---
 name: customer-research
 description: "When the user wants to run or synthesize customer research, or asks what customer quotes, reviews, or feedback really mean, what is safe to conclude, and what to ask next: interviews, surveys, voice of customer, personas, JTBD, mining Reddit and reviews. For copy from research, see copywriting. For acting on it in pages, see cro."
+disable-model-invocation: true
 metadata:
-  version: 2.0.8
+  version: 2.0.9
 ---
 
 # Customer Research
@@ -296,13 +297,13 @@ Don't ask all five at once — lead with #1 and #2, then follow up as needed.
 
 | When to hand off | Skill |
 |-----------------|-------|
-| Writing copy informed by the research | `copywriting` |
-| Optimizing a page using VOC insights | `cro` |
-| Building a competitor comparison page | `competitors` |
-| Creating a churn prevention strategy from churn research | `churn-prevention` |
-| Planning paid ads informed by research | `ads` |
-| Writing cold email using research on pain/trigger | `cold-email` |
-| Translating customer research into an ICP for outbound | `prospecting` |
-| Planning content based on discovered topics | `content-strategy` |
-| Rolling research into a comprehensive marketing plan | `marketing-plan` |
-| Sizing the market (TAM/SAM/SOM) — see the market-sizing reference | `marketing-plan` |
+| Writing copy informed by the research | [copywriting](../copywriting/SKILL.md) |
+| Optimizing a page using VOC insights | [cro](../cro/SKILL.md) |
+| Building a competitor comparison page | [competitors](../competitors/SKILL.md) |
+| Creating a churn prevention strategy from churn research | [churn-prevention](../churn-prevention/SKILL.md) |
+| Planning paid ads informed by research | [ads](../ads/SKILL.md) |
+| Writing cold email using research on pain/trigger | [cold-email](../cold-email/SKILL.md) |
+| Translating customer research into an ICP for outbound | [prospecting](../prospecting/SKILL.md) |
+| Planning content based on discovered topics | [content-strategy](../content-strategy/SKILL.md) |
+| Rolling research into a comprehensive marketing plan | [marketing-plan](../marketing-plan/SKILL.md) |
+| Sizing the market (TAM/SAM/SOM) — see the market-sizing reference | [marketing-plan](../marketing-plan/SKILL.md) |

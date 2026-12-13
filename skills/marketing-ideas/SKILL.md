@@ -1,8 +1,9 @@
 ---
 name: marketing-ideas
 description: "When the user wants marketing ideas or growth tactics for a software product, or asks what to try to get attention or the next customers with little time or budget, or after the obvious channels. Draws on a library of 139 ideas. For a specific channel, see that skill (ads, social, emails, and others). For a full plan, see marketing-plan."
+disable-model-invocation: true
 metadata:
-  version: 2.0.5
+  version: 2.0.6
 ---
 
 # Marketing Ideas for SaaS
@@ -163,10 +164,10 @@ When recommending ideas, provide for each:
 
 ## Related Skills
 
-- **marketing-plan**: When the user wants a comprehensive plan instead of standalone ideas. Section 12 of the plan cross-references all 139 ideas here against AARRR stages and client-specific status.
-- **programmatic-seo**: For scaling SEO content (#4)
-- **competitors**: For comparison pages (#11)
-- **reverse-engineer-marketing**: For ideas drawn from how a specific company grew, with plays to copy
-- **emails**: For email marketing tactics
-- **free-tools**: For engineering as marketing (#15)
-- **referrals**: For viral growth (#93)
+- [marketing-plan](../marketing-plan/SKILL.md): When the user wants a comprehensive plan instead of standalone ideas. Section 12 of the plan cross-references all 139 ideas here against AARRR stages and client-specific status.
+- [programmatic-seo](../programmatic-seo/SKILL.md): For scaling SEO content (#4)
+- [competitors](../competitors/SKILL.md): For comparison pages (#11)
+- [reverse-engineer-marketing](../reverse-engineer-marketing/SKILL.md): For ideas drawn from how a specific company grew, with plays to copy
+- [emails](../emails/SKILL.md): For email marketing tactics
+- [free-tools](../free-tools/SKILL.md): For engineering as marketing (#15)
+- [referrals](../referrals/SKILL.md): For viral growth (#93)

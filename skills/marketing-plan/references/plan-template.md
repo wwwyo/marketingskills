@@ -170,7 +170,7 @@ Week-by-week breakdown of the ships in the first quarter.
 Quarter-by-quarter outcome state (Q1 / Q2 / Q3 / Q4).
 
 ### Skills + tools
-- **Skills:** list relevant marketing-skills repo skills (`seo-audit`, `ai-seo`, `ads`, `social`, `competitors`, etc.)
+- **Skills:** list relevant marketing-skills repo skills ([seo-audit](../../seo-audit/SKILL.md), [ai-seo](../../ai-seo/SKILL.md), [ads](../../ads/SKILL.md), [social](../../social/SKILL.md), [competitors](../../competitors/SKILL.md), etc.)
 - **MCPs / APIs:** list connections (Ahrefs API, GA4 MCP, Typefully MCP, Stripe MCP for LTV math, etc.)
 
 ---
@@ -191,7 +191,7 @@ Quarter-by-quarter outcome state (Q1 / Q2 / Q3 / Q4).
 - Paywall + pricing review (often Activation × Revenue)
 
 ### Skills + tools
-`onboarding`, `signup`, `paywalls`, `copywriting`, `marketing-website-design`, `ab-testing`, etc.
+[onboarding](../../onboarding/SKILL.md), [signup](../../signup/SKILL.md), [paywalls](../../paywalls/SKILL.md), [copywriting](../../copywriting/SKILL.md), `marketing-website-design`, [ab-testing](../../ab-testing/SKILL.md), etc.
 
 ---
 
@@ -211,7 +211,7 @@ Quarter-by-quarter outcome state (Q1 / Q2 / Q3 / Q4).
 - Annual plan default tests (cross-references to Revenue)
 
 ### Skills + tools
-`emails`, `churn-prevention`, `copywriting`, `paywalls`, etc.
+[emails](../../emails/SKILL.md), [churn-prevention](../../churn-prevention/SKILL.md), [copywriting](../../copywriting/SKILL.md), [paywalls](../../paywalls/SKILL.md), etc.
 
 ---
 
@@ -231,7 +231,7 @@ Quarter-by-quarter outcome state (Q1 / Q2 / Q3 / Q4).
 - Gifting flows (for consumer / hardware)
 
 ### Skills + tools
-`referrals`, `social`, `emails` (for ambassador lifecycle), `copywriting`, etc.
+[referrals](../../referrals/SKILL.md), [social](../../social/SKILL.md), [emails](../../emails/SKILL.md) (for ambassador lifecycle), [copywriting](../../copywriting/SKILL.md), etc.
 
 ---
 
@@ -265,7 +265,7 @@ Required table:
 These feed the budget math in Section 10. If any of these are unknown, flag in Section 13 as top open decision.
 
 ### Skills + tools
-`pricing`, `paywalls`, `sales-enablement`, `revops`, `ab-testing`, etc.
+[pricing](../../pricing/SKILL.md), [paywalls](../../paywalls/SKILL.md), [sales-enablement](../../sales-enablement/SKILL.md), [revops](../../revops/SKILL.md), [ab-testing](../../ab-testing/SKILL.md), etc.
 
 ---
 
@@ -383,7 +383,7 @@ Pull from `references/funding-stage-unlocks.md`.
 
 ## Section 12 — Tactical idea bank
 
-**Purpose:** Cross-reference all 139 ideas from the `marketing-ideas` skill against AARRR stages, with client-specific status.
+**Purpose:** Cross-reference all 139 ideas from the [marketing-ideas](../../marketing-ideas/SKILL.md) skill against AARRR stages, with client-specific status.
 
 **Length:** Long — tables can easily total 150+ rows.
 

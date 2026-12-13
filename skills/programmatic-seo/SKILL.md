@@ -1,8 +1,9 @@
 ---
 name: programmatic-seo
 description: "When the user wants SEO pages at scale from templates and data, or asks whether a page set will rank or look thin: location, integration, comparison, directory, and '[X] for [Y]' pages, each useful rather than thin. For SEO audits, see seo-audit. For content planning, see content-strategy."
+disable-model-invocation: true
 metadata:
-  version: 2.1.3
+  version: 2.1.4
 ---
 
 # Programmatic SEO
@@ -236,7 +237,7 @@ Watch for: Thin content warnings, Ranking drops, Manual actions, Crawl errors
 
 ## Related Skills
 
-- **seo-audit**: For auditing programmatic pages after launch
-- **schema**: For adding structured data
-- **site-architecture**: For page hierarchy, URL structure, and internal linking
-- **competitors**: For comparison page frameworks
+- [seo-audit](../seo-audit/SKILL.md): For auditing programmatic pages after launch
+- [schema](../schema/SKILL.md): For adding structured data
+- [site-architecture](../site-architecture/SKILL.md): For page hierarchy, URL structure, and internal linking
+- [competitors](../competitors/SKILL.md): For comparison page frameworks

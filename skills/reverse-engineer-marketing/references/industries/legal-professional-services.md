@@ -67,13 +67,13 @@ Load this pack when the target sells expertise by the hour, case, or engagement:
 
 | Play | Run it with |
 |---|---|
-| Practice area and location pages built around specific problems | **programmatic-seo**, **site-architecture** |
-| 24/7 intake with fast call, text, and chat follow-up | **revops**, **sms** |
-| Directory and ranking submissions | **directory-submissions** |
-| Thought leadership program: alerts, webinars, speaking | **content-strategy**, **events**, **public-relations** |
-| Referral partner program with other professionals | **co-marketing**, **referrals** |
-| Call tracking and case-value attribution | **conversion-tracking**, **attribution** |
-| FAQ and AI-answer coverage for common legal questions | **ai-seo** |
+| Practice area and location pages built around specific problems | [programmatic-seo](../../../programmatic-seo/SKILL.md), [site-architecture](../../../site-architecture/SKILL.md) |
+| 24/7 intake with fast call, text, and chat follow-up | [revops](../../../revops/SKILL.md), [sms](../../../sms/SKILL.md) |
+| Directory and ranking submissions | [directory-submissions](../../../directory-submissions/SKILL.md) |
+| Thought leadership program: alerts, webinars, speaking | [content-strategy](../../../content-strategy/SKILL.md), [events](../../../events/SKILL.md), [public-relations](../../../public-relations/SKILL.md) |
+| Referral partner program with other professionals | [co-marketing](../../../co-marketing/SKILL.md), [referrals](../../../referrals/SKILL.md) |
+| Call tracking and case-value attribution | [conversion-tracking](../../../conversion-tracking/SKILL.md), [attribution](../../../attribution/SKILL.md) |
+| FAQ and AI-answer coverage for common legal questions | [ai-seo](../../../ai-seo/SKILL.md) |
 
 ## Metrics to Ask About
 

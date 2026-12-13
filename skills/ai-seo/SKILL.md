@@ -1,8 +1,9 @@
 ---
 name: ai-seo
 description: "When the user wants to get cited and recommended in AI answers (ChatGPT, Perplexity, AI Overviews), or asks why AI cites a competitor, which content gets cited, or whether llms.txt or a page format is worth it: AEO, GEO, AI visibility, agent-readable sites. For technical and on-page SEO, see seo-audit. For structured data, see schema."
+disable-model-invocation: true
 metadata:
-  version: 2.12.4
+  version: 2.12.5
 ---
 
 # AI SEO
@@ -358,7 +359,7 @@ Structured data helps AI systems understand your content. Key schemas:
 | Reviews | `Review`, `AggregateRating` | Trust signals |
 | Organization | `Organization` | Entity recognition |
 
-No well-documented study isolates a schema lift on AI citations, so treat schema as context that helps engines parse your pages and expect no fixed lift from it. **Google's note**: structured data is "not required for generative AI search" but is recommended for overall SEO strategy. For implementation, use the **schema** skill.
+No well-documented study isolates a schema lift on AI citations, so treat schema as context that helps engines parse your pages and expect no fixed lift from it. **Google's note**: structured data is "not required for generative AI search" but is recommended for overall SEO strategy. For implementation, use the [schema](../schema/SKILL.md) skill.
 
 ---
 
@@ -491,10 +492,10 @@ For implementation, see the [tools registry](https://github.com/coreyhaines31/ma
 
 ## Related Skills
 
-- **seo-audit**: For traditional technical and on-page SEO audits; **link-building** for earning links and mentions on the third-party pages AI engines cite
-- **schema**: For implementing structured data that helps AI understand your content
-- **content-strategy**: For planning what content to create
-- **competitors**: For building comparison pages that get cited
-- **programmatic-seo**: For building SEO pages at scale
-- **copywriting**: For writing content that's both human-readable and AI-extractable
-- **lead-magnets**: For packaging an owned course or content library as an installable agent skill (different from public-site AI visibility)
+- [seo-audit](../seo-audit/SKILL.md): For traditional technical and on-page SEO audits; [link-building](../link-building/SKILL.md) for earning links and mentions on the third-party pages AI engines cite
+- [schema](../schema/SKILL.md): For implementing structured data that helps AI understand your content
+- [content-strategy](../content-strategy/SKILL.md): For planning what content to create
+- [competitors](../competitors/SKILL.md): For building comparison pages that get cited
+- [programmatic-seo](../programmatic-seo/SKILL.md): For building SEO pages at scale
+- [copywriting](../copywriting/SKILL.md): For writing content that's both human-readable and AI-extractable
+- [lead-magnets](../lead-magnets/SKILL.md): For packaging an owned course or content library as an installable agent skill (different from public-site AI visibility)

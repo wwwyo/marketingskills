@@ -56,7 +56,7 @@ Limits to state in the method notes:
 |---|---|
 | The target's site | Pricing, sign-up flow, docs, changelog dates, partner and affiliate pages, badges |
 | Wayback Machine | When pages and page families first appeared: `web.archive.org/cdx/search/cdx?url=target.com/templates/*&output=json&collapse=urlkey` lists archived URLs with their dates |
-| Ad libraries | Active ads, run dates, and landing pages (links from `ads`) |
+| Ad libraries | Active ads, run dates, and landing pages (links from [ads](../../ads/SKILL.md)) |
 | Google Trends | Relative brand interest by month, when no brand search volume is available |
 | AI assistants | The stage 2 AI answer checks, run by hand |
 | Search operators | `"made with target"`, `site:reddit.com "target"`, `site:target.com/compare` |
@@ -83,7 +83,7 @@ Use the prompt tracker the user has connected. It gives share of voice and citat
 
 | Option | Notes |
 |---|---|
-| Prompt trackers | Peec AI, Otterly, ZipTie, LLMrefs, Profound, Omnia, Ahrefs Brand Radar, Semrush. See the monitoring tools table in **ai-seo** |
+| Prompt trackers | Peec AI, Otterly, ZipTie, LLMrefs, Profound, Omnia, Ahrefs Brand Radar, Semrush. See the monitoring tools table in [ai-seo](../../ai-seo/SKILL.md) |
 | [Magister](https://magistermarketing.com?ref=marketingskills) | Runs AI visibility checks and citation reports across assistants from its connected workspace |
 | Manual checks | The free fallback: ask three to five buyer questions in ChatGPT, Perplexity, Gemini, and Google AI Overviews; record the order brands are named and the pages cited |
 

@@ -69,13 +69,13 @@ Load this pack for alcohol, cannabis, hemp and CBD, tobacco and vaping, and fire
 
 | Play | Run it with |
 |---|---|
-| An age-gated email program with a reason to join, plus SMS only where the provider allows the category | **emails**, **sms** |
-| Retail and menu presence with a locator and retailer support | **co-marketing**, **sales-enablement** |
-| A membership club or loyalty program | **referrals**, **offers** |
-| State launch playbooks with retailer and press outreach | **launch**, **public-relations** |
-| Educational content that ranks without making health claims | **content-strategy**, **seo-audit** |
-| Events, tastings, and pop-ups | **events** |
-| Compliant creator and ambassador programs | **influencer-marketing** |
+| An age-gated email program with a reason to join, plus SMS only where the provider allows the category | [emails](../../../emails/SKILL.md), [sms](../../../sms/SKILL.md) |
+| Retail and menu presence with a locator and retailer support | [co-marketing](../../../co-marketing/SKILL.md), [sales-enablement](../../../sales-enablement/SKILL.md) |
+| A membership club or loyalty program | [referrals](../../../referrals/SKILL.md), [offers](../../../offers/SKILL.md) |
+| State launch playbooks with retailer and press outreach | [launch](../../../launch/SKILL.md), [public-relations](../../../public-relations/SKILL.md) |
+| Educational content that ranks without making health claims | [content-strategy](../../../content-strategy/SKILL.md), [seo-audit](../../../seo-audit/SKILL.md) |
+| Events, tastings, and pop-ups | [events](../../../events/SKILL.md) |
+| Compliant creator and ambassador programs | [influencer-marketing](../../../influencer-marketing/SKILL.md) |
 
 ## Metrics to Ask About
 

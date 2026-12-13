@@ -66,13 +66,13 @@ Load this pack for publishers, newsletters, podcasts, YouTube channels, and crea
 
 | Play | Run it with |
 |---|---|
-| A reader referral program with milestone rewards | **referrals** |
-| Cross-promotion swaps with creators of similar size | **co-marketing** |
-| A lead magnet that grows the list | **lead-magnets** |
-| A consistent title and thumbnail formula per channel | **social**, **video** |
-| A sponsor page with a clear rate card and audience profile | **sales-enablement**, **copywriting** |
-| Guest appearances on shows with the target audience | **public-relations** |
-| A welcome sequence that sets expectations and earns replies | **emails** |
+| A reader referral program with milestone rewards | [referrals](../../../referrals/SKILL.md) |
+| Cross-promotion swaps with creators of similar size | [co-marketing](../../../co-marketing/SKILL.md) |
+| A lead magnet that grows the list | [lead-magnets](../../../lead-magnets/SKILL.md) |
+| A consistent title and thumbnail formula per channel | [social](../../../social/SKILL.md), [video](../../../video/SKILL.md) |
+| A sponsor page with a clear rate card and audience profile | [sales-enablement](../../../sales-enablement/SKILL.md), [copywriting](../../../copywriting/SKILL.md) |
+| Guest appearances on shows with the target audience | [public-relations](../../../public-relations/SKILL.md) |
+| A welcome sequence that sets expectations and earns replies | [emails](../../../emails/SKILL.md) |
 
 ## Metrics to Ask About
 

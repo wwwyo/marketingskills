@@ -1,8 +1,9 @@
 ---
 name: emails
 description: "When the user wants to create or improve automated email sequences, or asks what to send, when, or whether an email or flow is working: welcome, onboarding, nurture, and win-back flows. No AI tells like 'it's not X, it's Y', 'no X, no Y, no Z' lists, or fake 'Re:' subject lines. For cold outreach, see cold-email. For in-app onboarding, see onboarding. For texts, see sms."
+disable-model-invocation: true
 metadata:
-  version: 2.1.7
+  version: 2.1.8
 ---
 
 # Email Sequence Design
@@ -261,7 +262,7 @@ Email-specific tells:
 - **Stock openers**: "I hope this email finds you well," "Just checking in," "Great news!" Open with the reason you're writing.
 - **Sign-off filler**: "Feel free to reach out if you have any questions." Ask for one specific action, or end.
 
-For the full blacklist, use the **copywriting** skill's AI-tells reference.
+For the full blacklist, use the [copywriting](../copywriting/SKILL.md) skill's AI-tells reference.
 
 ### Length
 - 50-125 words for transactional
@@ -333,10 +334,10 @@ For implementation, see the [tools registry](https://github.com/coreyhaines31/ma
 
 ## Related Skills
 
-- **lead-magnets**: For planning lead magnets that feed into nurture sequences
-- **churn-prevention**: For cancel flows, save offers, and dunning strategy (email supports this)
-- **onboarding**: For in-app onboarding (email supports this)
-- **copywriting**: For landing pages emails link to
-- **ab-testing**: For testing email elements
-- **popups**: For email capture popups
-- **revops**: For lifecycle stages that trigger email sequences
+- [lead-magnets](../lead-magnets/SKILL.md): For planning lead magnets that feed into nurture sequences
+- [churn-prevention](../churn-prevention/SKILL.md): For cancel flows, save offers, and dunning strategy (email supports this)
+- [onboarding](../onboarding/SKILL.md): For in-app onboarding (email supports this)
+- [copywriting](../copywriting/SKILL.md): For landing pages emails link to
+- [ab-testing](../ab-testing/SKILL.md): For testing email elements
+- [popups](../popups/SKILL.md): For email capture popups
+- [revops](../revops/SKILL.md): For lifecycle stages that trigger email sequences

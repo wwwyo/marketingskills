@@ -1,8 +1,9 @@
 ---
 name: demand-research
 description: "When the user wants product, tool, or site ideas that people search for and no tool solves yet, or asks whether an idea has real demand, is growing, or is too crowded: complaints about existing tools turned into queries (global English and Japanese), keyword planner volumes, trend and bids, a look at who ranks, and a ranked shortlist. For tool design, see free-tools. For pages at scale, see programmatic-seo. For synthesizing reviews and interviews, see customer-research."
+disable-model-invocation: true
 metadata:
-  version: 1.5.1
+  version: 1.5.2
 ---
 
 # Demand Research
@@ -159,9 +160,9 @@ Do not start building. End with the choice the user has to make (which to build,
 
 ## Related Skills
 
-- **free-tools**: Plan and scope the tool once a candidate is picked
-- **programmatic-seo**: When the winner is a page set (one page per format or job), not one tool
-- **content-strategy**: When the user wants topics to write about rather than something to build
-- **competitor-profiling**: Deeper look at a strong player found in step 3
-- **customer-research**: A full synthesis of reviews, interviews, and communities; this skill reads them only to find gaps worth searching for
-- **seo-audit**: Once the page is live and needs to rank
+- [free-tools](../free-tools/SKILL.md): Plan and scope the tool once a candidate is picked
+- [programmatic-seo](../programmatic-seo/SKILL.md): When the winner is a page set (one page per format or job), not one tool
+- [content-strategy](../content-strategy/SKILL.md): When the user wants topics to write about rather than something to build
+- [competitor-profiling](../competitor-profiling/SKILL.md): Deeper look at a strong player found in step 3
+- [customer-research](../customer-research/SKILL.md): A full synthesis of reviews, interviews, and communities; this skill reads them only to find gaps worth searching for
+- [seo-audit](../seo-audit/SKILL.md): Once the page is live and needs to rank

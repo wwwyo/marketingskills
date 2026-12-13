@@ -73,14 +73,14 @@ With approval, under the user's real identity, and with a purchase budget the us
 
 | Play | Run it with |
 |---|---|
-| High-volume creative testing with proven hooks | **ad-creative**, **ads** |
-| Email capture popup and welcome offer | **popups**, **emails** |
-| Cart abandonment and post-purchase flows | **emails**, **sms** |
-| Bundles, thresholds, and subscribe-and-save | **offers**, **pricing** |
-| Creator and affiliate program | **influencer-marketing**, **referrals** |
-| Product drop and sale calendar | **launch**, **marketing-plan** |
-| Collection and category pages for search | **programmatic-seo**, **seo-audit** |
-| Product page and checkout conversion | **cro** |
+| High-volume creative testing with proven hooks | [ad-creative](../../../ad-creative/SKILL.md), [ads](../../../ads/SKILL.md) |
+| Email capture popup and welcome offer | [popups](../../../popups/SKILL.md), [emails](../../../emails/SKILL.md) |
+| Cart abandonment and post-purchase flows | [emails](../../../emails/SKILL.md), [sms](../../../sms/SKILL.md) |
+| Bundles, thresholds, and subscribe-and-save | [offers](../../../offers/SKILL.md), [pricing](../../../pricing/SKILL.md) |
+| Creator and affiliate program | [influencer-marketing](../../../influencer-marketing/SKILL.md), [referrals](../../../referrals/SKILL.md) |
+| Product drop and sale calendar | [launch](../../../launch/SKILL.md), [marketing-plan](../../../marketing-plan/SKILL.md) |
+| Collection and category pages for search | [programmatic-seo](../../../programmatic-seo/SKILL.md), [seo-audit](../../../seo-audit/SKILL.md) |
+| Product page and checkout conversion | [cro](../../../cro/SKILL.md) |
 
 ## Metrics to Ask About
 

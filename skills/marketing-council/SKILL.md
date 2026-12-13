@@ -1,8 +1,9 @@
 ---
 name: marketing-council
 description: "When the user wants several expert takes on a marketing decision, or asks what a famous marketer would say about it: a simulated board (Seth Godin, David Ogilvy, April Dunford, Byron Sharp, and more), each grounded in their documented frameworks, where they disagree, and a recommendation. To execute, hand off to the relevant skill."
+disable-model-invocation: true
 metadata:
-  version: 1.0.3
+  version: 1.0.4
 ---
 
 # Marketing Council
@@ -151,11 +152,11 @@ Users can extend the bench ("add my own advisor"). Create a dossier following th
 
 ## Related Skills
 
-- **positioning** / **product-marketing**: When Dunford's take wins — execute the positioning work
-- **offers** / **pricing**: When Hormozi/Halbert direction wins — build the offer
-- **copywriting** / **copy-editing**: When the council reviewed copy — execute revisions
-- **ads** / **ad-creative**: When the debate was media or creative strategy
-- **content-strategy** / **social**: When Handley/Vaynerchuk direction wins
-- **brand-strategy** / **marketing-psychology**: For Sharp's availability work and Sutherland's behavioral mechanics
-- **ab-testing**: When the disagreement map says "test it" — Hopkins would insist
+- **positioning** / [product-marketing](../product-marketing/SKILL.md): When Dunford's take wins — execute the positioning work
+- [offers](../offers/SKILL.md) / [pricing](../pricing/SKILL.md): When Hormozi/Halbert direction wins — build the offer
+- [copywriting](../copywriting/SKILL.md) / [copy-editing](../copy-editing/SKILL.md): When the council reviewed copy — execute revisions
+- [ads](../ads/SKILL.md) / [ad-creative](../ad-creative/SKILL.md): When the debate was media or creative strategy
+- [content-strategy](../content-strategy/SKILL.md) / [social](../social/SKILL.md): When Handley/Vaynerchuk direction wins
+- **brand-strategy** / [marketing-psychology](../marketing-psychology/SKILL.md): For Sharp's availability work and Sutherland's behavioral mechanics
+- [ab-testing](../ab-testing/SKILL.md): When the disagreement map says "test it" — Hopkins would insist
 - **deep-research**: For the live research pass, when installed

@@ -66,12 +66,12 @@ Load this pack for PC and console games and the studios and publishers behind th
 
 | Play | Run it with |
 |---|---|
-| A coming-soon store page live months before launch, with tested capsule art | **aso**, **ad-creative** |
-| A Next Fest demo that ends on a wishlist prompt | **launch**, **cro** |
-| A creator key campaign by tier and timing | **influencer-marketing** |
-| A Discord-led playtest that feeds reviews at launch | **community-marketing** |
-| A trailer and short-clip formula per channel | **video**, **social** |
-| An update or DLC treated as a relaunch | **launch**, **emails** |
+| A coming-soon store page live months before launch, with tested capsule art | [aso](../../../aso/SKILL.md), [ad-creative](../../../ad-creative/SKILL.md) |
+| A Next Fest demo that ends on a wishlist prompt | [launch](../../../launch/SKILL.md), [cro](../../../cro/SKILL.md) |
+| A creator key campaign by tier and timing | [influencer-marketing](../../../influencer-marketing/SKILL.md) |
+| A Discord-led playtest that feeds reviews at launch | [community-marketing](../../../community-marketing/SKILL.md) |
+| A trailer and short-clip formula per channel | [video](../../../video/SKILL.md), [social](../../../social/SKILL.md) |
+| An update or DLC treated as a relaunch | [launch](../../../launch/SKILL.md), [emails](../../../emails/SKILL.md) |
 
 ## Metrics to Ask About
 

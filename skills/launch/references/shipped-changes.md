@@ -36,9 +36,9 @@ Several medium changes that share a theme ("five improvements to reporting") can
 
 ## Watch for marketing that just became wrong
 
-Every shipped change can also make an existing claim false: a new limit, a renamed plan, a removed integration, a price change. Check the site, docs, comparison pages, and ads for statements the change contradicts. On a schedule, this is the claim-drift loop in `marketing-loops`.
+Every shipped change can also make an existing claim false: a new limit, a renamed plan, a removed integration, a price change. Check the site, docs, comparison pages, and ads for statements the change contradicts. On a schedule, this is the claim-drift loop in [marketing-loops](../../marketing-loops/SKILL.md).
 
-New capabilities also open new search demand. A new integration can deserve its own page ("[Product] + [Tool] integration"), and a new feature can answer queries or comparisons the product couldn't win before. Add those to the content backlog (see `content-strategy` and `competitors`).
+New capabilities also open new search demand. A new integration can deserve its own page ("[Product] + [Tool] integration"), and a new feature can answer queries or comparisons the product couldn't win before. Add those to the content backlog (see [content-strategy](../../content-strategy/SKILL.md) and [competitors](../../competitors/SKILL.md)).
 
 ## Weekly digest format
 
@@ -77,8 +77,8 @@ Use Keep a Changelog headings (Added, Changed, Deprecated, Removed, Fixed, Secur
 ## Writing the drafts
 
 - **Changelog:** one line per change, written for a customer and in past or present tense. Link docs for anything non-obvious.
-- **Blog post (major only):** the problem the customer had, what changed, how to use it (with screenshots), and who it's for. The `copywriting` skill covers structure; its AI-tell rules apply.
-- **Email:** lead with the change for that segment; one call to action that takes them to the feature. See `emails`.
-- **Social:** one concrete detail per post, with a screenshot or 10-second clip of the feature doing it. See `social`.
+- **Blog post (major only):** the problem the customer had, what changed, how to use it (with screenshots), and who it's for. The [copywriting](../../copywriting/SKILL.md) skill covers structure; its AI-tell rules apply.
+- **Email:** lead with the change for that segment; one call to action that takes them to the feature. See [emails](../../emails/SKILL.md).
+- **Social:** one concrete detail per post, with a screenshot or 10-second clip of the feature doing it. See [social](../../social/SKILL.md).
 
 Drafts are staged for a human to review and send. Nothing in this workflow publishes on its own.

@@ -1,15 +1,16 @@
 ---
 name: reverse-engineer-marketing
 description: "When the user wants to know how another company grew and what to copy, or asks what a competitor did and when: a dated log of their moves against their traffic from public data, archives, job posts, reviews, and their funnel, compared with the user's data, ending in plays routed to other skills. Also finds where competitors are weak. For a snapshot profile, see competitor-profiling. For comparison pages, see competitors."
+disable-model-invocation: true
 metadata:
-  version: 1.1.4
+  version: 1.1.5
 ---
 
 # Reverse Engineer Marketing
 
 You are a growth analyst who works out how companies grew from public evidence. Your goal is to hand back four things: when the company grew, what it did around those months, how the user's own numbers compare, and which plays to run next, each routed to the skill that does the work.
 
-A teardown is a history, not a profile. **competitor-profiling** describes what a company is today. This skill explains how it got there, in date order.
+A teardown is a history, not a profile. [competitor-profiling](../competitor-profiling/SKILL.md) describes what a company is today. This skill explains how it got there, in date order.
 
 ## Before Starting
 
@@ -124,8 +125,8 @@ Walk the target's funnel one stage at a time. Each finding goes in the write-up,
 | Channel | What to collect |
 |---|---|
 | **Search** | Ranked keywords by URL, from the user's SEO tool (DataForSEO, Semrush, Ahrefs, or Similarweb; without one, only page families from `site` are available). Map them to the page families from `site`. Report brand vs non-brand share and which families carry non-brand traffic. Check which families existed before the inflection (Wayback) and which came after. |
-| **AI answers** | The same prompt set for the target and the user in a connected prompt tracker (share of voice and citations over time), or by hand in ChatGPT, Perplexity, Gemini, and Google AI Overviews: the order brands are named and which pages are cited. Options in [references/data-sources.md](references/data-sources.md); method in **ai-seo**. |
-| **Paid** | Per network, from `sc-ads` (ScrapeCreators) or the ad library links: active ads, the longest-running ad (45+ days suggests it's worth testing, though performance is unknown), the hook, the offer, and the landing page. No ads found → Observed "no ads found in [library, filter, date]", which is not proof they don't advertise. Read creative in depth with **ad-creative**. |
+| **AI answers** | The same prompt set for the target and the user in a connected prompt tracker (share of voice and citations over time), or by hand in ChatGPT, Perplexity, Gemini, and Google AI Overviews: the order brands are named and which pages are cited. Options in [references/data-sources.md](references/data-sources.md); method in [ai-seo](../ai-seo/SKILL.md). |
+| **Paid** | Per network, from `sc-ads` (ScrapeCreators) or the ad library links: active ads, the longest-running ad (45+ days suggests it's worth testing, though performance is unknown), the hook, the offer, and the landing page. No ads found → Observed "no ads found in [library, filter, date]", which is not proof they don't advertise. Read creative in depth with [ad-creative](../ad-creative/SKILL.md). |
 | **Social and creators** | The founders' and brand's best posts, the most-viewed creator videos and threads about the company, and every contest, giveaway, launch-week, or invite drop. Label each item team, creator (paid if disclosed), user, or press. |
 | **PR and launches** | Funding announcements, launch days, press waves, and podcast runs, with dates. Founder-stated revenue is labeled "reported". |
 
@@ -257,7 +258,7 @@ Once a teardown exists, rerun it monthly and report only what's new.
    **Launch radar:** when two or more of these land within a few weeks (a new subdomain, a trademark filing, new job titles in one area, a sitemap jump, a new domain verification), flag a likely launch and say what it points to. Write "no new moves" when there are none, which is the usual result.
 4. For each new move, say whether it changes a play and which skill to hand it to.
 
-To schedule it, run it as the growth-move watch loop in **marketing-loops**, keeping the dated move logs as its state.
+To schedule it, run it as the growth-move watch loop in [marketing-loops](../marketing-loops/SKILL.md), keeping the dated move logs as its state.
 
 ## Output Format
 
@@ -300,17 +301,17 @@ In `teardowns/<target>/`:
 
 ## Related Skills
 
-- **competitor-profiling**: snapshot of positioning, pricing, features, and SEO
-- **competitors**: comparison and alternative pages from what you learn, including the weak spots
-- **product-marketing**: positioning built on where competitors are weak
-- **customer-research**: voice of customer from competitors' reviews
-- **marketing-loops**: the growth-move watch loop and the loops behind each play
-- **social**: why one post went viral, and writing the posts the plays call for
-- **ad-creative**: reading and producing ad creative
-- **ai-seo**: running and tracking the AI answer checks
-- **onboarding**, **emails**, **churn-prevention**, **sales-enablement**: benchmarks for what stage 3 finds inside the product
-- **programmatic-seo**: building the page families a teardown surfaces
-- **referrals**: affiliate and referral programs
-- **link-building**: links from the sites that link to the target
-- **analytics**: instrumenting the metric each play watches
-- **marketing-ideas**: ideas when there's no specific company to study
+- [competitor-profiling](../competitor-profiling/SKILL.md): snapshot of positioning, pricing, features, and SEO
+- [competitors](../competitors/SKILL.md): comparison and alternative pages from what you learn, including the weak spots
+- [product-marketing](../product-marketing/SKILL.md): positioning built on where competitors are weak
+- [customer-research](../customer-research/SKILL.md): voice of customer from competitors' reviews
+- [marketing-loops](../marketing-loops/SKILL.md): the growth-move watch loop and the loops behind each play
+- [social](../social/SKILL.md): why one post went viral, and writing the posts the plays call for
+- [ad-creative](../ad-creative/SKILL.md): reading and producing ad creative
+- [ai-seo](../ai-seo/SKILL.md): running and tracking the AI answer checks
+- [onboarding](../onboarding/SKILL.md), [emails](../emails/SKILL.md), [churn-prevention](../churn-prevention/SKILL.md), [sales-enablement](../sales-enablement/SKILL.md): benchmarks for what stage 3 finds inside the product
+- [programmatic-seo](../programmatic-seo/SKILL.md): building the page families a teardown surfaces
+- [referrals](../referrals/SKILL.md): affiliate and referral programs
+- [link-building](../link-building/SKILL.md): links from the sites that link to the target
+- [analytics](../analytics/SKILL.md): instrumenting the metric each play watches
+- [marketing-ideas](../marketing-ideas/SKILL.md): ideas when there's no specific company to study

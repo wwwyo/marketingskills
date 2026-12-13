@@ -68,13 +68,13 @@ Load this pack for dealers and dealer groups, automakers (OEMs), EV brands, auto
 
 | Play | Run it with |
 |---|---|
-| Model, trim, and city page families that rank for local shopping searches | **programmatic-seo** |
-| A fast lead response process across call, text, and email | **revops**, **sms** |
-| Service reminders and specials that bring owners back | **emails**, **sms** |
-| Review requests after sales and service | **referrals** |
-| An owner referral program | **referrals** |
-| Test-drive and owner events | **events** |
-| Inventory and service ads tied to live stock | **ads** |
+| Model, trim, and city page families that rank for local shopping searches | [programmatic-seo](../../../programmatic-seo/SKILL.md) |
+| A fast lead response process across call, text, and email | [revops](../../../revops/SKILL.md), [sms](../../../sms/SKILL.md) |
+| Service reminders and specials that bring owners back | [emails](../../../emails/SKILL.md), [sms](../../../sms/SKILL.md) |
+| Review requests after sales and service | [referrals](../../../referrals/SKILL.md) |
+| An owner referral program | [referrals](../../../referrals/SKILL.md) |
+| Test-drive and owner events | [events](../../../events/SKILL.md) |
+| Inventory and service ads tied to live stock | [ads](../../../ads/SKILL.md) |
 
 ## Metrics to Ask About
 

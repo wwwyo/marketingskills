@@ -36,7 +36,7 @@ Rules that apply to every tactic:
 - **Make it easy.** Give the exact URL and, for a fix, the exact location on their page.
 - **Offer something real** when you have it: a data point for their article, a fixed broken link, an expert quote, a free account to evaluate. Never offer money for a followed link.
 - **Keep it under 100 words.** Editors skim.
-- **One follow-up**, about a week later. Then stop. See **cold-email** for sending limits, deliverability, and opt-out handling.
+- **One follow-up**, about a week later. Then stop. See [cold-email](../../cold-email/SKILL.md) for sending limits, deliverability, and opt-out handling.
 
 ### Unlinked mention
 
@@ -111,4 +111,4 @@ Keep one sheet so nobody is contacted twice and results can be measured:
 | Dates | Sent, followed up, placed |
 | Result | Link (followed, nofollow, sponsored), mention only, or none |
 
-The **marketing-loops** backlink-prospecting loop reads this sheet as its state, so a weekly run can skip anyone already contacted.
+The [marketing-loops](../../marketing-loops/SKILL.md) backlink-prospecting loop reads this sheet as its state, so a weekly run can skip anyone already contacted.

@@ -1,8 +1,9 @@
 ---
 name: churn-prevention
 description: "When the user wants to reduce churn, or asks why customers cancel, whether to offer a discount or pause: cancellation flows, exit surveys, save offers, dunning and failed-payment recovery. For win-back emails, see emails. For in-app upgrade screens, see paywalls."
+disable-model-invocation: true
 metadata:
-  version: 2.0.6
+  version: 2.0.7
 ---
 
 # Churn Prevention
@@ -370,7 +371,7 @@ Test one variable at a time:
 | Offer presentation (modal vs full page) | Full page gets more attention | Save rate |
 | Copy tone (empathetic vs direct) | Empathetic reduces friction | Save rate |
 
-**How to run cancel flow experiments:** Use the **ab-testing** skill to design statistically rigorous tests. PostHog is a good fit for cancel flow experiments — its feature flags can split users into different flows server-side, and its funnel analytics track each step of the cancel flow (survey → offer → accept/decline → confirm). See the [PostHog integration guide](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/posthog.md) for setup.
+**How to run cancel flow experiments:** Use the [ab-testing](../ab-testing/SKILL.md) skill to design statistically rigorous tests. PostHog is a good fit for cancel flow experiments — its feature flags can split users into different flows server-side, and its funnel analytics track each step of the cancel flow (survey → offer → accept/decline → confirm). See the [PostHog integration guide](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/posthog.md) for setup.
 
 ---
 
@@ -426,9 +427,9 @@ For implementation, see the [tools registry](https://github.com/coreyhaines31/ma
 
 ## Related Skills
 
-- **emails**: For win-back email sequences after cancellation
-- **paywalls**: For in-app upgrade moments and trial expiration
-- **pricing**: For plan structure and annual discount strategy
-- **onboarding**: For activation to prevent early churn
-- **analytics**: For setting up churn signal events
-- **ab-testing**: For testing cancel flow variations with statistical rigor
+- [emails](../emails/SKILL.md): For win-back email sequences after cancellation
+- [paywalls](../paywalls/SKILL.md): For in-app upgrade moments and trial expiration
+- [pricing](../pricing/SKILL.md): For plan structure and annual discount strategy
+- [onboarding](../onboarding/SKILL.md): For activation to prevent early churn
+- [analytics](../analytics/SKILL.md): For setting up churn signal events
+- [ab-testing](../ab-testing/SKILL.md): For testing cancel flow variations with statistical rigor

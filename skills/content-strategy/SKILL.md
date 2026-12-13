@@ -1,8 +1,9 @@
 ---
 name: content-strategy
 description: "When the user wants to plan content, or asks which topic or piece to prioritize, what to write about, or why posts bring no customers: topic clusters, editorial calendars, roadmaps tied to customers and search. For writing pieces, see copywriting. For SEO audits, see seo-audit. For social content, see social."
+disable-model-invocation: true
 metadata:
-  version: 2.1.8
+  version: 2.1.9
 ---
 
 # Content Strategy
@@ -134,18 +135,18 @@ When the goal of a piece is backlinks specifically, format choice matters more t
 |---|---|
 | Statistics / data roundups | **4.25x** |
 | Glossary / definition pages | 1.47x |
-| Interactive tools / calculators (see **free-tools**) | 1.38x |
+| Interactive tools / calculators (see [free-tools](../free-tools/SKILL.md)) | 1.38x |
 | How-to / tutorials | 1.36x |
 | Original research / reports | 0.80x |
 | Ultimate guides | 0.77x |
 | Thought leadership | 0.74x |
 | Templates / frameworks | 0.68x |
 
-The counterintuitive read: **curating statistics earns ~5x the links of producing original research.** Writers link to whatever makes citation easiest — a maintained stat-roundup page is citation infrastructure, while original research often gets cited *via* the roundups that aggregate it. Implications: (1) publish a stats page for your category and keep it fresh — it's cheap and compounds, and citable one-line stats are also what LLMs lift, making it an AI-visibility play (see **ai-seo**); (2) when you do run original research, pair it with your own stat-roundup page that presents the findings as citable one-liners, so you capture the links your data generates. The formats at the bottom aren't dead — guides, templates, and thought leadership earn their keep on rankings, conversions, and brand. Judge each piece by the job it's for, and don't expect links from formats that don't earn them.
+The counterintuitive read: **curating statistics earns ~5x the links of producing original research.** Writers link to whatever makes citation easiest — a maintained stat-roundup page is citation infrastructure, while original research often gets cited *via* the roundups that aggregate it. Implications: (1) publish a stats page for your category and keep it fresh — it's cheap and compounds, and citable one-line stats are also what LLMs lift, making it an AI-visibility play (see [ai-seo](../ai-seo/SKILL.md)); (2) when you do run original research, pair it with your own stat-roundup page that presents the findings as citable one-liners, so you capture the links your data generates. The formats at the bottom aren't dead — guides, templates, and thought leadership earn their keep on rankings, conversions, and brand. Judge each piece by the job it's for, and don't expect links from formats that don't earn them.
 
-To get those assets in front of the people who link, and to point their authority at the pages that need it, see **link-building**.
+To get those assets in front of the people who link, and to point their authority at the pages that need it, see [link-building](../link-building/SKILL.md).
 
-For programmatic content at scale, see **programmatic-seo** skill.
+For programmatic content at scale, see [programmatic-seo](../programmatic-seo/SKILL.md) skill.
 
 ---
 
@@ -361,11 +362,11 @@ This is a starting ratio, not a rule. A brand-new blog may over-index on searcha
 
 Treating content like a product means each format has a production standard, not just a topic:
 
-- **Blog post** — write **10 title options** before drafting (the title does most of the work; pick the strongest). Plan **~5 editing passes** (structure, clarity, evidence, line edit, headline/SEO). For the writing itself, see **copywriting**.
+- **Blog post** — write **10 title options** before drafting (the title does most of the work; pick the strongest). Plan **~5 editing passes** (structure, clarity, evidence, line edit, headline/SEO). For the writing itself, see [copywriting](../copywriting/SKILL.md).
 - **Long-form guide** — the flagship of a pillar. Comprehensive enough to be *the* resource; structured with a table of contents and internal links to spokes. Build the hub before the spokes.
-- **Video** — script the hook first; front-load the payoff. Repurpose into short-form clips at creation time (see **social**).
+- **Video** — script the hook first; front-load the payoff. Repurpose into short-form clips at creation time (see [social](../social/SKILL.md)).
 - **Podcast** — one interview yields a transcript, quote graphics, short clips, and a written recap. Design the episode knowing it will be atomized.
-- **Email** — one idea per send; the subject line is the title—write several and pick. For sequences and lifecycle, see **emails**.
+- **Email** — one idea per send; the subject line is the title—write several and pick. For sequences and lifecycle, see [emails](../emails/SKILL.md).
 
 ---
 
@@ -381,7 +382,7 @@ Build **distribution hooks into the piece at creation time**, not after: write s
 - **Rented** (social platforms, ad networks) — engagement, but you don't own the audience or the algorithm.
 - **Owned** (email list, blog, community) — conversion and the only durable asset. Everything upstream should funnel here.
 
-ORB mechanics live in the **launch** skill (channel-type playbook) and content atomization/repurposing lives in **social**; the value here is consolidating the *distribute* half of content strategy so it has a home.
+ORB mechanics live in the [launch](../launch/SKILL.md) skill (channel-type playbook) and content atomization/repurposing lives in [social](../social/SKILL.md); the value here is consolidating the *distribute* half of content strategy so it has a home.
 
 **Failure modes to avoid:**
 - **Spray-and-pray** — posting everywhere with no flagship and no repurposing plan. Effort scatters, nothing compounds.
@@ -433,12 +434,12 @@ Visual or structured representation of how content interconnects.
 
 ## Related Skills
 
-- **copywriting**: For writing individual content pieces
-- **seo-audit**: For technical SEO and on-page optimization
-- **link-building**: For earning links to the content and the pages it supports
-- **ai-seo**: For optimizing content for AI search engines and getting cited by LLMs
-- **programmatic-seo**: For scaled content generation
-- **site-architecture**: For page hierarchy, navigation design, and URL structure
-- **emails**: For email-based content
-- **social**: For social media content, content atomization, and repurposing execution
-- **launch**: For the ORB channel-type playbook and launch-day distribution
+- [copywriting](../copywriting/SKILL.md): For writing individual content pieces
+- [seo-audit](../seo-audit/SKILL.md): For technical SEO and on-page optimization
+- [link-building](../link-building/SKILL.md): For earning links to the content and the pages it supports
+- [ai-seo](../ai-seo/SKILL.md): For optimizing content for AI search engines and getting cited by LLMs
+- [programmatic-seo](../programmatic-seo/SKILL.md): For scaled content generation
+- [site-architecture](../site-architecture/SKILL.md): For page hierarchy, navigation design, and URL structure
+- [emails](../emails/SKILL.md): For email-based content
+- [social](../social/SKILL.md): For social media content, content atomization, and repurposing execution
+- [launch](../launch/SKILL.md): For the ORB channel-type playbook and launch-day distribution

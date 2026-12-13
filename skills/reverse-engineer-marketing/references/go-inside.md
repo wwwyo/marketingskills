@@ -47,7 +47,7 @@ Screenshot every screen from the landing page to the first result, and record:
 | Invite prompts | When they push the team loop |
 | Upgrade prompts in the first session | How early they ask for money |
 
-Compare what you see with **onboarding** and **signup** best practice, and note anything they do that the user doesn't.
+Compare what you see with [onboarding](../../onboarding/SKILL.md) and [signup](../../signup/SKILL.md) best practice, and note anything they do that the user doesn't.
 
 ## The Email Sequence
 
@@ -60,7 +60,7 @@ Leave the account alone after sign-up and log every email for 30-60 days in `ema
 - Do something halfway (start but don't finish setup) for a second account if the user approves, to see the behavior-triggered branch.
 - Note which emails come from a person ("Hey, it's Sam, the founder") and whether replies reach a human.
 
-Hand the findings to **emails** to design the user's own sequence.
+Hand the findings to [emails](../../emails/SKILL.md) to design the user's own sequence.
 
 ## Upgrade and Paywall
 
@@ -69,11 +69,11 @@ Without paying, push against the free limits: hit the usage cap, try a paid feat
 - Whether the price shown differs from the pricing page (a sign of a test or geo pricing)
 - Annual vs monthly framing and the default selection
 
-See **paywalls** and **pricing** for what to compare against.
+See [paywalls](../../paywalls/SKILL.md) and [pricing](../../pricing/SKILL.md) for what to compare against.
 
 ## The Cancel Flow
 
-On a trial or free plan, start a cancellation or downgrade, and screenshot every step: the survey, save offers (discounts, pauses, downgrades), and the confirmation. Stop before the final confirmation if the user wants to keep watching emails, then cancel at the end. Compare with **churn-prevention**.
+On a trial or free plan, start a cancellation or downgrade, and screenshot every step: the survey, save offers (discounts, pauses, downgrades), and the confirmation. Stop before the final confirmation if the user wants to keep watching emails, then cancel at the end. Compare with [churn-prevention](../../churn-prevention/SKILL.md).
 
 ## The Sales Process
 
@@ -89,7 +89,7 @@ If the user approves a demo under their own name:
 | Pricing and discounting | Price shown, the end-of-quarter offer |
 | Follow-up cadence | Day 1, 3, 7 emails and a LinkedIn request |
 
-Never record a call without the other side's consent. Take notes instead. See **sales-enablement** for turning findings into the user's own demo and follow-up.
+Never record a call without the other side's consent. Take notes instead. See [sales-enablement](../../sales-enablement/SKILL.md) for turning findings into the user's own demo and follow-up.
 
 ## The Chat and Support Probe
 

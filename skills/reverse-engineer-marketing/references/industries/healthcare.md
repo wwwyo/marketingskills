@@ -69,13 +69,13 @@ Load this pack when the target is a clinic, dental or dermatology practice, med 
 
 | Play | Run it with |
 |---|---|
-| Condition and treatment page library with clinician review | **content-strategy**, **programmatic-seo** |
-| Provider and location pages with schema | **schema**, **site-architecture** |
-| Review program after visits, within platform rules | **referrals** |
-| Intake quiz that segments and reveals price | **lead-magnets**, **cro** |
-| Compliant ad creative with claim substantiation | **ad-creative**, **ads** |
-| Server-side, consent-aware conversion tracking | **conversion-tracking**, **analytics** |
-| Referral relationships with referring providers, with no payment or gifts tied to referrals unless counsel clears them (Anti-Kickback Statute, Stark Law) | **co-marketing**, **sales-enablement** |
+| Condition and treatment page library with clinician review | [content-strategy](../../../content-strategy/SKILL.md), [programmatic-seo](../../../programmatic-seo/SKILL.md) |
+| Provider and location pages with schema | [schema](../../../schema/SKILL.md), [site-architecture](../../../site-architecture/SKILL.md) |
+| Review program after visits, within platform rules | [referrals](../../../referrals/SKILL.md) |
+| Intake quiz that segments and reveals price | [lead-magnets](../../../lead-magnets/SKILL.md), [cro](../../../cro/SKILL.md) |
+| Compliant ad creative with claim substantiation | [ad-creative](../../../ad-creative/SKILL.md), [ads](../../../ads/SKILL.md) |
+| Server-side, consent-aware conversion tracking | [conversion-tracking](../../../conversion-tracking/SKILL.md), [analytics](../../../analytics/SKILL.md) |
+| Referral relationships with referring providers, with no payment or gifts tied to referrals unless counsel clears them (Anti-Kickback Statute, Stark Law) | [co-marketing](../../../co-marketing/SKILL.md), [sales-enablement](../../../sales-enablement/SKILL.md) |
 
 ## Metrics to Ask About
 

@@ -56,7 +56,7 @@ Per the skill's evidence order, treat these as observational data from a party w
 
 ### 3. Parseability — once there, can the agent tell what the page is?
 
-- **Valid, substantive structured data** (JSON-LD — see the `schema` skill). Most agents read a page's text, not its `<script>` blocks, and Markdown converters may drop them — so **repeat every critical fact as visible text**. A price that exists only in JSON-LD or a hydration payload (e.g. the annual price behind a pricing toggle) goes unseen.
+- **Valid, substantive structured data** (JSON-LD — see the [schema](../../schema/SKILL.md) skill). Most agents read a page's text, not its `<script>` blocks, and Markdown converters may drop them — so **repeat every critical fact as visible text**. A price that exists only in JSON-LD or a hydration payload (e.g. the annual price behind a pricing toggle) goes unseen.
 - **Fenced, language-tagged code blocks.** When an agent's answer included code, 61% of the time it lifted lines verbatim from a page on the site.
 - **A Markdown representation of the page** (MAY). Agents requested Markdown on ~65% of web fetches, but format did **not** change task success in Ora's controlled experiment — nor did content negotiation or agent detection. Make the HTML work first; add a mirror second. Two implementations:
   - **Content negotiation**: serve compact Markdown at the *same canonical URL* when the request asks for `Accept: text/markdown`, with a `Vary` header keeping the HTML and Markdown cache entries separate. (This is how Is Agentic serves its own reports — agents get Markdown, browsers get HTML, one URL.)

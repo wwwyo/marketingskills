@@ -1,8 +1,9 @@
 ---
 name: site-architecture
 description: "When the user wants to plan or restructure a website, or asks which pages they need or where something belongs: hierarchy, navigation, URL structure, internal linking, website builders and migrations. Not XML sitemaps (see seo-audit). For structured data, see schema."
+disable-model-invocation: true
 metadata:
-  version: 2.1.3
+  version: 2.1.4
 ---
 
 # Site Architecture
@@ -350,10 +351,10 @@ Mermaid diagram showing page relationships and navigation zones. Use `graph TD` 
 
 ## Related Skills
 
-- **content-strategy**: For planning what content to create and topic clusters
-- **programmatic-seo**: For building SEO pages at scale with templates and data
-- **seo-audit**: For technical SEO, on-page optimization, and indexation issues
-- **cro**: For optimizing individual pages for conversion
-- **schema**: For implementing breadcrumb and site navigation structured data
-- **competitors**: For comparison page frameworks and URL patterns
-- **launch**: For site go-live QA after a build or migration
+- [content-strategy](../content-strategy/SKILL.md): For planning what content to create and topic clusters
+- [programmatic-seo](../programmatic-seo/SKILL.md): For building SEO pages at scale with templates and data
+- [seo-audit](../seo-audit/SKILL.md): For technical SEO, on-page optimization, and indexation issues
+- [cro](../cro/SKILL.md): For optimizing individual pages for conversion
+- [schema](../schema/SKILL.md): For implementing breadcrumb and site navigation structured data
+- [competitors](../competitors/SKILL.md): For comparison page frameworks and URL patterns
+- [launch](../launch/SKILL.md): For site go-live QA after a build or migration

@@ -1,8 +1,9 @@
 ---
 name: signup
 description: "When the user wants better signup, registration, and trial start flows, or asks which fields or steps to cut or whether to require a card: SSO and drop-off before an account exists. For what happens after signup, see onboarding. For lead forms that don't create an account, see cro."
+disable-model-invocation: true
 metadata:
-  version: 2.0.3
+  version: 2.0.4
 ---
 
 # Signup Flow CRO
@@ -357,7 +358,7 @@ If a signup needs enriched company data for a sales-assist handoff, use the [rev
 
 ## Related Skills
 
-- **onboarding**: For optimizing what happens after signup
-- **cro**: For non-signup forms (lead capture, contact)
-- **cro**: For the landing page leading to signup
-- **ab-testing**: For testing signup flow changes
+- [onboarding](../onboarding/SKILL.md): For optimizing what happens after signup
+- [cro](../cro/SKILL.md): For non-signup forms (lead capture, contact)
+- [cro](../cro/SKILL.md): For the landing page leading to signup
+- [ab-testing](../ab-testing/SKILL.md): For testing signup flow changes

@@ -1,8 +1,9 @@
 ---
 name: events
 description: "When the user wants to plan, run, sponsor, or speak at events, or asks whether an event or booth is worth the money: webinars, conferences, booths, meetups, show-up rates, and follow-up into pipeline. For launches, see launch. For joint webinars, see co-marketing. For community programs, see community-marketing. For podcasts, see public-relations. For event emails, see emails."
+disable-model-invocation: true
 metadata:
-  version: 1.0.3
+  version: 1.0.4
 ---
 
 # Event Marketing
@@ -58,7 +59,7 @@ The event itself is the smallest part of event marketing. Every format follows t
 **After (where pipeline is won or lost)**
 - **The 24–48 hour window.** Follow up while the conversation is still warm, referencing what was actually discussed. Every day of delay roughly halves response rates (directional, not a law — but the decay is real and fast).
 - Tier the follow-up: hot conversations get a personal note + concrete next step; warm get a relevant asset tied to their stated problem; scans-with-no-conversation get one light touch or nothing — don't burn your domain on people who don't remember you.
-- Route to systems: CRM with event source tagging (→ **revops**), nurture for the not-nows (→ **emails**).
+- Route to systems: CRM with event source tagging (→ [revops](../revops/SKILL.md)), nurture for the not-nows (→ [emails](../emails/SKILL.md)).
 
 ## Hosting: Choose the Format for the Job
 
@@ -67,8 +68,8 @@ The event itself is the smallest part of event marketing. Every format follows t
 | **Webinar** | Lead gen + education at scale | Low-mid | The flagship repeatable format — full funnel in [webinar-funnel.md](references/webinar-funnel.md) |
 | **Workshop** | Product-qualified leads, activation | Mid | Hands-on beats presentation for conversion; smaller and deeper than a webinar |
 | **Dinner / small gathering** | Exec relationships, ABM accounts | Mid | 8–14 seats, no pitch, curated guest mix — the highest meetings-per-dollar format in B2B |
-| **Meetup series** | Local community, recurring presence | Mid | Consistency beats production value; hand hosting duties to community members over time (→ **community-marketing**) |
-| **Virtual summit** | List building via partner audiences | High | Multi-speaker = built-in distribution; every speaker promotes (→ **co-marketing** for the partner mechanics) |
+| **Meetup series** | Local community, recurring presence | Mid | Consistency beats production value; hand hosting duties to community members over time (→ [community-marketing](../community-marketing/SKILL.md)) |
+| **Virtual summit** | List building via partner audiences | High | Multi-speaker = built-in distribution; every speaker promotes (→ [co-marketing](../co-marketing/SKILL.md) for the partner mechanics) |
 | **User conference** | Retention, expansion, category authority | Very high | Don't attempt before you have a community that would attend without being begged |
 
 Two hosting rules that outrank format choice:
@@ -91,8 +92,8 @@ The zero-budget motion, and often the best ROI in the building:
 Events produce your highest-proof content — capture it deliberately:
 
 - **Record everything you're allowed to record.** Talks, webinars, panels. The recording is the durable asset; the live audience is just its first viewer.
-- **Transcripts compound in AI answers.** Published recordings and show notes get crawled and cited by AI assistants — the same logic as podcast guesting (→ **public-relations** podcast prep) and the YouTube text layer (→ **ai-seo**). Say the quotable lines cleanly: your company name next to your category, numbers out loud.
-- Slice the recording: clips (→ **video**), a recap post per session (→ **content-strategy**), pull-quotes for social (→ **social**), proof points for sales (→ **sales-enablement**).
+- **Transcripts compound in AI answers.** Published recordings and show notes get crawled and cited by AI assistants — the same logic as podcast guesting (→ [public-relations](../public-relations/SKILL.md) podcast prep) and the YouTube text layer (→ [ai-seo](../ai-seo/SKILL.md)). Say the quotable lines cleanly: your company name next to your category, numbers out loud.
+- Slice the recording: clips (→ [video](../video/SKILL.md)), a recap post per session (→ [content-strategy](../content-strategy/SKILL.md)), pull-quotes for social (→ [social](../social/SKILL.md)), proof points for sales (→ [sales-enablement](../sales-enablement/SKILL.md)).
 - Photograph/collect social proof: testimonials captured at the event are the most natural you'll ever get.
 
 ## Measurement: Pipeline, Not Applause
@@ -104,7 +105,7 @@ Events produce your highest-proof content — capture it deliberately:
 | **Decisive** | Cost per qualified meeting, cost per opportunity, closed-won influenced | What decides whether you do it again |
 
 - Compare cost-per-qualified-meeting against your other channels (ads, outbound) — that's the go/no-go math, worked through in [sponsorship-roi.md](references/sponsorship-roi.md).
-- Events are multi-touch by nature: use source tagging + self-reported attribution ("heard us at X") and influence windows, and never claim last-click credit for a deal the event merely touched (→ **attribution**).
+- Events are multi-touch by nature: use source tagging + self-reported attribution ("heard us at X") and influence windows, and never claim last-click credit for a deal the event merely touched (→ [attribution](../attribution/SKILL.md)).
 - Judge a recurring event program on a 2–3 event trend, not one instance — the first run of anything underperforms its steady state.
 
 ## Common Mistakes
@@ -120,12 +121,12 @@ Events produce your highest-proof content — capture it deliberately:
 
 ## Related Skills
 
-- **launch** — the event is a launch moment (announcement, Product Hunt, go-live)
-- **co-marketing** — joint webinars and partner summits: partnership mechanics live there, event execution here
-- **community-marketing** — ongoing community programs; events can seed or serve one
-- **public-relations** — podcast guesting and press at events
-- **lead-magnets** — gated replays and event content as magnets
-- **emails** / **sms** — the reminder and follow-up sequences themselves
-- **cold-email** — pre-event meeting-booking outreach
-- **revops** — routing, scoring, and source-tagging event leads
-- **attribution** — measuring multi-touch event influence honestly
+- [launch](../launch/SKILL.md) — the event is a launch moment (announcement, Product Hunt, go-live)
+- [co-marketing](../co-marketing/SKILL.md) — joint webinars and partner summits: partnership mechanics live there, event execution here
+- [community-marketing](../community-marketing/SKILL.md) — ongoing community programs; events can seed or serve one
+- [public-relations](../public-relations/SKILL.md) — podcast guesting and press at events
+- [lead-magnets](../lead-magnets/SKILL.md) — gated replays and event content as magnets
+- [emails](../emails/SKILL.md) / [sms](../sms/SKILL.md) — the reminder and follow-up sequences themselves
+- [cold-email](../cold-email/SKILL.md) — pre-event meeting-booking outreach
+- [revops](../revops/SKILL.md) — routing, scoring, and source-tagging event leads
+- [attribution](../attribution/SKILL.md) — measuring multi-touch event influence honestly

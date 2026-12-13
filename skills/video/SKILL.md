@@ -1,8 +1,9 @@
 ---
 name: video
 description: "When the user wants to create video with AI tools or code, or asks which approach to use (screen recording, AI avatar, generated, or templated) or how to make videos repeatably: product demos, AI generation (Veo, Sora, HeyGen), programmatic video with Remotion. For what to post, see social. For video ads, see ad-creative."
+disable-model-invocation: true
 metadata:
-  version: 2.4.3
+  version: 2.4.4
 ---
 
 # Video
@@ -345,7 +346,7 @@ Output: Ready-to-publish video
 
 ## Related Skills
 
-- **social**: For video content strategy, hooks, and what to post
-- **ad-creative**: For paid video ad creative and iteration
-- **copywriting**: For video scripts and messaging
-- **marketing-psychology**: For hooks and persuasion in video
+- [social](../social/SKILL.md): For video content strategy, hooks, and what to post
+- [ad-creative](../ad-creative/SKILL.md): For paid video ad creative and iteration
+- [copywriting](../copywriting/SKILL.md): For video scripts and messaging
+- [marketing-psychology](../marketing-psychology/SKILL.md): For hooks and persuasion in video

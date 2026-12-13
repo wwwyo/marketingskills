@@ -1,8 +1,9 @@
 ---
 name: attribution
 description: "When the user wants to work out which marketing drives revenue, or asks whether a channel is really working, which numbers to trust, or how to credit podcasts and dark social: attribution models, platforms that over-claim, MMM, incrementality and holdout tests, self-reported attribution. For tracking and UTMs, see analytics. For pixels and CAPI, see conversion-tracking. For CRM revenue, see revops. For AI search blind spots, see ai-seo."
+disable-model-invocation: true
 metadata:
-  version: 1.1.9
+  version: 1.1.10
 ---
 
 # Attribution
@@ -22,10 +23,10 @@ Product context: check for `.agents/product-marketing.md` and read it if present
 
 State these up front so you don't rebuild neighboring skills:
 
-- **General event tracking, tracking plans, UTM setup, GA4/GTM** → **analytics**. Attribution *assumes tracking exists*. The line: analytics = "what events and how to fire them"; attribution = "how touches join to conversions and survive to revenue."
-- **Ad-platform pixels, CAPI, server-side conversion tracking** → **conversion-tracking**. Attribution consumes platform-reported numbers and corrects for their bias; it doesn't set up the pixels.
-- **Pipeline stages, lead lifecycle, CRM revenue dashboards** → **revops**. Attribution feeds pipeline data; it doesn't define stages.
-- **Showing up in / measuring AI search** → **ai-seo**. Attribution names AI traffic as a blind spot only.
+- **General event tracking, tracking plans, UTM setup, GA4/GTM** → [analytics](../analytics/SKILL.md). Attribution *assumes tracking exists*. The line: analytics = "what events and how to fire them"; attribution = "how touches join to conversions and survive to revenue."
+- **Ad-platform pixels, CAPI, server-side conversion tracking** → [conversion-tracking](../conversion-tracking/SKILL.md). Attribution consumes platform-reported numbers and corrects for their bias; it doesn't set up the pixels.
+- **Pipeline stages, lead lifecycle, CRM revenue dashboards** → [revops](../revops/SKILL.md). Attribution feeds pipeline data; it doesn't define stages.
+- **Showing up in / measuring AI search** → [ai-seo](../ai-seo/SKILL.md). Attribution names AI traffic as a blind spot only.
 
 ---
 
@@ -118,7 +119,7 @@ Where conversions hide, making real channels look weak:
 - **Direct** — the junk drawer. Bookmarks and typed URLs, yes, but also stripped referrers, app-to-web, dark social, and any touch your tracking dropped. A large direct share can include genuine direct visits, repeat users, and measurement loss. Investigate its composition before treating it as a tracking defect.
 - **Branded search** — people who discovered you elsewhere and Googled your name. Last-touch hands the credit to paid/organic *branded* search; the real driver was whatever made them search. Segment branded vs. non-branded or you'll defund the top of funnel.
 - **Dark social** — sharing that carries no referrer: DMs, Slack/Discord, podcasts, newsletters, screenshots. Structurally invisible to tracking; self-reported is the only way to see it (§4).
-- **AI traffic** — assistants and AI search increasingly influence buyers, then send them via branded search or direct, so the AI touch is invisible in analytics. Name it and hand deeper work to **ai-seo**.
+- **AI traffic** — assistants and AI search increasingly influence buyers, then send them via branded search or direct, so the AI touch is invisible in analytics. Name it and hand deeper work to [ai-seo](../ai-seo/SKILL.md).
 
 When direct and branded search dominate, the most common explanation is a top of funnel that's working while attribution hides it. Confirm before concluding: rule out existing customers, lost referrers, and offline discovery, then check self-reported attribution or run an incrementality test. It's the most common misread in marketing in both directions, so say which one the evidence supports.
 
@@ -167,7 +168,7 @@ The first payoff is one insight: your **conversion event broken down by first-to
 
 But first-touch alone can't run the multi-touch models from §2. **Store the full ordered touch path** (not just `$initial_*`) and the build track feeds the interpretation track — you can score your own journeys position-based / linear / time-decay instead of only reading about them.
 
-**The last mile — get it into the CRM** (production refinement from Tessa Kriesel). A breakdown in an analytics tool is a report; sales and lifecycle act on attribution *written onto the record*. Sync a **`source` field with `confidence` and `basis`** (journey-linked vs self-reported vs campaign-window fallback) plus a **Paid-vs-Organic read** off the medium, **rolled up to the account** (not just the contact — one B2B org is several people with mixed work/personal emails). How pipeline/lifecycle then *use* it is **revops**' job.
+**The last mile — get it into the CRM** (production refinement from Tessa Kriesel). A breakdown in an analytics tool is a report; sales and lifecycle act on attribution *written onto the record*. Sync a **`source` field with `confidence` and `basis`** (journey-linked vs self-reported vs campaign-window fallback) plus a **Paid-vs-Organic read** off the medium, **rolled up to the account** (not just the contact — one B2B org is several people with mixed work/personal emails). How pipeline/lifecycle then *use* it is [revops](../revops/SKILL.md)' job.
 
 The pattern is tool-agnostic: identify + merge exists in PostHog, Segment, Amplitude, and via user-id in GA4; the third-party stitch works with any tool that has a metadata passthrough + webhook. PostHog + SavvyCal are the worked example in `references/first-party-tracking.md`.
 
@@ -220,8 +221,8 @@ For implementation, see the [tools registry](https://github.com/coreyhaines31/ma
 
 ## Related Skills
 
-- **analytics** — event tracking, tracking plans, UTMs, GA4/GTM setup. Do this *before* attribution.
-- **conversion-tracking** — ad-platform pixels, CAPI, server-side conversion tracking, and tracking audits.
-- **revops** — pipeline stages, lead lifecycle, CRM revenue reporting. Attribution feeds it.
-- **ai-seo** — the AI-search attribution blind spot in depth.
-- **ab-testing** — controlled experiments; the incrementality mindset applied to on-site changes.
+- [analytics](../analytics/SKILL.md) — event tracking, tracking plans, UTMs, GA4/GTM setup. Do this *before* attribution.
+- [conversion-tracking](../conversion-tracking/SKILL.md) — ad-platform pixels, CAPI, server-side conversion tracking, and tracking audits.
+- [revops](../revops/SKILL.md) — pipeline stages, lead lifecycle, CRM revenue reporting. Attribution feeds it.
+- [ai-seo](../ai-seo/SKILL.md) — the AI-search attribution blind spot in depth.
+- [ab-testing](../ab-testing/SKILL.md) — controlled experiments; the incrementality mindset applied to on-site changes.

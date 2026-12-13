@@ -26,7 +26,7 @@ Open the three results above you and write down, for each one, the concrete reas
 - **Format.** They have the table, steps, or tool the query calls for.
 - **Links.** They're linked from more, and stronger, pages, inside their site and out.
 
-If you can't name a reason, don't guess with a rewrite. The gap is more likely authority than on-page, and the fix is links (the **link-building** skill, run weekly as the `backlink-prospecting` loop in `marketing-loops`) rather than content.
+If you can't name a reason, don't guess with a rewrite. The gap is more likely authority than on-page, and the fix is links (the [link-building](../../link-building/SKILL.md) skill, run weekly as the `backlink-prospecting` loop in [marketing-loops](../../marketing-loops/SKILL.md)) rather than content.
 
 ## Make the smallest change that closes the gap
 
@@ -50,13 +50,13 @@ A new page should launch with everything it needs to be found, so it doesn't spe
 - [ ] One H1, aligned with the title
 - [ ] Self-referencing canonical
 - [ ] Added to the XML sitemap
-- [ ] Structured data where the page type supports it (see `schema`)
+- [ ] Structured data where the page type supports it (see [schema](../../schema/SKILL.md))
 - [ ] Main content present in the server-rendered HTML, not only after JavaScript runs
 - [ ] Indexable: no stray `noindex`, not blocked in robots.txt
-- [ ] Linked to the right conversion path (see `cro`)
+- [ ] Linked to the right conversion path (see [cro](../../cro/SKILL.md))
 
 After it ships, request indexing once in Search Console. Requesting again doesn't speed anything up. If the page isn't indexed after a few weeks, check the causes in the Indexation section of the audit instead of resubmitting.
 
 ## Run it on a schedule
 
-The striking-distance push loop in `marketing-loops` runs this weekly with state, cooldowns, and a stop rule. The SEO operator recipe in the same skill combines it with the other SEO loops.
+The striking-distance push loop in [marketing-loops](../../marketing-loops/SKILL.md) runs this weekly with state, cooldowns, and a stop rule. The SEO operator recipe in the same skill combines it with the other SEO loops.

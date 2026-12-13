@@ -50,16 +50,16 @@ A theme needs at least five low reviews, from more than one month, to count. One
 
 | Weak spot | Play | Skill |
 |---|---|---|
-| A complaint theme the user solves | "Alternative to X for [the complaining segment]" page with the specific difference | **competitors** |
-| Price pain after a price rise | A switching offer or migration help for their plan tier | **offers**, **pricing** |
-| Customers leaving over a missing feature | Positioning that leads with that feature | **product-marketing**, **copywriting** |
-| Searches on "[their brand] alternative" and "[their brand] [problem]" | Search ads and comparison pages on those queries, within trademark rules | **ads**, **competitors** |
-| Support or onboarding complaints | Onboarding and support promises in the funnel, then proof in reviews | **onboarding**, **cro** |
-| Search families they abandoned | Build the page family they dropped, if search demand is still there | **programmatic-seo**, **content-strategy** |
-| Markets they left | Localized pages or campaigns for that market | **site-architecture**, **launch** |
-| Weak or wrong AI answers about them | Content that answers those prompts with the user's evidence | **ai-seo** |
-| Sales objections the target can't answer | A battle card for the user's sales team | **sales-enablement** |
-| Voice of customer from their reviews | Interview and survey prompts using the complainers' own words | **customer-research** |
+| A complaint theme the user solves | "Alternative to X for [the complaining segment]" page with the specific difference | [competitors](../../competitors/SKILL.md) |
+| Price pain after a price rise | A switching offer or migration help for their plan tier | [offers](../../offers/SKILL.md), [pricing](../../pricing/SKILL.md) |
+| Customers leaving over a missing feature | Positioning that leads with that feature | [product-marketing](../../product-marketing/SKILL.md), [copywriting](../../copywriting/SKILL.md) |
+| Searches on "[their brand] alternative" and "[their brand] [problem]" | Search ads and comparison pages on those queries, within trademark rules | [ads](../../ads/SKILL.md), [competitors](../../competitors/SKILL.md) |
+| Support or onboarding complaints | Onboarding and support promises in the funnel, then proof in reviews | [onboarding](../../onboarding/SKILL.md), [cro](../../cro/SKILL.md) |
+| Search families they abandoned | Build the page family they dropped, if search demand is still there | [programmatic-seo](../../programmatic-seo/SKILL.md), [content-strategy](../../content-strategy/SKILL.md) |
+| Markets they left | Localized pages or campaigns for that market | [site-architecture](../../site-architecture/SKILL.md), [launch](../../launch/SKILL.md) |
+| Weak or wrong AI answers about them | Content that answers those prompts with the user's evidence | [ai-seo](../../ai-seo/SKILL.md) |
+| Sales objections the target can't answer | A battle card for the user's sales team | [sales-enablement](../../sales-enablement/SKILL.md) |
+| Voice of customer from their reviews | Interview and survey prompts using the complainers' own words | [customer-research](../../customer-research/SKILL.md) |
 
 ## Rules for Using Weak Spots
 

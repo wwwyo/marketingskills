@@ -73,13 +73,13 @@ Insurance carriers and agencies should also load [insurance.md](insurance.md).
 
 | Play | Run it with |
 |---|---|
-| A two-sided cash referral program with clear terms | **referrals** |
-| Calculators for rates, payments, and savings that rank for intent searches | **free-tools**, **programmatic-seo** |
-| A pre-qualification step that shows an offer before the full application | **signup**, **cro** |
-| Getting onto comparison and "best X" lists | **link-building**, **public-relations** |
-| Credentialed, reviewed content for YMYL searches | **content-strategy**, **seo-audit** |
-| A time-limited bonus or rate promotion with a clear end date | **offers**, **launch** |
-| Lifecycle emails that move a new account to first deposit or first use | **emails**, **onboarding** |
+| A two-sided cash referral program with clear terms | [referrals](../../../referrals/SKILL.md) |
+| Calculators for rates, payments, and savings that rank for intent searches | [free-tools](../../../free-tools/SKILL.md), [programmatic-seo](../../../programmatic-seo/SKILL.md) |
+| A pre-qualification step that shows an offer before the full application | [signup](../../../signup/SKILL.md), [cro](../../../cro/SKILL.md) |
+| Getting onto comparison and "best X" lists | [link-building](../../../link-building/SKILL.md), [public-relations](../../../public-relations/SKILL.md) |
+| Credentialed, reviewed content for YMYL searches | [content-strategy](../../../content-strategy/SKILL.md), [seo-audit](../../../seo-audit/SKILL.md) |
+| A time-limited bonus or rate promotion with a clear end date | [offers](../../../offers/SKILL.md), [launch](../../../launch/SKILL.md) |
+| Lifecycle emails that move a new account to first deposit or first use | [emails](../../../emails/SKILL.md), [onboarding](../../../onboarding/SKILL.md) |
 
 ## Metrics to Ask About
 

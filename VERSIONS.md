@@ -4,63 +4,68 @@ Current versions of all skills. Agents can compare against local versions to che
 
 | Skill | Version | Last Updated |
 |-------|---------|--------------|
-| ab-testing | 2.0.7 | 2026-11-09 |
-| ad-creative | 2.12.5 | 2026-11-09 |
-| ai-seo | 2.12.4 | 2026-11-12 |
-| analytics | 2.2.5 | 2026-11-09 |
-| aso | 2.0.7 | 2026-12-03 |
-| attribution | 1.1.9 | 2026-11-09 |
-| churn-prevention | 2.0.6 | 2026-11-09 |
-| co-marketing | 2.0.6 | 2026-11-09 |
-| cold-email | 2.2.4 | 2026-11-09 |
-| community-marketing | 2.0.5 | 2026-11-09 |
-| competitor-profiling | 2.1.8 | 2026-11-09 |
-| competitors | 2.3.3 | 2026-11-09 |
-| content-strategy | 2.1.8 | 2026-11-09 |
-| conversion-tracking | 1.0.6 | 2026-11-09 |
-| copy-editing | 2.2.4 | 2026-11-09 |
-| copywriting | 2.3.5 | 2026-11-09 |
-| cro | 2.0.6 | 2026-11-09 |
-| customer-research | 2.0.8 | 2026-11-09 |
-| demand-research | 1.5.1 | 2026-12-03 |
-| directory-submissions | 2.1.7 | 2026-11-09 |
-| emails | 2.1.7 | 2026-11-09 |
-| events | 1.0.3 | 2026-11-09 |
-| free-tools | 2.0.6 | 2026-11-09 |
-| image | 2.0.6 | 2026-11-09 |
-| influencer-marketing | 1.4.3 | 2026-11-09 |
-| launch | 2.2.3 | 2026-11-09 |
-| lead-magnets | 2.1.4 | 2026-11-09 |
-| link-building | 1.0.4 | 2026-11-09 |
-| marketing-council | 1.0.3 | 2026-11-09 |
-| marketing-ideas | 2.0.5 | 2026-11-09 |
-| marketing-loops | 1.8.4 | 2026-11-09 |
-| marketing-mode | 1.5.0 | 2026-12-13 |
-| marketing-plan | 1.2.5 | 2026-11-09 |
-| marketing-psychology | 2.0.3 | 2026-11-09 |
-| offers | 1.0.6 | 2026-11-09 |
-| onboarding | 2.0.5 | 2026-11-09 |
-| ads | 2.7.4 | 2026-11-09 |
-| paywalls | 2.1.4 | 2026-11-09 |
-| popups | 2.0.4 | 2026-11-09 |
-| pricing | 2.1.7 | 2026-11-09 |
-| product-marketing | 2.2.3 | 2026-11-09 |
-| programmatic-seo | 2.1.3 | 2026-11-09 |
-| prospecting | 1.5.3 | 2026-11-09 |
-| public-relations | 1.2.4 | 2026-11-09 |
-| referrals | 2.2.4 | 2026-11-09 |
-| reverse-engineer-marketing | 1.1.4 | 2026-11-09 |
-| revops | 2.2.4 | 2026-11-09 |
-| sales-enablement | 2.4.3 | 2026-11-09 |
-| schema | 2.0.5 | 2026-11-09 |
-| seo-audit | 2.2.6 | 2026-11-13 |
-| signup | 2.0.3 | 2026-11-09 |
-| site-architecture | 2.1.3 | 2026-11-09 |
-| sms | 1.1.3 | 2026-11-09 |
-| social | 2.5.6 | 2026-12-03 |
-| video | 2.4.3 | 2026-11-09 |
+| ab-testing | 2.0.8 | 2026-12-13 |
+| ad-creative | 2.12.6 | 2026-12-13 |
+| ai-seo | 2.12.5 | 2026-12-13 |
+| analytics | 2.2.6 | 2026-12-13 |
+| aso | 2.0.8 | 2026-12-13 |
+| attribution | 1.1.10 | 2026-12-13 |
+| churn-prevention | 2.0.7 | 2026-12-13 |
+| co-marketing | 2.0.7 | 2026-12-13 |
+| cold-email | 2.2.5 | 2026-12-13 |
+| community-marketing | 2.0.6 | 2026-12-13 |
+| competitor-profiling | 2.1.9 | 2026-12-13 |
+| competitors | 2.3.4 | 2026-12-13 |
+| content-strategy | 2.1.9 | 2026-12-13 |
+| conversion-tracking | 1.0.7 | 2026-12-13 |
+| copy-editing | 2.2.5 | 2026-12-13 |
+| copywriting | 2.3.6 | 2026-12-13 |
+| cro | 2.0.7 | 2026-12-13 |
+| customer-research | 2.0.9 | 2026-12-13 |
+| demand-research | 1.5.2 | 2026-12-13 |
+| directory-submissions | 2.1.8 | 2026-12-13 |
+| emails | 2.1.8 | 2026-12-13 |
+| events | 1.0.4 | 2026-12-13 |
+| free-tools | 2.0.7 | 2026-12-13 |
+| image | 2.0.7 | 2026-12-13 |
+| influencer-marketing | 1.4.4 | 2026-12-13 |
+| launch | 2.2.4 | 2026-12-13 |
+| lead-magnets | 2.1.5 | 2026-12-13 |
+| link-building | 1.0.5 | 2026-12-13 |
+| marketing-council | 1.0.4 | 2026-12-13 |
+| marketing-ideas | 2.0.6 | 2026-12-13 |
+| marketing-loops | 1.8.5 | 2026-12-13 |
+| marketing-mode | 1.6.0 | 2026-12-13 |
+| marketing-plan | 1.2.6 | 2026-12-13 |
+| marketing-psychology | 2.0.4 | 2026-12-13 |
+| offers | 1.0.7 | 2026-12-13 |
+| onboarding | 2.0.6 | 2026-12-13 |
+| ads | 2.7.5 | 2026-12-13 |
+| paywalls | 2.1.5 | 2026-12-13 |
+| popups | 2.0.5 | 2026-12-13 |
+| pricing | 2.1.8 | 2026-12-13 |
+| product-marketing | 2.2.4 | 2026-12-13 |
+| programmatic-seo | 2.1.4 | 2026-12-13 |
+| prospecting | 1.5.4 | 2026-12-13 |
+| public-relations | 1.2.5 | 2026-12-13 |
+| referrals | 2.2.5 | 2026-12-13 |
+| reverse-engineer-marketing | 1.1.5 | 2026-12-13 |
+| revops | 2.2.5 | 2026-12-13 |
+| sales-enablement | 2.4.4 | 2026-12-13 |
+| schema | 2.0.6 | 2026-12-13 |
+| seo-audit | 2.2.7 | 2026-12-13 |
+| signup | 2.0.4 | 2026-12-13 |
+| site-architecture | 2.1.4 | 2026-12-13 |
+| sms | 1.1.4 | 2026-12-13 |
+| social | 2.5.7 | 2026-12-13 |
+| video | 2.4.4 | 2026-12-13 |
 
 ## Recent Changes
+
+### 2.16.14 (2026-12-13)
+
+- **marketing-mode** (1.5.0 → 1.6.0): every task goes through one of 14 playbooks (find-demand, research, plan, launch, seo, ads, social, sales, partners, app-store, convert, monetize, retain, measure), and the table that sent tasks straight to skills is gone. `scripts/check-versions.mjs` fails when a skill is not linked from a playbook.
+- **All other skills** (patch): command only (`disable-model-invocation: true`), so only marketing-mode loads by itself. References to other skills are relative links (`../<name>/SKILL.md`) instead of bold or code names, so they still resolve.
 
 ### 2.16.13 (2026-12-13)
 

@@ -68,13 +68,13 @@ Load this pack for freight brokers, 3PLs and fulfillment providers, trucking car
 
 | Play | Run it with |
 |---|---|
-| A driver recruiting funnel with clear pay, fast apply, and follow-up by text | **signup**, **sms** |
-| Lane and city pages for shipper searches ("[city] to [city] freight") | **programmatic-seo** |
-| Instant quote tools for shippers | **free-tools**, **cro** |
-| RFP and routing-guide pursuit lists for target shippers | **prospecting**, **sales-enablement** |
-| Ecommerce platform integrations and app listings for fulfillment | **co-marketing**, **directory-submissions** |
-| Carrier referral and loyalty programs | **referrals** |
-| Shipper case studies by vertical | **sales-enablement** |
+| A driver recruiting funnel with clear pay, fast apply, and follow-up by text | [signup](../../../signup/SKILL.md), [sms](../../../sms/SKILL.md) |
+| Lane and city pages for shipper searches ("[city] to [city] freight") | [programmatic-seo](../../../programmatic-seo/SKILL.md) |
+| Instant quote tools for shippers | [free-tools](../../../free-tools/SKILL.md), [cro](../../../cro/SKILL.md) |
+| RFP and routing-guide pursuit lists for target shippers | [prospecting](../../../prospecting/SKILL.md), [sales-enablement](../../../sales-enablement/SKILL.md) |
+| Ecommerce platform integrations and app listings for fulfillment | [co-marketing](../../../co-marketing/SKILL.md), [directory-submissions](../../../directory-submissions/SKILL.md) |
+| Carrier referral and loyalty programs | [referrals](../../../referrals/SKILL.md) |
+| Shipper case studies by vertical | [sales-enablement](../../../sales-enablement/SKILL.md) |
 
 ## Metrics to Ask About
 

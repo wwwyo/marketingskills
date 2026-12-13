@@ -8,6 +8,7 @@ Quick reference for AI agents to discover tool capabilities and integration meth
 2. **Check integration methods** - See what APIs, MCPs, CLIs, or SDKs are available
 3. **Read integration guides** - Detailed setup and common operations in `integrations/`
 4. **Connect selected accounts** - Use [guided setup](SETUP.md) for local credentials, approval gates, and a first read-only check
+5. **Run a CLI** - Each tool in `clis/` prints its usage when run with no arguments. Run a write with `--dry-run` first to see the request before it is sent
 
 ---
 

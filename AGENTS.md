@@ -91,6 +91,9 @@ description: What this skill does and when to use it. Include trigger phrases.
 | `description` | Yes      | 1-500 chars in this repo (spec: 1024). What it does, when to use. |
 | `license`     | No       | License name (default: MIT)                                      |
 | `metadata`    | No       | Key-value pairs (author, version, etc.)                          |
+| `disable-model-invocation` | Every skill but `marketing-mode` | `true`. Only `marketing-mode` loads by itself; the other skills are reached through its playbooks. |
+
+**New skills are command only.** Add `disable-model-invocation: true` to the frontmatter and link the skill from at least one playbook in `skills/marketing-mode/references/playbooks/` (`../../../<name>/SKILL.md`). `scripts/check-versions.mjs` fails the PR otherwise. Refer to other skills with relative links (`[name](../name/SKILL.md)`), because a command-only skill can't be reached by name.
 
 ### Name Field Rules
 

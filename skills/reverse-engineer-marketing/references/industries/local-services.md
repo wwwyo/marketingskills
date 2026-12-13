@@ -69,13 +69,13 @@ Load this pack when the target sells a service delivered at the customer's addre
 
 | Play | Run it with |
 |---|---|
-| City and service page family with real local proof | **programmatic-seo**, **site-architecture** |
-| Review request flow after every job, with replies | **referrals**, **sms** |
-| Call tracking per channel with offline conversion import | **conversion-tracking**, **attribution** |
-| Membership or maintenance plan offer | **offers**, **pricing** |
-| Financing message on high-ticket pages | **cro**, **copywriting** |
-| Seasonal and storm-response landing pages and ads | **ads**, **ad-creative** |
-| Local schema on every location page | **schema** |
+| City and service page family with real local proof | [programmatic-seo](../../../programmatic-seo/SKILL.md), [site-architecture](../../../site-architecture/SKILL.md) |
+| Review request flow after every job, with replies | [referrals](../../../referrals/SKILL.md), [sms](../../../sms/SKILL.md) |
+| Call tracking per channel with offline conversion import | [conversion-tracking](../../../conversion-tracking/SKILL.md), [attribution](../../../attribution/SKILL.md) |
+| Membership or maintenance plan offer | [offers](../../../offers/SKILL.md), [pricing](../../../pricing/SKILL.md) |
+| Financing message on high-ticket pages | [cro](../../../cro/SKILL.md), [copywriting](../../../copywriting/SKILL.md) |
+| Seasonal and storm-response landing pages and ads | [ads](../../../ads/SKILL.md), [ad-creative](../../../ad-creative/SKILL.md) |
+| Local schema on every location page | [schema](../../../schema/SKILL.md) |
 
 ## Metrics to Ask About
 

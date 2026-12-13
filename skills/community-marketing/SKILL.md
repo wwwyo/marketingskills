@@ -1,8 +1,9 @@
 ---
 name: community-marketing
 description: "When the user wants to build or grow an online community, or asks whether a community is worth it, where to host it, or why members stay quiet: Discord, Slack, forums, participation, community-led growth, advocates. For referral programs, see referrals. For creator partnerships, see influencer-marketing."
+disable-model-invocation: true
 metadata:
-  version: 2.0.5
+  version: 2.0.6
 ---
 
 # Community Marketing
@@ -169,7 +170,7 @@ Always be specific. Generic advice ("be consistent," "provide value") is not use
 
 ## Related Skills
 
-- **referrals**: For structured referral and ambassador incentive programs
-- **churn-prevention**: For retention strategies that complement community engagement
-- **social**: For content creation across social platforms
-- **customer-research**: For understanding your community members' needs and language
+- [referrals](../referrals/SKILL.md): For structured referral and ambassador incentive programs
+- [churn-prevention](../churn-prevention/SKILL.md): For retention strategies that complement community engagement
+- [social](../social/SKILL.md): For content creation across social platforms
+- [customer-research](../customer-research/SKILL.md): For understanding your community members' needs and language

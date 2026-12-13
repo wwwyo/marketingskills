@@ -1,8 +1,9 @@
 ---
 name: marketing-plan
 description: "When the user wants a full marketing or go-to-market plan for a client, an advised company, or their own product, or asks how to sequence or prioritize several initiatives with a fixed team and budget: channels, budget, team, goals across AARRR, market sizing. For positioning first, see product-marketing. For ideas only, see marketing-ideas."
+disable-model-invocation: true
 metadata:
-  version: 1.2.5
+  version: 1.2.6
 ---
 
 # Marketing Plan
@@ -21,7 +22,7 @@ Invoke this skill when:
 - The user explicitly asks for a "marketing plan," "growth plan," "GTM plan," "fCMO plan," "AARRR plan," or "90-day + 12-month marketing roadmap"
 - An existing scored audit (from any prior current-state assessment) needs to be sequenced into an action plan
 
-**Do not use** when the user wants a tactical execution document for a single channel (use the channel-specific skill instead — `emails`, `ads`, `seo-audit`, `onboarding`, etc.), or when the user just wants marketing ideas without commitment to a plan (use `marketing-ideas`).
+**Do not use** when the user wants a tactical execution document for a single channel (use the channel-specific skill instead — [emails](../emails/SKILL.md), [ads](../ads/SKILL.md), [seo-audit](../seo-audit/SKILL.md), [onboarding](../onboarding/SKILL.md), etc.), or when the user just wants marketing ideas without commitment to a plan (use [marketing-ideas](../marketing-ideas/SKILL.md)).
 
 ## How this skill is invoked
 
@@ -79,7 +80,7 @@ Full template lives in `references/plan-template.md`. The structure:
 9. **90-day roadmap** — Weeks 1–2 (Unblock), 3–4 (Foundation), 5–8 (Velocity), 9–12 (Compound). AARRR-tagged, owner-assigned.
 10. **12-month outlook** — Quarterly milestones tied to funding-stage capability unlocks.
 11. **Marketing operations stack** — Marketing skills + MCP/API integrations mapped to each AARRR stage. Capability unlocks by funding stage.
-12. **Tactical idea bank** — All 139 ideas from `marketing-ideas` cross-referenced to AARRR + client-specific status (Now / Q2 / Q3+ / Q4+ / Skip).
+12. **Tactical idea bank** — All 139 ideas from [marketing-ideas](../marketing-ideas/SKILL.md) cross-referenced to AARRR + client-specific status (Now / Q2 / Q3+ / Q4+ / Skip).
 13. **Measurement, RACI, open decisions, appendix** — North-star metric, leading indicators by stage, RACI table, blocking decisions, links to deeper docs.
 
 ## The AARRR framing
@@ -137,9 +138,9 @@ If the user already has a separately scored audit, ingest those scores directly 
 
 ## Cross-references — skills this plan integrates with
 
-1. **`marketing-ideas`** — 139 proven marketing tactics. Section 12 of the plan cross-references every one to AARRR + client status. Detail in `references/idea-cross-reference.md`.
-2. **`product-marketing`** — Sets up the foundational `.agents/product-marketing.md` context file (positioning, ICP, voice). Read this first; Section 2 (Strategic frame) builds on it.
-3. **AARRR-stage-specific skills** — `onboarding`, `signup`, `emails`, `referrals`, `pricing`, etc. The "Marketing operations stack" (Section 11) maps these to AARRR stages.
+1. **[marketing-ideas](../marketing-ideas/SKILL.md)** — 139 proven marketing tactics. Section 12 of the plan cross-references every one to AARRR + client status. Detail in `references/idea-cross-reference.md`.
+2. **[product-marketing](../product-marketing/SKILL.md)** — Sets up the foundational `.agents/product-marketing.md` context file (positioning, ICP, voice). Read this first; Section 2 (Strategic frame) builds on it.
+3. **AARRR-stage-specific skills** — [onboarding](../onboarding/SKILL.md), [signup](../signup/SKILL.md), [emails](../emails/SKILL.md), [referrals](../referrals/SKILL.md), [pricing](../pricing/SKILL.md), etc. The "Marketing operations stack" (Section 11) maps these to AARRR stages.
 
 The plan is **opinionated about which skills serve which stages.** Full mapping in `references/ops-stack-mapping.md`.
 
@@ -270,16 +271,16 @@ The full schema for `progress.md` and the resumption decision tree live in `refe
 
 ## Related skills
 
-- **`product-marketing`** — Run first. Captures positioning, ICP, voice in `.agents/product-marketing.md` so every section of the plan references the same foundation.
-- **`marketing-ideas`** — Source of the 139 tactics in Section 12.
-- **`customer-research`** — Deepens the ICP and voice-of-customer inputs that feed Section 2 (Strategic frame).
-- **`onboarding`** — Deep work on Section 5 (Activation).
-- **`emails`** — Deep work on Section 6 (Retention) + onboarding emails in Section 5.
-- **`referrals`** — Deep work on Section 7 (Referral).
-- **`pricing`** — Deep work on Section 8 (Revenue).
-- **`seo-audit`** / **`ai-seo`** / **`programmatic-seo`** — Deep work on the SEO portion of Section 4 (Acquisition).
-- **`ads`** / **`ad-creative`** — Deep work on the paid portion of Section 4 once budget unlocks.
-- **`launch`** — Deep work on launch moments inside Section 4 / Section 9.
+- **[product-marketing](../product-marketing/SKILL.md)** — Run first. Captures positioning, ICP, voice in `.agents/product-marketing.md` so every section of the plan references the same foundation.
+- **[marketing-ideas](../marketing-ideas/SKILL.md)** — Source of the 139 tactics in Section 12.
+- **[customer-research](../customer-research/SKILL.md)** — Deepens the ICP and voice-of-customer inputs that feed Section 2 (Strategic frame).
+- **[onboarding](../onboarding/SKILL.md)** — Deep work on Section 5 (Activation).
+- **[emails](../emails/SKILL.md)** — Deep work on Section 6 (Retention) + onboarding emails in Section 5.
+- **[referrals](../referrals/SKILL.md)** — Deep work on Section 7 (Referral).
+- **[pricing](../pricing/SKILL.md)** — Deep work on Section 8 (Revenue).
+- **[seo-audit](../seo-audit/SKILL.md)** / **[ai-seo](../ai-seo/SKILL.md)** / **[programmatic-seo](../programmatic-seo/SKILL.md)** — Deep work on the SEO portion of Section 4 (Acquisition).
+- **[ads](../ads/SKILL.md)** / **[ad-creative](../ad-creative/SKILL.md)** — Deep work on the paid portion of Section 4 once budget unlocks.
+- **[launch](../launch/SKILL.md)** — Deep work on launch moments inside Section 4 / Section 9.
 
 ## Task-specific questions (used during INIT)
 

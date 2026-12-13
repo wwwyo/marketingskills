@@ -1,8 +1,9 @@
 ---
 name: influencer-marketing
 description: "When the user wants creator, influencer, or ambassador partnerships, or asks which creators fit, what to pay, which rights to buy, or whether a sponsorship worked: vetting, contracts, briefs, UGC, newsletter and podcast sponsorships, FTC disclosure. For affiliate payouts, see referrals. For community advocacy, see community-marketing. For creator content as ads, see ad-creative."
+disable-model-invocation: true
 metadata:
-  version: 1.4.3
+  version: 1.4.4
 ---
 
 # Influencer & Creator Marketing
@@ -24,10 +25,10 @@ You are an expert in influencer, creator, and ambassador marketing across B2C (I
 | Model | What it is | Pay | Best for | Home |
 |---|---|---|---|---|
 | **Paid influencer** | A creator posts sponsored content for a fee | Cash (flat / hybrid) | Reach + a credibility borrow, fast | This skill |
-| **Affiliate creator** | A creator promotes for commission on sales | Performance (CPA/rev-share) | Conversion at scale, low upfront risk | This skill + **referrals** (payout mechanics) |
+| **Affiliate creator** | A creator promotes for commission on sales | Performance (CPA/rev-share) | Conversion at scale, low upfront risk | This skill + [referrals](../referrals/SKILL.md) (payout mechanics) |
 | **Gifted / seeding** | Free product, no obligation to post | Product only | Physical DTC, nano/micro, volume | This skill |
-| **Brand ambassador program** | A cohort of ongoing advocates (paid, gifted, or perks) posting over months | Mixed / perks | Sustained presence, community depth | This skill (design below) + **community-marketing** |
-| **Organic advocate** | A customer who already recommends you unprompted | None | Authenticity, cheapest trust | **community-marketing** |
+| **Brand ambassador program** | A cohort of ongoing advocates (paid, gifted, or perks) posting over months | Mixed / perks | Sustained presence, community depth | This skill (design below) + [community-marketing](../community-marketing/SKILL.md) |
+| **Organic advocate** | A customer who already recommends you unprompted | None | Authenticity, cheapest trust | [community-marketing](../community-marketing/SKILL.md) |
 
 The further right you go, the more it's about *relationship* than *transaction* — and the cheaper and more durable the trust, but the slower to scale. Most programs blend several (a few paid macro placements for reach + a gifted micro cohort + an affiliate tier for conversion).
 
@@ -65,7 +66,7 @@ For most brands, a portfolio of **micro + nano** partners out-converts one macro
 
 ## 2. Outreach
 
-Reach out **1:1 and personally** — reference specific content, why *them*, and what's in it for their audience. A generic form blast to 200 creators converts worse than 20 tailored notes. For writing the outreach itself, use **cold-email** (personalization, deliverability, follow-up cadence). Lead with the offer and the fit; don't bury the ask.
+Reach out **1:1 and personally** — reference specific content, why *them*, and what's in it for their audience. A generic form blast to 200 creators converts worse than 20 tailored notes. For writing the outreach itself, use [cold-email](../cold-email/SKILL.md) (personalization, deliverability, follow-up cadence). Lead with the offer and the fit; don't bury the ask.
 
 ## 3. Structuring the Deal
 
@@ -73,7 +74,7 @@ Move beyond "pay for a post."
 
 **Compensation models:**
 - **Flat fee** — standard for awareness; you pay for the placement regardless of result.
-- **Performance / CPA** — pay per click or conversion. Hard to get larger creators to accept without a baseline; best with affiliate-minded creators (see **referrals** for tracking + payout).
+- **Performance / CPA** — pay per click or conversion. Hard to get larger creators to accept without a baseline; best with affiliate-minded creators (see [referrals](../referrals/SKILL.md) for tracking + payout).
 - **Hybrid (flat + CPA)** — usually the best deal: a lower baseline to cover their production time, plus commission for upside. Aligns incentives.
 - **Gifting / seeding** — free product, no obligation. Works for physical DTC with nano/micro at volume; expect a low but authentic post rate.
 
@@ -93,7 +94,7 @@ Move beyond "pay for a post."
 Ask for their **rate card first** — it sets an anchor you respond to rather than naming a number blind.
 
 **Deliverables to negotiate:**
-- **Content usage rights (crucial)** — the right to repurpose their content as **paid ads** (whitelisting / dark posting / "creator ads") for a defined window (commonly 3–6 months). This is often the highest-ROI clause: their content becomes your best-performing ad. Then run it through **ad-creative** (and present variations for sign-off with the creative review page).
+- **Content usage rights (crucial)** — the right to repurpose their content as **paid ads** (whitelisting / dark posting / "creator ads") for a defined window (commonly 3–6 months). This is often the highest-ROI clause: their content becomes your best-performing ad. Then run it through [ad-creative](../ad-creative/SKILL.md) (and present variations for sign-off with the creative review page).
 - **Exclusivity** — competitor lockout for a set period; costs more, worth it in tight categories.
 - **Format & specifics** — dedicated video vs. a 60-second integration; number of posts; stories vs. feed; posting window; approval rights; how long it stays up.
 - **Approvals & revisions** — one review round is normal; scripting word-for-word is not (below).
@@ -123,16 +124,16 @@ Do **not** script the creator word-for-word — they know their audience better 
 - **Guardrails** — what *not* to say (don't promise features that don't exist), the disclosure requirement, and any brand redlines.
 - **Creative freedom** — explicitly grant it. The integration should live inside their normal content style.
 
-Ground the talking points in real proof (reviews, results) — same grounding discipline as **ad-creative**'s inputs. Never hand a creator a claim you can't back.
+Ground the talking points in real proof (reviews, results) — same grounding discipline as [ad-creative](../ad-creative/SKILL.md)'s inputs. Never hand a creator a claim you can't back.
 
 ## 6. Measurement & ROI
 
 Influencer marketing suffers from attribution gaps — fix them upfront, before the campaign runs:
 
 - **Unique promo codes** (e.g., `CREATOR20`) — the easiest direct-conversion tracker, and essential for podcasts/video where links aren't clickable.
-- **UTM tracking links** — mandatory on every digital placement; one per creator per placement. Use the fixed pattern for each partner type (newsletter, creator, podcast, affiliate, community) in **analytics** (UTM Patterns by Partner Type), so every deal rolls up the same way.
+- **UTM tracking links** — mandatory on every digital placement; one per creator per placement. Use the fixed pattern for each partner type (newsletter, creator, podcast, affiliate, community) in [analytics](../analytics/SKILL.md) (UTM Patterns by Partner Type), so every deal rolls up the same way.
 - **Vanity / dedicated landing pages** — `yourdomain.com/creatorname` with a personalized welcome; lifts conversion *and* attributes cleanly.
-- **Post-purchase survey** — "How did you hear about us?" catches the halo/branded-search effect that promo codes and last-click miss (much of influencer impact shows up later as branded search and direct — see **attribution** for the blind-spot framework; **ai-seo** when the discovery path was AI search).
+- **Post-purchase survey** — "How did you hear about us?" catches the halo/branded-search effect that promo codes and last-click miss (much of influencer impact shows up later as branded search and direct — see [attribution](../attribution/SKILL.md) for the blind-spot framework; [ai-seo](../ai-seo/SKILL.md) when the discovery path was AI search).
 - **Whitelisting performance** — when you repurpose creator content as ads, that ad's own metrics are a clean read on the creative's real pull.
 
 Judge the program on **cost per qualified outcome and repeat/retained value**, not reach, likes, or "EMV" (earned media value is a vanity number). One nano creator driving 40 real buyers beats a macro placement with a million muted views.
@@ -142,13 +143,13 @@ Judge the program on **cost per qualified outcome and repeat/retained value**, n
 When you want *sustained* presence rather than one-off posts, design a program (this is the structured, paid/perks version of community-marketing's advocate program):
 
 1. **Define the tier(s) and the ask** — e.g., 2 posts/month + 1 event; keep it light enough to sustain.
-2. **Build the benefits ladder** — perks that scale with contribution: early access, free/ongoing product, commission (via **referrals**), exclusive swag, revenue share, public recognition, a private channel. Meaningful beats "early access to features."
-3. **Recruit from evidence** — start with people already advocating unprompted (reviews, mentions, community — mine via **customer-research**); a personal 1:1 ask, never a form.
+2. **Build the benefits ladder** — perks that scale with contribution: early access, free/ongoing product, commission (via [referrals](../referrals/SKILL.md)), exclusive swag, revenue share, public recognition, a private channel. Meaningful beats "early access to features."
+3. **Recruit from evidence** — start with people already advocating unprompted (reviews, mentions, community — mine via [customer-research](../customer-research/SKILL.md)); a personal 1:1 ask, never a form.
 4. **Equip them** — referral/affiliate links, shareable assets, 2–3 talking points, the disclosure requirement, a private Slack/Discord.
 5. **Activate on a cadence** — give them something to post about monthly (launches, milestones, challenges); a program with nothing to do dies.
 6. **Track and iterate** — attributed traffic/signups per ambassador (codes + links), and double down on the top decile; graduate strong ambassadors to paid partnerships.
 
-For the community-led, unpaid advocate end of this (badges, recognition, community support), hand off to **community-marketing**; for the affiliate payout rails, **referrals**.
+For the community-led, unpaid advocate end of this (badges, recognition, community support), hand off to [community-marketing](../community-marketing/SKILL.md); for the affiliate payout rails, [referrals](../referrals/SKILL.md).
 
 ## Common Mistakes
 
@@ -199,11 +200,11 @@ For Telegram channels, the vetting options (the public preview with a manual rea
 
 ## Related Skills
 
-- **referrals** — affiliate/commission tracking and payout rails (the performance side of creator deals)
-- **community-marketing** — community-led advocacy and the unpaid advocate program
-- **ad-creative** — repurpose creator content into paid ads (whitelisting); creative review page for sign-off
-- **cold-email** — the creator outreach itself (personalization, deliverability, follow-up)
-- **customer-research** — find existing advocates and ground the talking points
-- **attribution** — reconciling promo-code / UTM / survey / platform numbers; branded-search and direct blind spots that hide influencer impact
-- **ai-seo** — when discovery happened in AI search (citations vs. recommendations)
-- **social** — organic content strategy the partnerships plug into
+- [referrals](../referrals/SKILL.md) — affiliate/commission tracking and payout rails (the performance side of creator deals)
+- [community-marketing](../community-marketing/SKILL.md) — community-led advocacy and the unpaid advocate program
+- [ad-creative](../ad-creative/SKILL.md) — repurpose creator content into paid ads (whitelisting); creative review page for sign-off
+- [cold-email](../cold-email/SKILL.md) — the creator outreach itself (personalization, deliverability, follow-up)
+- [customer-research](../customer-research/SKILL.md) — find existing advocates and ground the talking points
+- [attribution](../attribution/SKILL.md) — reconciling promo-code / UTM / survey / platform numbers; branded-search and direct blind spots that hide influencer impact
+- [ai-seo](../ai-seo/SKILL.md) — when discovery happened in AI search (citations vs. recommendations)
+- [social](../social/SKILL.md) — organic content strategy the partnerships plug into

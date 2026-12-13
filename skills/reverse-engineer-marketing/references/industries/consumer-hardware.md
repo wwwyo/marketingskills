@@ -68,13 +68,13 @@ With approval, under the user's real identity, and within the user's budget:
 
 | Play | Run it with |
 |---|---|
-| Pre-launch list with referral for early access | **launch**, **referrals** |
-| Crowdfunding campaign page and reward tiers | **launch**, **offers** |
-| Creator seeding and embargoed review program | **influencer-marketing**, **public-relations** |
-| Gift guide and holiday push | **public-relations**, **marketing-plan** |
-| Comparison pages against the previous model and rivals | **competitors** |
-| Post-purchase setup, accessories, and review request flow | **emails**, **onboarding** |
-| Product demo videos | **video** |
+| Pre-launch list with referral for early access | [launch](../../../launch/SKILL.md), [referrals](../../../referrals/SKILL.md) |
+| Crowdfunding campaign page and reward tiers | [launch](../../../launch/SKILL.md), [offers](../../../offers/SKILL.md) |
+| Creator seeding and embargoed review program | [influencer-marketing](../../../influencer-marketing/SKILL.md), [public-relations](../../../public-relations/SKILL.md) |
+| Gift guide and holiday push | [public-relations](../../../public-relations/SKILL.md), [marketing-plan](../../../marketing-plan/SKILL.md) |
+| Comparison pages against the previous model and rivals | [competitors](../../../competitors/SKILL.md) |
+| Post-purchase setup, accessories, and review request flow | [emails](../../../emails/SKILL.md), [onboarding](../../../onboarding/SKILL.md) |
+| Product demo videos | [video](../../../video/SKILL.md) |
 
 ## Metrics to Ask About
 

@@ -66,13 +66,13 @@ Load this pack for manufacturers, industrial B2B suppliers, component makers, an
 
 | Play | Run it with |
 |---|---|
-| Product, material, and application page families for technical searches | **programmatic-seo** |
-| Gated CAD and spec downloads with a fast sales follow-up | **lead-magnets**, **revops** |
-| A distributor and dealer program with co-marketing support | **co-marketing** |
-| Trade show launches with pre-show outreach and post-show follow-up | **events**, **cold-email** |
-| Directory and catalog platform listings | **directory-submissions** |
-| Account-based outreach to engineering and procurement teams | **prospecting**, **ads** |
-| Application case studies by industry | **sales-enablement**, **content-strategy** |
+| Product, material, and application page families for technical searches | [programmatic-seo](../../../programmatic-seo/SKILL.md) |
+| Gated CAD and spec downloads with a fast sales follow-up | [lead-magnets](../../../lead-magnets/SKILL.md), [revops](../../../revops/SKILL.md) |
+| A distributor and dealer program with co-marketing support | [co-marketing](../../../co-marketing/SKILL.md) |
+| Trade show launches with pre-show outreach and post-show follow-up | [events](../../../events/SKILL.md), [cold-email](../../../cold-email/SKILL.md) |
+| Directory and catalog platform listings | [directory-submissions](../../../directory-submissions/SKILL.md) |
+| Account-based outreach to engineering and procurement teams | [prospecting](../../../prospecting/SKILL.md), [ads](../../../ads/SKILL.md) |
+| Application case studies by industry | [sales-enablement](../../../sales-enablement/SKILL.md), [content-strategy](../../../content-strategy/SKILL.md) |
 
 ## Metrics to Ask About
 

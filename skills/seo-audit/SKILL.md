@@ -1,8 +1,9 @@
 ---
 name: seo-audit
 description: "When the user wants to audit or diagnose SEO, or asks why traffic dropped, a page won't rank, or whether a setup like canonicals, hreflang, or redirects is right: technical SEO, indexing, Google updates, on-page and titles, Core Web Vitals, local SEO. Start here when someone just says their SEO is bad. For pages at scale, see programmatic-seo. For structured data, see schema. For AI search, see ai-seo."
+disable-model-invocation: true
 metadata:
-  version: 2.2.6
+  version: 2.2.7
 ---
 
 # SEO Audit
@@ -452,7 +453,7 @@ Same format as above
 - [Title Tags](references/title-tags.md): Title patterns by page type, Google's rewrite triggers, low-CTR fixes, and the bulk-audit table
 - [Local SEO](references/local-seo.md): Business Profiles, map pack diagnosis, citations, reviews, and location pages for local businesses (with profile and page details in two companion files)
 - [Rankings Push](references/rankings-push.md): Moving positions 8–20 onto page one, fixing weak click-through, and the checklist for shipping a new page
-- For AI search optimization (AEO, GEO, LLMO, AI Overviews), see the **ai-seo** skill
+- For AI search optimization (AEO, GEO, LLMO, AI Overviews), see the [ai-seo](../ai-seo/SKILL.md) skill
 
 ---
 
@@ -488,10 +489,10 @@ Same format as above
 
 ## Related Skills
 
-- **ai-seo**: For optimizing content for AI search engines (AEO, GEO, LLMO)
-- **link-building**: For closing an authority gap with earned links and mentions
-- **programmatic-seo**: For building SEO pages at scale
-- **site-architecture**: For page hierarchy, navigation design, and URL structure
-- **schema**: For implementing structured data
-- **cro**: For optimizing pages for conversion (not just ranking)
-- **analytics**: For measuring SEO performance
+- [ai-seo](../ai-seo/SKILL.md): For optimizing content for AI search engines (AEO, GEO, LLMO)
+- [link-building](../link-building/SKILL.md): For closing an authority gap with earned links and mentions
+- [programmatic-seo](../programmatic-seo/SKILL.md): For building SEO pages at scale
+- [site-architecture](../site-architecture/SKILL.md): For page hierarchy, navigation design, and URL structure
+- [schema](../schema/SKILL.md): For implementing structured data
+- [cro](../cro/SKILL.md): For optimizing pages for conversion (not just ranking)
+- [analytics](../analytics/SKILL.md): For measuring SEO performance

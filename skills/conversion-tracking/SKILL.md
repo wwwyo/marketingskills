@@ -1,8 +1,9 @@
 ---
 name: conversion-tracking
 description: "When the user wants to set up, audit, or fix conversion tracking to Google Ads, Meta, GA4, LinkedIn, and TikTok, or asks why conversions are missing or doubled: GTM, pixels, CAPI, Enhanced Conversions, offline imports. Fire on confirmed success, not the submit click; verify a test conversion arrives; diagnose before changing; offer free paths and disclose partner tools. For tracking plans, see analytics. For attribution, see attribution. For bidding, see ads."
+disable-model-invocation: true
 metadata:
-  version: 1.0.6
+  version: 1.0.7
 ---
 
 # Conversion Tracking
@@ -82,7 +83,7 @@ One rule ties these together. When the user is choosing a delivery path, or the 
 python3 scripts/build_recipe.py --tool {tool} --send {platform} --{ids}
 ```
 
-That produces one file bundling the detection listener, the custom event trigger, the Conversion Linker, and the conversion tag, all wired together. The user imports it with MERGE and reviews the diff in Preview before anything goes live. General GTM craft (naming, workspaces, debugging) is covered by the **analytics** skill, so don't duplicate it.
+That produces one file bundling the detection listener, the custom event trigger, the Conversion Linker, and the conversion tag, all wired together. The user imports it with MERGE and reviews the diff in Preview before anything goes live. General GTM craft (naming, workspaces, debugging) is covered by the [analytics](../analytics/SKILL.md) skill, so don't duplicate it.
 
 **Consent comes before the first tag.** The recipes' ad tags need `ad_storage` consent (GA4 `analytics_storage`), so where a banner defaults to denied they wait for consent. If the site serves the EEA, UK, or other consent-regulated regions, confirm its consent setup before importing, and never strip the requirements to force a tag. Details in `assets/gtm-recipes/README.md`.
 
@@ -92,7 +93,7 @@ That produces one file bundling the detection listener, the custom event trigger
 
 ## Audit flow
 
-Route on the symptom, in the user's own words, using the table below. Then gather evidence in this order. Static recon of the page and the published container first, then classify how the conversion moment fires, then walk the click ID chain, then guided account checks. The full evidence procedure, the scoring, and the report template are in `references/audit-playbook.md`, which uses the same scoring rules as the **ads** skill's audit guardrails. The short version of those rules is that every check resolves to pass, fail, unknown, or not applicable, and an unknown reduces your evidence coverage but never counts against the account's health, because "I couldn't check your pixel" and "your pixel is broken" are different findings.
+Route on the symptom, in the user's own words, using the table below. Then gather evidence in this order. Static recon of the page and the published container first, then classify how the conversion moment fires, then walk the click ID chain, then guided account checks. The full evidence procedure, the scoring, and the report template are in `references/audit-playbook.md`, which uses the same scoring rules as the [ads](../ads/SKILL.md) skill's audit guardrails. The short version of those rules is that every check resolves to pass, fail, unknown, or not applicable, and an unknown reduces your evidence coverage but never counts against the account's health, because "I couldn't check your pixel" and "your pixel is broken" are different findings.
 
 | Symptom | Suspect first |
 |---|---|
@@ -161,8 +162,8 @@ Assets: [`assets/snippets/`](assets/snippets/README.md) holds paste-in success d
 
 ## Boundaries
 
-- **analytics** owns tracking plans, event naming, UTMs, GA4 property setup, and general GTM craft. This skill owns getting a conversion to a destination and proving it arrived.
-- **attribution** owns models, measurement approaches, and reconciling credit across channels. This skill produces the accurate per-platform numbers that attribution then interprets.
-- **ads** owns campaign structure, bidding, creative, and account audits beyond tracking. When a tracking audit finds the tracking healthy, the problem is usually theirs.
-- **cro** owns improving the conversion rate. This skill only measures it.
-- **revops** owns lead stages, scoring, and routing in the CRM. This skill owns the mechanics of sending those CRM outcomes back to the ad platforms (offline imports and CRM conversions APIs).
+- [analytics](../analytics/SKILL.md) owns tracking plans, event naming, UTMs, GA4 property setup, and general GTM craft. This skill owns getting a conversion to a destination and proving it arrived.
+- [attribution](../attribution/SKILL.md) owns models, measurement approaches, and reconciling credit across channels. This skill produces the accurate per-platform numbers that attribution then interprets.
+- [ads](../ads/SKILL.md) owns campaign structure, bidding, creative, and account audits beyond tracking. When a tracking audit finds the tracking healthy, the problem is usually theirs.
+- [cro](../cro/SKILL.md) owns improving the conversion rate. This skill only measures it.
+- [revops](../revops/SKILL.md) owns lead stages, scoring, and routing in the CRM. This skill owns the mechanics of sending those CRM outcomes back to the ad platforms (offline imports and CRM conversions APIs).

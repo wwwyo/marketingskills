@@ -1,8 +1,9 @@
 ---
 name: public-relations
 description: "When the user wants press and media coverage, or asks what to say to a reporter, whether a story is newsworthy, or how to handle a crisis: pitches, press releases, media lists, HARO, op-eds, podcast guest prep, newsjacking (public relations, not pull requests). For directories, see directory-submissions. For launches, see launch. For cold outreach to prospects, see cold-email."
+disable-model-invocation: true
 metadata:
-  version: 1.2.4
+  version: 1.2.5
 ---
 
 # Public Relations & Earned Media
@@ -59,7 +60,7 @@ Four modes. Most teams over-index on one. Run at least three.
 
 **For inbound press-request platforms (HARO, Qwoted, etc.)** — see [references/press-platforms.md](references/press-platforms.md)
 
-**For where to pitch (media outlets, podcasts, newsletters)** — see [references/media-outlets.md](references/media-outlets.md). For startup/SaaS/AI directories, use the separate `directory-submissions` skill — different intent, different list.
+**For where to pitch (media outlets, podcasts, newsletters)** — see [references/media-outlets.md](references/media-outlets.md). For startup/SaaS/AI directories, use the separate [directory-submissions](../directory-submissions/SKILL.md) skill — different intent, different list.
 
 **For prepping a podcast appearance you've landed** — see [references/podcast-guest-prep.md](references/podcast-guest-prep.md). Episodes get transcribed and cited by AI assistants, so a good appearance compounds in AI answers for years — prep is an AI-visibility play, not just interview polish.
 
@@ -154,4 +155,4 @@ Go to [podcast-guest-prep.md](references/podcast-guest-prep.md): research the sh
 Use the checklist above. Most companies do this in an afternoon and forget about it for a year — that's fine.
 
 ### "Get us more backlinks"
-PR earns the highest-ceiling links but takes the most effort. For reclamation, partner pages, best-X lists, and the rest of a link program, use the **link-building** skill and treat PR as one of its tactics.
+PR earns the highest-ceiling links but takes the most effort. For reclamation, partner pages, best-X lists, and the rest of a link program, use the [link-building](../link-building/SKILL.md) skill and treat PR as one of its tactics.

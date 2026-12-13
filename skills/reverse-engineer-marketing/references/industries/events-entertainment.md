@@ -2,7 +2,7 @@
 
 Load this pack for ticketed events, venues, festivals, conferences run as businesses, sports teams, live entertainment, and attractions. Every event is a launch with a hard deadline: demand builds through a sequence of announcements and sales phases, and inventory expires on the day. The growth story is how they sequence announcements, price phases, and fill the last seats.
 
-For a company that runs webinars or events as a marketing channel, use the **events** skill instead.
+For a company that runs webinars or events as a marketing channel, use the [events](../../../events/SKILL.md) skill instead.
 
 ## Contents
 - How to recognize it
@@ -69,13 +69,13 @@ For a company that runs webinars or events as a marketing channel, use the **eve
 
 | Play | Run it with |
 |---|---|
-| A dated announcement calendar with a demand spike at each reveal | **launch**, **social** |
-| Price phases with clear deadlines | **pricing**, **offers** |
-| A presale list built months before on-sale | **lead-magnets**, **emails**, **sms** |
-| Lineup or speaker co-promotion kits | **co-marketing**, **influencer-marketing** |
-| Group and ambassador ticket codes | **referrals** |
-| A sponsor page with packages and audience proof | **sales-enablement** |
-| Year-round content that keeps past attendees engaged | **content-strategy**, **events** |
+| A dated announcement calendar with a demand spike at each reveal | [launch](../../../launch/SKILL.md), [social](../../../social/SKILL.md) |
+| Price phases with clear deadlines | [pricing](../../../pricing/SKILL.md), [offers](../../../offers/SKILL.md) |
+| A presale list built months before on-sale | [lead-magnets](../../../lead-magnets/SKILL.md), [emails](../../../emails/SKILL.md), [sms](../../../sms/SKILL.md) |
+| Lineup or speaker co-promotion kits | [co-marketing](../../../co-marketing/SKILL.md), [influencer-marketing](../../../influencer-marketing/SKILL.md) |
+| Group and ambassador ticket codes | [referrals](../../../referrals/SKILL.md) |
+| A sponsor page with packages and audience proof | [sales-enablement](../../../sales-enablement/SKILL.md) |
+| Year-round content that keeps past attendees engaged | [content-strategy](../../../content-strategy/SKILL.md), [events](../../../events/SKILL.md) |
 
 ## Metrics to Ask About
 
