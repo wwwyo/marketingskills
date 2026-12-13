@@ -1,6 +1,6 @@
-# Listen
+# Research
 
-Find out what people say about the user's product, its competitors, or a topic, and pick which conversations to join.
+Find out what people say about the user's product, its competitors, or a topic, and collect precedents: posts, videos, and products that already did something like what the user plans. This looks at what exists and how people react to it; to decide what to build from unmet demand, use [find-demand](find-demand.md).
 
 1. **Gather.** Follow the listening guide in **social**. When the `mcp-marketing` portal has the Marketing tools, use the ones it lists:
    - `fxtwitter_search` finds public X posts about a name or topic (`feed: latest` for the newest, `top` for the most engaged). Its index is shallow: an empty result or a 404 does not mean nobody posted, so say so rather than reporting silence.
@@ -9,7 +9,8 @@ Find out what people say about the user's product, its competitors, or a topic, 
    - These three use FxTwitter's unofficial API, and search and replies use its v2, which has no published contract. If they fail, tell the user and continue with the other sources.
    - `hn_search` (`sort: date`, `since_days`) finds recent Hacker News stories and comments about a name or topic.
    - `appstore_reviews` reads the newest App Store reviews of an app, from `appstore_search`'s `app_id`.
-   - For Reddit, LinkedIn, TikTok, Instagram, or fuller X coverage, use Monid ([monid.md](../monid.md)). Each run costs money, so give the estimate and wait for the user's go.
+   - For Reddit, LinkedIn, TikTok, Instagram, or fuller X coverage, use Monid ([monid.md](../monid.md)).
+   - For precedents, link each example to the original post or video (the TikTok, YouTube, X, or Instagram URL), not to an article about it, so the user can watch it as it was published.
 2. **Turn it into a view of competitors.** Follow **competitor-profiling**, keeping what people said apart from your inference.
 3. **Reply or post.** Draft in **social**. Posting waits for the user's go.
 
