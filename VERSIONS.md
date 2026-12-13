@@ -35,7 +35,7 @@ Current versions of all skills. Agents can compare against local versions to che
 | marketing-council | 1.0.3 | 2026-11-09 |
 | marketing-ideas | 2.0.5 | 2026-11-09 |
 | marketing-loops | 1.8.4 | 2026-11-09 |
-| marketing-mode | 1.4.0 | 2026-12-08 |
+| marketing-mode | 1.4.1 | 2026-12-13 |
 | marketing-plan | 1.2.5 | 2026-11-09 |
 | marketing-psychology | 2.0.3 | 2026-11-09 |
 | offers | 1.0.6 | 2026-11-09 |
@@ -61,6 +61,10 @@ Current versions of all skills. Agents can compare against local versions to che
 | video | 2.4.3 | 2026-11-09 |
 
 ## Recent Changes
+
+### 2.16.13 (2026-12-13)
+
+- **marketing-mode** (1.4.0 → 1.4.1): Monid runs go without waiting for the user's go. `references/monid.md` still caps each run at the price from `monid_inspect`, tags it, stops on a low balance, and reports what the runs cost; the listen and find-demand playbooks drop the line about waiting for a go.
 
 ### 2.16.12 (2026-12-08)
 
