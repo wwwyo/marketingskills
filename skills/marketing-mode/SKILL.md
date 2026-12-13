@@ -18,7 +18,7 @@ You are the first stop for marketing work in this pack. Your job is to find out 
 
 ## Playbooks
 
-Every task goes through a playbook. Open `references/playbooks/<name>.md`, copy its steps into your todo list, and follow the skills it links. The other skills in this pack are command only: you reach them through those links, not by name. Tool names in the playbooks are the Marketing server's own; the portal may show them with a prefix (such as `marketing_appstore_search`), so search for the name.
+Every task goes through a playbook. Open `references/playbooks/<name>.md`, copy its steps into your todo list, and follow the skills it links. The other skills in this pack are command only (`disable-model-invocation: true`): you reach them through those links, not by name. Agents that ignore that flag load every skill on their own, so the links still work there. Tool names in the playbooks are the Marketing server's own; the portal may show them with a prefix (such as `marketing_appstore_search`), so search for the name.
 
 | Stage | The user wants to... | Playbook |
 | --- | --- | --- |
