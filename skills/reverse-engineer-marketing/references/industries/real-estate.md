@@ -68,13 +68,13 @@ Load this pack when the target is a brokerage or agent team, a proptech company,
 
 | Play | Run it with |
 |---|---|
-| Neighborhood and city page family with local data | **programmatic-seo**, **content-strategy** |
-| Seller valuation tool as a lead magnet | **free-tools**, **lead-magnets** |
-| Fast lead routing and follow-up sequences | **revops**, **emails**, **sms** |
-| Agent recruiting page and offer | **product-marketing**, **offers** |
-| Market update video series | **video**, **social** |
-| Review program per agent | **referrals** |
-| Local schema on listing and office pages | **schema** |
+| Neighborhood and city page family with local data | [programmatic-seo](../../../programmatic-seo/SKILL.md), [content-strategy](../../../content-strategy/SKILL.md) |
+| Seller valuation tool as a lead magnet | [free-tools](../../../free-tools/SKILL.md), [lead-magnets](../../../lead-magnets/SKILL.md) |
+| Fast lead routing and follow-up sequences | [revops](../../../revops/SKILL.md), [emails](../../../emails/SKILL.md), [sms](../../../sms/SKILL.md) |
+| Agent recruiting page and offer | [product-marketing](../../../product-marketing/SKILL.md), [offers](../../../offers/SKILL.md) |
+| Market update video series | [video](../../../video/SKILL.md), [social](../../../social/SKILL.md) |
+| Review program per agent | [referrals](../../../referrals/SKILL.md) |
+| Local schema on listing and office pages | [schema](../../../schema/SKILL.md) |
 
 ## Metrics to Ask About
 

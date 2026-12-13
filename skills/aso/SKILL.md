@@ -1,8 +1,9 @@
 ---
 name: aso
 description: "When the user wants to audit or optimize an App Store or Google Play listing, or asks which title, keywords, or screenshots to pick or why downloads are low: subtitle, description, ratings, and comparing listings with competitors."
+disable-model-invocation: true
 metadata:
-  version: 2.0.7
+  version: 2.0.8
 ---
 
 # ASO Audit
@@ -308,7 +309,7 @@ the app's brand maturity tier — they may be deliberate choices for Dominant ap
 
 ## Related Skills
 
-- **cro**: For optimizing the conversion of web-based landing pages that drive app installs
-- **ad-creative**: For creating App Store and Google Play ad creatives
-- **analytics**: For setting up install attribution and in-app event tracking
-- **customer-research**: For understanding user needs and language to inform listing copy
+- [cro](../cro/SKILL.md): For optimizing the conversion of web-based landing pages that drive app installs
+- [ad-creative](../ad-creative/SKILL.md): For creating App Store and Google Play ad creatives
+- [analytics](../analytics/SKILL.md): For setting up install attribution and in-app event tracking
+- [customer-research](../customer-research/SKILL.md): For understanding user needs and language to inform listing copy

@@ -20,76 +20,76 @@ The plan's Section 11 makes this thesis explicit by:
 
 | Skill | What it does | Primary use in Acquisition |
 |---|---|---|
-| `seo-audit` | Audit site for technical and on-page SEO | Quarterly site health checks |
-| `ai-seo` | Optimize content for AI search engines / LLM citation | Future-proof content strategy |
-| `programmatic-seo` | Build template-driven SEO pages at scale | Location, comparison, integration page systems |
-| `schema` | Add structured data markup | Rich snippets, eligibility for AI citation |
-| `content-strategy` | Plan content topics, pillars, cadence | Setting the editorial calendar |
-| `competitors` | Build vs-pages and alternative-to-pages | Capture high-intent SERPs against competitors |
-| `ads` | Plan and structure paid campaigns | Apple Search Ads, Meta, Google, LinkedIn |
-| `ad-creative` | Generate ad variations and creative | Iterate ad creative across platforms |
-| `social` | Plan and write social media content | LinkedIn, Twitter/X, Instagram, TikTok |
+| [seo-audit](../../seo-audit/SKILL.md) | Audit site for technical and on-page SEO | Quarterly site health checks |
+| [ai-seo](../../ai-seo/SKILL.md) | Optimize content for AI search engines / LLM citation | Future-proof content strategy |
+| [programmatic-seo](../../programmatic-seo/SKILL.md) | Build template-driven SEO pages at scale | Location, comparison, integration page systems |
+| [schema](../../schema/SKILL.md) | Add structured data markup | Rich snippets, eligibility for AI citation |
+| [content-strategy](../../content-strategy/SKILL.md) | Plan content topics, pillars, cadence | Setting the editorial calendar |
+| [competitors](../../competitors/SKILL.md) | Build vs-pages and alternative-to-pages | Capture high-intent SERPs against competitors |
+| [ads](../../ads/SKILL.md) | Plan and structure paid campaigns | Apple Search Ads, Meta, Google, LinkedIn |
+| [ad-creative](../../ad-creative/SKILL.md) | Generate ad variations and creative | Iterate ad creative across platforms |
+| [social](../../social/SKILL.md) | Plan and write social media content | LinkedIn, Twitter/X, Instagram, TikTok |
 | `typefully` | Schedule/post tweets, threads, LinkedIn content | Cadence operations for founder-led channels |
-| `cold-email` | Write B2B cold outreach + sequences | Outbound for B2B SaaS / hybrid businesses |
-| `analytics` | Set up tracking, GA4, conversion events | Funnel instrumentation |
-| `free-tools` | Plan engineering-as-marketing free tools | Build tools that generate links + leads |
+| [cold-email](../../cold-email/SKILL.md) | Write B2B cold outreach + sequences | Outbound for B2B SaaS / hybrid businesses |
+| [analytics](../../analytics/SKILL.md) | Set up tracking, GA4, conversion events | Funnel instrumentation |
+| [free-tools](../../free-tools/SKILL.md) | Plan engineering-as-marketing free tools | Build tools that generate links + leads |
 | `marketing-website-design` | Design marketing sites with intention | Pillar/landing page design |
-| `launch` | Plan and execute launches (Product Hunt, GA, feature launches) | GTM moments — strategy + tactical execution |
+| [launch](../../launch/SKILL.md) | Plan and execute launches (Product Hunt, GA, feature launches) | GTM moments — strategy + tactical execution |
 
 ### Activation skills
 
 | Skill | What it does | Primary use in Activation |
 |---|---|---|
-| `onboarding` | Optimize user onboarding flows | Onboarding rebuild, activation rate tests |
-| `signup` | Optimize signup/registration | Reduce friction at top of activation |
-| `cro` | Optimize any marketing page or form | Conversion testing across pages, forms, landing pages |
-| `paywalls` | Optimize paywalls and upgrade screens | Trial → paid conversion (also Revenue) |
-| `popups` | Optimize popups, modals, slide-ins | Lead capture + activation prompts |
-| `copywriting` | Write marketing copy | Onboarding screens, paywall copy, CTAs |
-| `copy-editing` | Edit and improve existing copy | Voice / clarity pass before ship |
+| [onboarding](../../onboarding/SKILL.md) | Optimize user onboarding flows | Onboarding rebuild, activation rate tests |
+| [signup](../../signup/SKILL.md) | Optimize signup/registration | Reduce friction at top of activation |
+| [cro](../../cro/SKILL.md) | Optimize any marketing page or form | Conversion testing across pages, forms, landing pages |
+| [paywalls](../../paywalls/SKILL.md) | Optimize paywalls and upgrade screens | Trial → paid conversion (also Revenue) |
+| [popups](../../popups/SKILL.md) | Optimize popups, modals, slide-ins | Lead capture + activation prompts |
+| [copywriting](../../copywriting/SKILL.md) | Write marketing copy | Onboarding screens, paywall copy, CTAs |
+| [copy-editing](../../copy-editing/SKILL.md) | Edit and improve existing copy | Voice / clarity pass before ship |
 | `copycraft` | Real-time copy variation overlay | Live copy iteration during reviews |
 | `website-copy` | Write full website copy (stage-8 from CF process) | Comprehensive site copy production |
-| `ab-testing` | Plan A/B tests | Structure for onboarding variant tests |
-| `marketing-psychology` | Apply behavioral science to copy and CRO | Persuasion principles in activation moments |
+| [ab-testing](../../ab-testing/SKILL.md) | Plan A/B tests | Structure for onboarding variant tests |
+| [marketing-psychology](../../marketing-psychology/SKILL.md) | Apply behavioral science to copy and CRO | Persuasion principles in activation moments |
 
 ### Retention skills
 
 | Skill | What it does | Primary use in Retention |
 |---|---|---|
-| `emails` | Design email sequences | Customer.io / Mailchimp / Resend flow building |
-| `churn-prevention` | Build cancellation flows, save offers, win-back | Reduce churn, recover failed payments |
-| `copywriting` / `copy-editing` | Email copy production | Lifecycle email content |
-| `paywalls` | (cross-cuts) — upgrade prompts in retention emails | Upsell within lifecycle |
-| `ab-testing` | Test email variants | Subject line, CTA, timing tests |
+| [emails](../../emails/SKILL.md) | Design email sequences | Customer.io / Mailchimp / Resend flow building |
+| [churn-prevention](../../churn-prevention/SKILL.md) | Build cancellation flows, save offers, win-back | Reduce churn, recover failed payments |
+| [copywriting](../../copywriting/SKILL.md) / [copy-editing](../../copy-editing/SKILL.md) | Email copy production | Lifecycle email content |
+| [paywalls](../../paywalls/SKILL.md) | (cross-cuts) — upgrade prompts in retention emails | Upsell within lifecycle |
+| [ab-testing](../../ab-testing/SKILL.md) | Test email variants | Subject line, CTA, timing tests |
 
 ### Referral skills
 
 | Skill | What it does | Primary use in Referral |
 |---|---|---|
-| `referrals` | Plan and launch referral / affiliate / ambassador programs | Core skill for Section 7 |
-| `social` | Create ambassador-shareable content | Talking points, post templates |
-| `copywriting` | Ambassador / affiliate email copy | Recruitment, onboarding, communication |
+| [referrals](../../referrals/SKILL.md) | Plan and launch referral / affiliate / ambassador programs | Core skill for Section 7 |
+| [social](../../social/SKILL.md) | Create ambassador-shareable content | Talking points, post templates |
+| [copywriting](../../copywriting/SKILL.md) | Ambassador / affiliate email copy | Recruitment, onboarding, communication |
 | `marketing-website-design` | Per-ambassador landing pages | Attribution surface |
-| `emails` | Ambassador lifecycle emails | Onboarding, monthly digest, payout notifications |
+| [emails](../../emails/SKILL.md) | Ambassador lifecycle emails | Onboarding, monthly digest, payout notifications |
 
 ### Revenue skills
 
 | Skill | What it does | Primary use in Revenue |
 |---|---|---|
-| `pricing` | Audit and optimize pricing | Plan tier structure, annual defaults, value metrics |
-| `paywalls` | Paywall optimization | Trial → paid, free → paid conversion |
-| `sales-enablement` | Build sales decks, one-pagers, demos | B2B sales support material |
-| `revops` | Revenue operations, lead lifecycle | Marketing → sales handoff |
-| `ab-testing` | Pricing experiments | Test annual default, intro pricing, tier consolidation |
+| [pricing](../../pricing/SKILL.md) | Audit and optimize pricing | Plan tier structure, annual defaults, value metrics |
+| [paywalls](../../paywalls/SKILL.md) | Paywall optimization | Trial → paid, free → paid conversion |
+| [sales-enablement](../../sales-enablement/SKILL.md) | Build sales decks, one-pagers, demos | B2B sales support material |
+| [revops](../../revops/SKILL.md) | Revenue operations, lead lifecycle | Marketing → sales handoff |
+| [ab-testing](../../ab-testing/SKILL.md) | Pricing experiments | Test annual default, intro pricing, tier consolidation |
 
 ### Cross-cutting / brand foundation skills
 
 | Skill | What it does | Primary use |
 |---|---|---|
-| `product-marketing` | Set up the `.agents/product-marketing.md` context file (positioning, ICP, voice) | Foundational — run first; every section of the plan references this |
-| `customer-research` | Conduct customer interviews + surveys | Section 2 + Section 3 (Current state) |
-| `marketing-psychology` | Apply behavioral science | Cross-cuts copy, CRO, paywalls |
-| `marketing-ideas` | The 139-idea library | Section 12 of plan (Idea bank) |
+| [product-marketing](../../product-marketing/SKILL.md) | Set up the `.agents/product-marketing.md` context file (positioning, ICP, voice) | Foundational — run first; every section of the plan references this |
+| [customer-research](../../customer-research/SKILL.md) | Conduct customer interviews + surveys | Section 2 + Section 3 (Current state) |
+| [marketing-psychology](../../marketing-psychology/SKILL.md) | Apply behavioral science | Cross-cuts copy, CRO, paywalls |
+| [marketing-ideas](../../marketing-ideas/SKILL.md) | The 139-idea library | Section 12 of plan (Idea bank) |
 
 ## MCPs and APIs mapped to AARRR
 
@@ -168,7 +168,7 @@ The plan's Section 11 must include this table (or equivalent), specific to the c
 | Stage | Headcount | Tooling | Channels live |
 |---|---|---|---|
 | **Pre-seed / bootstrapped** | fCMO + founder team | All current tooling + marketing-skills library + MCP layer | Organic only (SEO, content, App Store, founder-led social, events, WOM, ambassador) |
-| **Seed close** | + first marketing hire (lifecycle/content owner) | + paid ad accounts (Apple Search Ads, Meta, LinkedIn) + `ads` skill activated | + paid acquisition pilot ($5–15K/mo — see `funding-stage-unlocks.md` for canonical tiers) |
+| **Seed close** | + first marketing hire (lifecycle/content owner) | + paid ad accounts (Apple Search Ads, Meta, LinkedIn) + [ads](../../ads/SKILL.md) skill activated | + paid acquisition pilot ($5–15K/mo — see `funding-stage-unlocks.md` for canonical tiers) |
 | **Seed deployment** | + designer (potentially fractional) | + analytics expansion (Mixpanel / Amplitude if needed) | + paid scaling ($20–50K/mo) + first launches (PH, GA) |
 | **Series A** | + performance marketing lead + content lead | + dedicated tooling spend ($2–5K/mo software) + sponsored event budget | + paid scaling ($50–150K/mo) + international consideration + B2B vertical expansion |
 | **Series B+** | Full-stack marketing org (10+ people) | + agency partnerships + PR firm | + brand campaigns + acquisitions + sponsorships at category level |
@@ -182,8 +182,8 @@ Section 11 of the plan must include at least one concrete operational example th
 
 Examples from real engagements:
 - *"On the kickoff call, Alex drafted a working Customer.io abandoned-cart flow live, using Customer.io's Claude MCP. Validated that a non-technical founder can ship lifecycle work using the skill pattern independently."*
-- *"In two weeks, the team scaled from 0 to 14 ranking keywords using `programmatic-seo` against the Ahrefs API + GitHub MCP — no dedicated SEO hire required."*
-- *"The first email campaign generated a 24% reply rate after `cold-email` skill + GA4 MCP + Stripe MCP gave the team a verified target list of users with high LTV but no recent activity."*
+- *"In two weeks, the team scaled from 0 to 14 ranking keywords using [programmatic-seo](../../programmatic-seo/SKILL.md) against the Ahrefs API + GitHub MCP — no dedicated SEO hire required."*
+- *"The first email campaign generated a 24% reply rate after [cold-email](../../cold-email/SKILL.md) skill + GA4 MCP + Stripe MCP gave the team a verified target list of users with high LTV but no recent activity."*
 
 If the client has no such moment in their history yet, frame the example as the *first move* — "Here's the demonstration the team will run in week one to validate the stack:"
 

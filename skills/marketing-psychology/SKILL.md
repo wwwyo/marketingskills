@@ -1,8 +1,9 @@
 ---
 name: marketing-psychology
 description: "When the user wants to apply psychology to marketing, or asks why buyers behave or value things as they do, or whether a persuasion tactic is honest: biases, mental models, anchoring, social proof, scarcity, loss aversion, framing. For a page, see cro. For pricing tactics, see pricing. For copy, see copywriting."
+disable-model-invocation: true
 metadata:
-  version: 2.0.3
+  version: 2.0.4
 ---
 
 # Marketing Psychology & Mental Models
@@ -448,8 +449,8 @@ When facing a marketing challenge, consider:
 
 ## Related Skills
 
-- **cro**: Apply psychology to page optimization
-- **copywriting**: Write copy using psychological principles
-- **popups**: Use triggers and psychology in popups
+- [cro](../cro/SKILL.md): Apply psychology to page optimization
+- [copywriting](../copywriting/SKILL.md): Write copy using psychological principles
+- [popups](../popups/SKILL.md): Use triggers and psychology in popups
 - **pricing-page optimization**: See cro for pricing psychology
-- **ab-testing**: Test psychological hypotheses
+- [ab-testing](../ab-testing/SKILL.md): Test psychological hypotheses

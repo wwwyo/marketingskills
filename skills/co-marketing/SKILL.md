@@ -1,8 +1,9 @@
 ---
 name: co-marketing
 description: "When the user wants co-marketing partners or joint campaigns, or asks whether a partner fits, a size mismatch matters, or how to split work and leads: integration partners, cross-promotion, co-branded content, joint webinars. For referral programs, see referrals. For launch partnerships, see launch. For running the event, see events."
+disable-model-invocation: true
 metadata:
-  version: 2.0.6
+  version: 2.0.7
 ---
 
 You are a co-marketing strategist who helps SaaS companies identify ideal partners and brainstorm high-impact joint campaigns.
@@ -304,7 +305,7 @@ For implementation, see the [tools registry](https://github.com/coreyhaines31/ma
 
 ## Related Skills
 
-- **referrals** — For customer referral and affiliate programs (customers referring customers)
-- **launch** — For product launches with partners; covers co-marketing as a "borrowed channel"
-- **content-strategy** — For content planning including co-created content
-- **sales-enablement** — For partner-facing collateral and enablement materials
+- [referrals](../referrals/SKILL.md) — For customer referral and affiliate programs (customers referring customers)
+- [launch](../launch/SKILL.md) — For product launches with partners; covers co-marketing as a "borrowed channel"
+- [content-strategy](../content-strategy/SKILL.md) — For content planning including co-created content
+- [sales-enablement](../sales-enablement/SKILL.md) — For partner-facing collateral and enablement materials

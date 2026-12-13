@@ -1,8 +1,9 @@
 ---
 name: competitors
 description: "When the user wants to create or audit comparison and alternative pages ('X vs Y', 'X alternative', 'best X alternatives'), or asks what a public page may say about a competitor: page formats, fair claims, and outdated pages. For researching competitors, see competitor-profiling. For internal battle cards, see sales-enablement."
+disable-model-invocation: true
 metadata:
-  version: 2.3.3
+  version: 2.3.4
 ---
 
 # Competitor & Alternative Pages
@@ -280,8 +281,8 @@ Claims checked per asset, status counts (current / changed / unverifiable / over
 
 ## Related Skills
 
-- **programmatic-seo**: For building competitor pages at scale
-- **copywriting**: For writing compelling comparison copy
-- **seo-audit**: For optimizing competitor pages
-- **schema**: For FAQ and comparison schema
-- **sales-enablement**: For battle cards and internal sales collateral, decks, and objection docs
+- [programmatic-seo](../programmatic-seo/SKILL.md): For building competitor pages at scale
+- [copywriting](../copywriting/SKILL.md): For writing compelling comparison copy
+- [seo-audit](../seo-audit/SKILL.md): For optimizing competitor pages
+- [schema](../schema/SKILL.md): For FAQ and comparison schema
+- [sales-enablement](../sales-enablement/SKILL.md): For battle cards and internal sales collateral, decks, and objection docs

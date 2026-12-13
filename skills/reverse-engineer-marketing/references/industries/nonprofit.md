@@ -67,12 +67,12 @@ Load this pack for charities, advocacy groups, foundations, and membership nonpr
 
 | Play | Run it with |
 |---|---|
-| A monthly giving ask as the default on the donate page | **cro**, **offers** |
-| A year-end and Giving Tuesday campaign sequence | **emails**, **launch** |
-| Peer-to-peer fundraising for events and birthdays | **referrals**, **events** |
-| Matching gift campaigns with a deadline | **offers** |
-| Content that ranks for cause and issue searches | **content-strategy**, **seo-audit** |
-| Donor thank-you and retention sequences | **emails**, **churn-prevention** |
+| A monthly giving ask as the default on the donate page | [cro](../../../cro/SKILL.md), [offers](../../../offers/SKILL.md) |
+| A year-end and Giving Tuesday campaign sequence | [emails](../../../emails/SKILL.md), [launch](../../../launch/SKILL.md) |
+| Peer-to-peer fundraising for events and birthdays | [referrals](../../../referrals/SKILL.md), [events](../../../events/SKILL.md) |
+| Matching gift campaigns with a deadline | [offers](../../../offers/SKILL.md) |
+| Content that ranks for cause and issue searches | [content-strategy](../../../content-strategy/SKILL.md), [seo-audit](../../../seo-audit/SKILL.md) |
+| Donor thank-you and retention sequences | [emails](../../../emails/SKILL.md), [churn-prevention](../../../churn-prevention/SKILL.md) |
 
 ## Metrics to Ask About
 

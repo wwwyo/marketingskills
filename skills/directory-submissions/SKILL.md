@@ -1,8 +1,9 @@
 ---
 name: directory-submissions
 description: "When the user wants to list a product in startup, SaaS, AI, MCP, and review directories, or asks which directories are worth it or whether listings are working: Product Hunt, G2, Capterra, AlternativeTo, MCP registries, awesome lists, and a submission tracker. For the broader launch, see launch. For other link building, see link-building."
+disable-model-invocation: true
 metadata:
-  version: 2.1.7
+  version: 2.1.8
 ---
 
 # Directory Submissions
@@ -391,12 +392,12 @@ Keep the plan actionable. Every item should be something the user can do today.
 
 ## Related Skills
 
-- **launch** — broader launch moment, ORB framework, five-phase approach
-- **programmatic-seo** — destination pages (alternatives, integrations, templates) that backlinks should flow into
-- **competitors** — `/alternatives/[tool]` page pattern
-- **ai-seo** — GEO optimization for AI citation
-- **link-building** — the rest of the link program once the directory foundation is in place
-- **content-strategy** — editorial content that attracts "best of" listicle inclusions
-- **free-tools** — lead magnets for destination pages
-- **community-marketing** — Reddit, Indie Hackers, Slack community mechanics
-- **schema** — FAQ + Product + Organization JSON-LD for GEO
+- [launch](../launch/SKILL.md) — broader launch moment, ORB framework, five-phase approach
+- [programmatic-seo](../programmatic-seo/SKILL.md) — destination pages (alternatives, integrations, templates) that backlinks should flow into
+- [competitors](../competitors/SKILL.md) — `/alternatives/[tool]` page pattern
+- [ai-seo](../ai-seo/SKILL.md) — GEO optimization for AI citation
+- [link-building](../link-building/SKILL.md) — the rest of the link program once the directory foundation is in place
+- [content-strategy](../content-strategy/SKILL.md) — editorial content that attracts "best of" listicle inclusions
+- [free-tools](../free-tools/SKILL.md) — lead magnets for destination pages
+- [community-marketing](../community-marketing/SKILL.md) — Reddit, Indie Hackers, Slack community mechanics
+- [schema](../schema/SKILL.md) — FAQ + Product + Organization JSON-LD for GEO

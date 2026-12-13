@@ -1,8 +1,9 @@
 ---
 name: sms
 description: "When the user wants SMS, MMS, or WhatsApp marketing, or asks whether texting is worth it or a message is allowed: abandoned cart, win-back, and promo texts, WhatsApp templates and windows, TCPA and A2P 10DLC compliance, SMS vs email. For email, see emails. For phone capture popups, see popups."
+disable-model-invocation: true
 metadata:
-  version: 1.1.3
+  version: 1.1.4
 ---
 
 # SMS Marketing
@@ -277,7 +278,7 @@ Optional Send 2 (24h later): Reminder + best-seller showcase
 - Personalization tokens (with first name vs without)
 - CTA copy ("Shop now" vs "See it" vs "Last chance")
 
-Cross-reference **ab-testing** skill for proper test design and **analytics** for attribution setup.
+Cross-reference [ab-testing](../ab-testing/SKILL.md) skill for proper test design and [analytics](../analytics/SKILL.md) for attribution setup.
 
 ---
 
@@ -342,11 +343,11 @@ For implementation, see the [tools registry](https://github.com/coreyhaines31/ma
 
 ## Related Skills
 
-- **emails**: Sister channel — almost always run together. Email carries the long-form content; SMS carries the urgent nudges.
-- **copywriting**: For SMS copy at scale and the longer-form pages/emails that SMS links to.
-- **popups**: For phone number capture popups on-site.
-- **churn-prevention**: For win-back flows that combine SMS + email.
-- **onboarding**: For post-signup SMS milestone nudges.
-- **analytics**: For attribution and RPS measurement.
-- **ab-testing**: For SMS-specific test design.
-- **lead-magnets**: For incentivizing opt-in (the "10% off for joining" offer).
+- [emails](../emails/SKILL.md): Sister channel — almost always run together. Email carries the long-form content; SMS carries the urgent nudges.
+- [copywriting](../copywriting/SKILL.md): For SMS copy at scale and the longer-form pages/emails that SMS links to.
+- [popups](../popups/SKILL.md): For phone number capture popups on-site.
+- [churn-prevention](../churn-prevention/SKILL.md): For win-back flows that combine SMS + email.
+- [onboarding](../onboarding/SKILL.md): For post-signup SMS milestone nudges.
+- [analytics](../analytics/SKILL.md): For attribution and RPS measurement.
+- [ab-testing](../ab-testing/SKILL.md): For SMS-specific test design.
+- [lead-magnets](../lead-magnets/SKILL.md): For incentivizing opt-in (the "10% off for joining" offer).

@@ -23,7 +23,7 @@ Typical asks:
 - "Build in public update for this week"
 - "We just merged the CSV export, can you tweet it?"
 
-If the user wants a content calendar, cadence or platform strategy, use the rest of the social skill. If the change is a big launch (new product, pricing, Product Hunt day), use the **launch** skill and come back here for the single post.
+If the user wants a content calendar, cadence or platform strategy, use the rest of the social skill. If the change is a big launch (new product, pricing, Product Hunt day), use the [launch](../../launch/SKILL.md) skill and come back here for the single post.
 
 ---
 
@@ -40,7 +40,7 @@ If the user wants a content calendar, cadence or platform strategy, use the rest
 
    The pain must come from the developer's answer or something users actually said. Don't invent one; if the answer names no pain, describe the change plainly.
 6. **Draft one X post and one subreddit post** (see below), then stop. The user publishes.
-7. **Suggest a tracking tag** if the post links to the product, so the user can count what each post brings rather than likes: `?ref=x-MMDD` on X, `?ref=reddit-<subreddit>` on Reddit. One line explaining that their analytics or signup form can read it is enough. For full UTM conventions, see the **analytics** skill.
+7. **Suggest a tracking tag** if the post links to the product, so the user can count what each post brings rather than likes: `?ref=x-MMDD` on X, `?ref=reddit-<subreddit>` on Reddit. One line explaining that their analytics or signup form can read it is enough. For full UTM conventions, see the [analytics](../../analytics/SKILL.md) skill.
 
 ---
 
@@ -73,7 +73,7 @@ The same change becomes two different posts. Don't paste one into the other.
 - No product link in the body unless the subreddit's rules allow it. Tell the user to check the rules first; many subs restrict self-promotion or filter new and low-karma accounts.
 - Match the subreddit's language and tone, not the product's marketing voice.
 
-For more Reddit and community norms, see the **community-marketing** skill.
+For more Reddit and community norms, see the [community-marketing](../../community-marketing/SKILL.md) skill.
 
 ---
 

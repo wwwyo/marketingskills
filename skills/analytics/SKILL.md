@@ -1,8 +1,9 @@
 ---
 name: analytics
 description: "When the user wants to set up or audit analytics, or asks whether a metric or number is calculated right, what to track, or how to name events: tracking plans, GA4, GTM, Mixpanel, PostHog, UTMs. Rate metrics divide matching closed windows, never full-period spend by partial-period results. For conversions in ad platforms, see conversion-tracking. For attribution or platforms that over-claim, see attribution. For tests, see ab-testing."
+disable-model-invocation: true
 metadata:
-  version: 2.2.5
+  version: 2.2.6
 ---
 
 # Analytics Tracking
@@ -241,10 +242,10 @@ Partner links break most often because each deal gets named on the spot. Fix the
 | Affiliate | `{partner}` | `affiliate` | `{partner}-affiliate` | placement, if they have several |
 | Community | `{community}` | `community` | `{community}-{program}` | the channel or post, if known |
 
-- **Use `creator` as the medium for paid creator deals**, not `social` (which mixes them with your organic posts) or `video` (which mixes them with paid video ads). The platform goes in `utm_source`.
+- **Use `creator` as the medium for paid creator deals**, not [social](../social/SKILL.md) (which mixes them with your organic posts) or [video](../video/SKILL.md) (which mixes them with paid video ads). The platform goes in `utm_source`.
 - **One link per placement.** A newsletter that runs you on two dates gets two links, so each date's clicks stay separate. The monthly `utm_campaign` rolls them up.
 - **Add a custom channel group in GA4.** GA4's default grouping sends mediums like `newsletter`, `creator`, `podcast`, and `community` to Unassigned (only `affiliate` and `email` map to a default channel). Create a channel group with a rule per medium so partner traffic shows up as its own channels.
-- Podcast and video links often aren't clickable, so pair the UTM link with a promo code or vanity URL. See **influencer-marketing** for the rest of partner measurement.
+- Podcast and video links often aren't clickable, so pair the UTM link with a promo code or vanity URL. See [influencer-marketing](../influencer-marketing/SKILL.md) for the rest of partner measurement.
 
 *The partner-type pattern is adapted from Wispr Flow's link-creator skill (MIT), published in the skills.marketing library.*
 
@@ -254,7 +255,7 @@ You can't tag links that ChatGPT, Claude, Perplexity, Gemini, or Copilot put in 
 
 - Add a GA4 channel group rule that matches known assistant referrers and sources into an "AI assistants" channel, and update the list as new assistants appear.
 - Treat that channel as the floor. Assistant-driven visits that show up as direct or branded search can be most of the effect, and they won't carry the referrer.
-- For measuring the full effect (exposure, delayed visits, and longer attribution windows), see **ai-seo**. For reconciling it with other sources, see **attribution**.
+- For measuring the full effect (exposure, delayed visits, and longer attribution windows), see [ai-seo](../ai-seo/SKILL.md). For reconciling it with other sources, see [attribution](../attribution/SKILL.md).
 
 ---
 
@@ -362,9 +363,9 @@ For implementation, see the [tools registry](https://github.com/coreyhaines31/ma
 
 ## Related Skills
 
-- **ab-testing**: For experiment tracking
-- **conversion-tracking**: For getting conversions (including GA4 key events from forms and bookings) to ad platforms and GA4, and verifying they arrive
-- **attribution**: For attribution models, multi-touch/MMM/incrementality, and reconciling conflicting numbers across tools (once tracking is live)
-- **seo-audit**: For organic traffic analysis
-- **cro**: For conversion optimization (uses this data)
-- **revops**: For pipeline metrics, CRM tracking, and revenue attribution
+- [ab-testing](../ab-testing/SKILL.md): For experiment tracking
+- [conversion-tracking](../conversion-tracking/SKILL.md): For getting conversions (including GA4 key events from forms and bookings) to ad platforms and GA4, and verifying they arrive
+- [attribution](../attribution/SKILL.md): For attribution models, multi-touch/MMM/incrementality, and reconciling conflicting numbers across tools (once tracking is live)
+- [seo-audit](../seo-audit/SKILL.md): For organic traffic analysis
+- [cro](../cro/SKILL.md): For conversion optimization (uses this data)
+- [revops](../revops/SKILL.md): For pipeline metrics, CRM tracking, and revenue attribution

@@ -1,8 +1,9 @@
 ---
 name: onboarding
 description: "When the user wants better onboarding and activation, or asks why new users don't stick or what the first session should do: first-run experience, aha moments, checklists, empty states, time to value. For the signup flow itself, see signup. For onboarding emails, see emails."
+disable-model-invocation: true
 metadata:
-  version: 2.0.5
+  version: 2.0.6
 ---
 
 # Onboarding CRO
@@ -261,7 +262,7 @@ When recommending experiments, consider tests for:
 
 ## Related Skills
 
-- **signup**: For optimizing the signup before onboarding
-- **emails**: For onboarding email series
-- **paywalls**: For converting to paid during/after onboarding
-- **ab-testing**: For testing onboarding changes
+- [signup](../signup/SKILL.md): For optimizing the signup before onboarding
+- [emails](../emails/SKILL.md): For onboarding email series
+- [paywalls](../paywalls/SKILL.md): For converting to paid during/after onboarding
+- [ab-testing](../ab-testing/SKILL.md): For testing onboarding changes

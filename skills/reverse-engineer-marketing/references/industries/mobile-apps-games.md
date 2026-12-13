@@ -38,7 +38,7 @@ PC and console games should load [games-pc-console.md](games-pc-console.md) inst
 | Signal | Where or how | What it shows |
 |---|---|---|
 | ★ Store page history | Archived copies of the App Store and Google Play pages: `teardown.mjs hero <url>` for the title and description, `history` for price, and screenshots by hand | Title, subtitle, and screenshot changes by month; each change becomes a move in moves.csv |
-| Store keywords in title and subtitle | The current store listing compared with past versions | Which search terms they target in store search (see **aso**) |
+| Store keywords in title and subtitle | The current store listing compared with past versions | Which search terms they target in store search (see [aso](../../../aso/SKILL.md)) |
 | Ratings and review counts | Store pages over time | Review velocity, a rough install-growth proxy, and when they added rating prompts |
 | Version history | The "What's New" release notes on store pages | Feature launch cadence; dated releases become moves |
 | ★ In-app events and promotional content | In-app events on the App Store page and promotional content on Google Play | Seasonal and live-ops moves surfaced in the store |
@@ -75,15 +75,15 @@ PC and console games should load [games-pc-console.md](games-pc-console.md) inst
 
 | Play | Run it with |
 |---|---|
-| Store page tests on icon, first screenshots, and subtitle | **aso** |
-| A paywall placed after the first personalized result | **paywalls** |
-| Onboarding that personalizes before asking for money | **onboarding** |
-| Creator-led launch on TikTok and YouTube | **influencer-marketing**, **social** |
-| Their winning short-form format, remade on your own warmed accounts with staged cadence | **social** (short-form guide), **video** |
-| High-volume paid creative with fast refresh | **ad-creative**, **ads** |
-| A web-to-app funnel with a quiz on the web | **cro**, **paywalls** |
-| Custom product pages matched to each ad audience | **aso**, **ad-creative** |
-| Win-back pushes and emails for lapsed users | **emails**, **churn-prevention** |
+| Store page tests on icon, first screenshots, and subtitle | [aso](../../../aso/SKILL.md) |
+| A paywall placed after the first personalized result | [paywalls](../../../paywalls/SKILL.md) |
+| Onboarding that personalizes before asking for money | [onboarding](../../../onboarding/SKILL.md) |
+| Creator-led launch on TikTok and YouTube | [influencer-marketing](../../../influencer-marketing/SKILL.md), [social](../../../social/SKILL.md) |
+| Their winning short-form format, remade on your own warmed accounts with staged cadence | [social](../../../social/SKILL.md) (short-form guide), [video](../../../video/SKILL.md) |
+| High-volume paid creative with fast refresh | [ad-creative](../../../ad-creative/SKILL.md), [ads](../../../ads/SKILL.md) |
+| A web-to-app funnel with a quiz on the web | [cro](../../../cro/SKILL.md), [paywalls](../../../paywalls/SKILL.md) |
+| Custom product pages matched to each ad audience | [aso](../../../aso/SKILL.md), [ad-creative](../../../ad-creative/SKILL.md) |
+| Win-back pushes and emails for lapsed users | [emails](../../../emails/SKILL.md), [churn-prevention](../../../churn-prevention/SKILL.md) |
 
 ## Metrics to Ask About
 

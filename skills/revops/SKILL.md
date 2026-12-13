@@ -1,8 +1,9 @@
 ---
 name: revops
 description: "When the user wants to design revenue operations, or asks when a lead is ready for sales or why sales and marketing disagree on lead quality: lifecycle stages, MQL and SQL, scoring, routing, handoff, pipeline stages, CRM automation. For outbound copy, see cold-email. For email flows, see emails."
+disable-model-invocation: true
 metadata:
-  version: 2.2.4
+  version: 2.2.5
 ---
 
 # RevOps
@@ -341,9 +342,9 @@ For implementation, see the [tools registry](https://github.com/coreyhaines31/ma
 
 ## Related Skills
 
-- **cold-email**: For outbound prospecting emails
-- **emails**: For lifecycle and nurture email flows
-- **pricing**: For pricing decisions and packaging
-- **analytics**: For tracking pipeline metrics and attribution
-- **launch**: For go-to-market launch planning
-- **sales-enablement**: For sales collateral, decks, and objection handling
+- [cold-email](../cold-email/SKILL.md): For outbound prospecting emails
+- [emails](../emails/SKILL.md): For lifecycle and nurture email flows
+- [pricing](../pricing/SKILL.md): For pricing decisions and packaging
+- [analytics](../analytics/SKILL.md): For tracking pipeline metrics and attribution
+- [launch](../launch/SKILL.md): For go-to-market launch planning
+- [sales-enablement](../sales-enablement/SKILL.md): For sales collateral, decks, and objection handling

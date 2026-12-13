@@ -68,13 +68,13 @@ Load this pack for companies that sell to government agencies, schools, and othe
 
 | Play | Run it with |
 |---|---|
-| Win a cooperative or statewide contract, then market the vehicle to every eligible buyer | **sales-enablement**, **prospecting** |
-| Customer case studies told by officials, with permission | **sales-enablement**, **public-relations** |
-| Pages by agency type, state, and use case | **programmatic-seo** |
-| Webinars and peer panels for officials | **events** |
-| Grant-funding guides that help buyers pay | **lead-magnets**, **content-strategy** |
-| Account lists built from expiring contracts in meeting minutes and spending data | **prospecting**, **cold-email** |
-| A "How to buy" page per contract vehicle | **cro**, **copywriting** |
+| Win a cooperative or statewide contract, then market the vehicle to every eligible buyer | [sales-enablement](../../../sales-enablement/SKILL.md), [prospecting](../../../prospecting/SKILL.md) |
+| Customer case studies told by officials, with permission | [sales-enablement](../../../sales-enablement/SKILL.md), [public-relations](../../../public-relations/SKILL.md) |
+| Pages by agency type, state, and use case | [programmatic-seo](../../../programmatic-seo/SKILL.md) |
+| Webinars and peer panels for officials | [events](../../../events/SKILL.md) |
+| Grant-funding guides that help buyers pay | [lead-magnets](../../../lead-magnets/SKILL.md), [content-strategy](../../../content-strategy/SKILL.md) |
+| Account lists built from expiring contracts in meeting minutes and spending data | [prospecting](../../../prospecting/SKILL.md), [cold-email](../../../cold-email/SKILL.md) |
+| A "How to buy" page per contract vehicle | [cro](../../../cro/SKILL.md), [copywriting](../../../copywriting/SKILL.md) |
 
 ## Metrics to Ask About
 

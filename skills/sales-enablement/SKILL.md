@@ -1,8 +1,9 @@
 ---
 name: sales-enablement
 description: "When the user wants sales collateral, or asks what to give a champion or rep, or how to answer an objection or make the case: decks, one-pagers, objection handling, demo scripts, talk tracks, battle cards, proposals, win-loss. For public comparison pages, see competitors. For buyer research, see customer-research. For website copy, see copywriting. For cold emails, see cold-email. For the offer, see offers."
+disable-model-invocation: true
 metadata:
-  version: 2.4.3
+  version: 2.4.4
 ---
 
 # Sales Enablement
@@ -417,11 +418,11 @@ For partner sales enablement, see the [tools registry](https://github.com/coreyh
 
 ## Related Skills
 
-- **competitors**: For public-facing comparison and alternative pages
-- **competitor-profiling**: For the competitor dossiers that feed battle cards
-- **customer-research**: For running buyer interviews and broader voice-of-customer research
-- **copywriting**: For marketing website copy
-- **cold-email**: For outbound prospecting emails
-- **revops**: For lead lifecycle, scoring, routing, and pipeline management
-- **pricing**: For pricing decisions and packaging
-- **product-marketing**: For foundational positioning and messaging
+- [competitors](../competitors/SKILL.md): For public-facing comparison and alternative pages
+- [competitor-profiling](../competitor-profiling/SKILL.md): For the competitor dossiers that feed battle cards
+- [customer-research](../customer-research/SKILL.md): For running buyer interviews and broader voice-of-customer research
+- [copywriting](../copywriting/SKILL.md): For marketing website copy
+- [cold-email](../cold-email/SKILL.md): For outbound prospecting emails
+- [revops](../revops/SKILL.md): For lead lifecycle, scoring, routing, and pipeline management
+- [pricing](../pricing/SKILL.md): For pricing decisions and packaging
+- [product-marketing](../product-marketing/SKILL.md): For foundational positioning and messaging

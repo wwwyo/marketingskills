@@ -71,14 +71,14 @@ With approval, under the user's real identity:
 
 | Play | Run it with |
 |---|---|
-| Template or use-case page family | **programmatic-seo** |
-| Comparison and alternative pages | **competitors** |
-| Free plan limits and the upgrade wall | **pricing**, **paywalls** |
-| Faster first result and invite prompts | **onboarding**, **signup** |
-| Integration listings and co-marketing | **co-marketing**, **directory-submissions** |
-| Trial and lifecycle email sequence | **emails** |
-| Showing up in AI answers and coding assistants | **ai-seo** |
-| Affiliate and agency partner program | **referrals** |
+| Template or use-case page family | [programmatic-seo](../../../programmatic-seo/SKILL.md) |
+| Comparison and alternative pages | [competitors](../../../competitors/SKILL.md) |
+| Free plan limits and the upgrade wall | [pricing](../../../pricing/SKILL.md), [paywalls](../../../paywalls/SKILL.md) |
+| Faster first result and invite prompts | [onboarding](../../../onboarding/SKILL.md), [signup](../../../signup/SKILL.md) |
+| Integration listings and co-marketing | [co-marketing](../../../co-marketing/SKILL.md), [directory-submissions](../../../directory-submissions/SKILL.md) |
+| Trial and lifecycle email sequence | [emails](../../../emails/SKILL.md) |
+| Showing up in AI answers and coding assistants | [ai-seo](../../../ai-seo/SKILL.md) |
+| Affiliate and agency partner program | [referrals](../../../referrals/SKILL.md) |
 
 ## Metrics to Ask About
 

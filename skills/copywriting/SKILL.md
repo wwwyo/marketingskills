@@ -1,8 +1,9 @@
 ---
 name: copywriting
 description: "When the user wants to write or rewrite page copy (homepage, landing, pricing, feature), or asks which headline, promise, or message to lead with. Diagnoses the input first (blank brief, real voice, or point edit) and changes only what it calls for. Claims must be supportable; a declined claim names the evidence that would unlock it. No AI tells like 'it's not X, it's Y' or 'no X, no Y, no Z'. For editing, see copy-editing. For emails, see emails. For the offer, see offers."
+disable-model-invocation: true
 metadata:
-  version: 2.3.5
+  version: 2.3.6
 ---
 
 # Copywriting
@@ -129,7 +130,7 @@ without one it's a dead end.
 - Exclamation points? (remove them)
 - Marketing buzzwords without substance?
 
-For thorough line-by-line review, use the **copy-editing** skill after your draft.
+For thorough line-by-line review, use the [copy-editing](../copy-editing/SKILL.md) skill after your draft.
 
 ---
 
@@ -332,8 +333,8 @@ For headlines and CTAs, provide 2-3 options:
 
 ## Related Skills
 
-- **copy-editing**: For polishing existing copy (use after your draft)
-- **cro**: If page structure/strategy needs work, not just copy
-- **emails**: For email copywriting
-- **popups**: For popup and modal copy
-- **ab-testing**: To test copy variations
+- [copy-editing](../copy-editing/SKILL.md): For polishing existing copy (use after your draft)
+- [cro](../cro/SKILL.md): If page structure/strategy needs work, not just copy
+- [emails](../emails/SKILL.md): For email copywriting
+- [popups](../popups/SKILL.md): For popup and modal copy
+- [ab-testing](../ab-testing/SKILL.md): To test copy variations

@@ -1,8 +1,9 @@
 ---
 name: free-tools
 description: "When the user wants to plan or build a free tool as marketing, or asks whether a tool idea is worth building or which one to pick: calculators, graders, generators, and other interactive tools for leads, SEO, and links. For downloadable lead magnets, see lead-magnets."
+disable-model-invocation: true
 metadata:
-  version: 2.0.6
+  version: 2.0.7
 ---
 
 # Free Tool Strategy (Engineering as Marketing)
@@ -183,9 +184,9 @@ Rate each factor 1-5:
 
 ## Related Skills
 
-- **lead-magnets**: For downloadable content lead magnets (ebooks, checklists, templates)
-- **cro**: For optimizing the tool's landing page
-- **seo-audit**: For SEO-optimizing the tool
-- **link-building**: For promoting the tool to sites that link to resources like it
-- **analytics**: For measuring tool usage
-- **emails**: For nurturing leads from the tool
+- [lead-magnets](../lead-magnets/SKILL.md): For downloadable content lead magnets (ebooks, checklists, templates)
+- [cro](../cro/SKILL.md): For optimizing the tool's landing page
+- [seo-audit](../seo-audit/SKILL.md): For SEO-optimizing the tool
+- [link-building](../link-building/SKILL.md): For promoting the tool to sites that link to resources like it
+- [analytics](../analytics/SKILL.md): For measuring tool usage
+- [emails](../emails/SKILL.md): For nurturing leads from the tool

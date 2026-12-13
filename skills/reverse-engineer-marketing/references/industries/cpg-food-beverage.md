@@ -67,12 +67,12 @@ With approval, under the user's real identity:
 
 | Play | Run it with |
 |---|---|
-| Creator and sampling program to build pull | **influencer-marketing**, **events** |
-| Retailer launch announcements and PR | **public-relations**, **launch** |
-| Store locator and "where to buy" pages for search | **programmatic-seo**, **seo-audit** |
-| Email capture with coupons and recipes | **emails**, **lead-magnets** |
-| Social content formats that drive store visits | **social**, **video** |
-| DTC bundles and subscriptions as a sampler | **offers**, **pricing** |
+| Creator and sampling program to build pull | [influencer-marketing](../../../influencer-marketing/SKILL.md), [events](../../../events/SKILL.md) |
+| Retailer launch announcements and PR | [public-relations](../../../public-relations/SKILL.md), [launch](../../../launch/SKILL.md) |
+| Store locator and "where to buy" pages for search | [programmatic-seo](../../../programmatic-seo/SKILL.md), [seo-audit](../../../seo-audit/SKILL.md) |
+| Email capture with coupons and recipes | [emails](../../../emails/SKILL.md), [lead-magnets](../../../lead-magnets/SKILL.md) |
+| Social content formats that drive store visits | [social](../../../social/SKILL.md), [video](../../../video/SKILL.md) |
+| DTC bundles and subscriptions as a sampler | [offers](../../../offers/SKILL.md), [pricing](../../../pricing/SKILL.md) |
 
 ## Metrics to Ask About
 

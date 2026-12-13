@@ -65,13 +65,13 @@ Load this pack when the target sells residential solar, batteries, heat pumps, o
 
 | Play | Run it with |
 |---|---|
-| Savings calculator that captures address and bill | **free-tools**, **lead-magnets** |
-| State and utility pages with real incentive details | **programmatic-seo**, **content-strategy** |
-| Battery and backup offer to existing customers after outages | **emails**, **offers** |
-| Referral program for installed customers | **referrals** |
-| Fast quote follow-up with clear financing comparisons | **revops**, **sales-enablement** |
-| Dealer or partner program for sales companies | **co-marketing** |
-| Policy-change landing pages and campaigns | **launch**, **ads** |
+| Savings calculator that captures address and bill | [free-tools](../../../free-tools/SKILL.md), [lead-magnets](../../../lead-magnets/SKILL.md) |
+| State and utility pages with real incentive details | [programmatic-seo](../../../programmatic-seo/SKILL.md), [content-strategy](../../../content-strategy/SKILL.md) |
+| Battery and backup offer to existing customers after outages | [emails](../../../emails/SKILL.md), [offers](../../../offers/SKILL.md) |
+| Referral program for installed customers | [referrals](../../../referrals/SKILL.md) |
+| Fast quote follow-up with clear financing comparisons | [revops](../../../revops/SKILL.md), [sales-enablement](../../../sales-enablement/SKILL.md) |
+| Dealer or partner program for sales companies | [co-marketing](../../../co-marketing/SKILL.md) |
+| Policy-change landing pages and campaigns | [launch](../../../launch/SKILL.md), [ads](../../../ads/SKILL.md) |
 
 ## Metrics to Ask About
 

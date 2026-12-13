@@ -63,7 +63,7 @@ The CSV is the full matrix: one row per signal, one column per domain.
 |---|---|
 | Traffic estimate and 12-month trend | One vendor for every company (DataForSEO, Semrush, Ahrefs, or Similarweb) |
 | Non-brand share and top page family by traffic | The same SEO tool |
-| Active ads per network | `sc-ads` or the ad library links from `ads` |
+| Active ads per network | `sc-ads` or the ad library links from [ads](../../ads/SKILL.md) |
 | AI answer share of voice | The prompt tracker from stage 2, same prompt set for all |
 | Pricing: entry price, free plan, trial | Each pricing page, on the same date |
 | Review count and rating | `reviews` for app stores; G2, Capterra, or Trustpilot by hand |

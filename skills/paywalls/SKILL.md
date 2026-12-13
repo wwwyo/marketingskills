@@ -1,8 +1,9 @@
 ---
 name: paywalls
 description: "When the user wants to create or improve in-app paywalls and upgrade moments, or asks when or how hard to ask free users to pay (after they've seen value): upgrade screens, upsell modals, feature gates, limit-reached and trial-expired screens, mobile subscription paywalls. For public pricing pages, see cro. For pricing decisions, see pricing."
+disable-model-invocation: true
 metadata:
-  version: 2.1.4
+  version: 2.1.5
 ---
 
 # Paywall and Upgrade Screen CRO
@@ -224,7 +225,7 @@ What you've accomplished:
 
 ## Related Skills
 
-- **churn-prevention**: For cancel flows, save offers, and reducing churn post-upgrade
-- **cro**: For public pricing page optimization
-- **onboarding**: For driving to aha moment before upgrade
-- **ab-testing**: For testing paywall variations
+- [churn-prevention](../churn-prevention/SKILL.md): For cancel flows, save offers, and reducing churn post-upgrade
+- [cro](../cro/SKILL.md): For public pricing page optimization
+- [onboarding](../onboarding/SKILL.md): For driving to aha moment before upgrade
+- [ab-testing](../ab-testing/SKILL.md): For testing paywall variations

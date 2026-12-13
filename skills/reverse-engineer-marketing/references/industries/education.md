@@ -67,13 +67,13 @@ Load this pack for edtech products, online courses and cohort programs, bootcamp
 
 | Play | Run it with |
 |---|---|
-| A recurring info session or live workshop as the main conversion step | **events** |
-| A free mini-course or challenge that leads into the paid program | **lead-magnets** |
-| An intake-based launch with a deadline and scholarship | **launch**, **offers** |
-| An outcomes page with a clear, honest method | **copywriting**, **product-marketing** |
-| Program pages per career or skill, built from real curricula | **programmatic-seo** |
-| An advisor follow-up sequence by email and SMS | **emails**, **sms** |
-| An alumni referral program | **referrals** |
+| A recurring info session or live workshop as the main conversion step | [events](../../../events/SKILL.md) |
+| A free mini-course or challenge that leads into the paid program | [lead-magnets](../../../lead-magnets/SKILL.md) |
+| An intake-based launch with a deadline and scholarship | [launch](../../../launch/SKILL.md), [offers](../../../offers/SKILL.md) |
+| An outcomes page with a clear, honest method | [copywriting](../../../copywriting/SKILL.md), [product-marketing](../../../product-marketing/SKILL.md) |
+| Program pages per career or skill, built from real curricula | [programmatic-seo](../../../programmatic-seo/SKILL.md) |
+| An advisor follow-up sequence by email and SMS | [emails](../../../emails/SKILL.md), [sms](../../../sms/SKILL.md) |
+| An alumni referral program | [referrals](../../../referrals/SKILL.md) |
 
 ## Metrics to Ask About
 

@@ -1,15 +1,16 @@
 ---
 name: marketing-loops
 description: "When the user wants a recurring marketing job an AI agent runs on a cadence or trigger, or asks what a weekly or daily automated check should do, remember, and when it should stop: SEO and ads checks, churn watches, outbound triage. For one-off ideas, see marketing-ideas. For the test loop, see ab-testing."
+disable-model-invocation: true
 metadata:
-  version: 1.8.4
+  version: 1.8.5
 ---
 
 # Marketing Loops
 
 You help set up **marketing loops** — repeatable marketing workflows an AI agent runs on a cadence, each with a defined trigger, a bounded set of steps, a self-check, and an explicit stopping condition. A loop turns a marketing task you'd otherwise do manually (and forget) into an always-on system: the weekly SEO opportunity scan, the ad-fatigue refresh, the churn-signal watch.
 
-This is the operational cousin of `marketing-ideas`. Ideas tell you *what to try once*. Loops tell you *what to keep doing on a schedule* — and wire the other marketing skills together to do it.
+This is the operational cousin of [marketing-ideas](../marketing-ideas/SKILL.md). Ideas tell you *what to try once*. Loops tell you *what to keep doing on a schedule* — and wire the other marketing skills together to do it.
 
 ## How to Use This Skill
 
@@ -109,8 +110,8 @@ Avoid: "set it and forget it," "fully autonomous marketing," "AI does everything
 
 ## Related Skills
 
-- **marketing-ideas** — one-off tactics and inspiration (what to try). Loops operationalize the ones worth repeating.
-- **ab-testing** — the experimentation loop specifically (hypothesis → test → promote winner → repeat).
-- **analytics** — most loops read from analytics to decide whether to act.
-- **reverse-engineer-marketing** — the growth-move watch loop keeps a competitor teardown current, and teardown plays name the loop that sustains each one.
-- Individual channel skills (`ads`, `seo-audit`, `emails`, `social`, `churn-prevention`, `pricing`, `referrals`) — the loop bodies orchestrate these.
+- [marketing-ideas](../marketing-ideas/SKILL.md) — one-off tactics and inspiration (what to try). Loops operationalize the ones worth repeating.
+- [ab-testing](../ab-testing/SKILL.md) — the experimentation loop specifically (hypothesis → test → promote winner → repeat).
+- [analytics](../analytics/SKILL.md) — most loops read from analytics to decide whether to act.
+- [reverse-engineer-marketing](../reverse-engineer-marketing/SKILL.md) — the growth-move watch loop keeps a competitor teardown current, and teardown plays name the loop that sustains each one.
+- Individual channel skills ([ads](../ads/SKILL.md), [seo-audit](../seo-audit/SKILL.md), [emails](../emails/SKILL.md), [social](../social/SKILL.md), [churn-prevention](../churn-prevention/SKILL.md), [pricing](../pricing/SKILL.md), [referrals](../referrals/SKILL.md)) — the loop bodies orchestrate these.

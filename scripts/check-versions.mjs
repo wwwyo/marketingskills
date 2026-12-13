@@ -9,6 +9,7 @@
 //   - plugin.json, marketplace.json, and .codex-plugin/plugin.json share one repo version, matching the newest `### x.y.z` block in VERSIONS.md
 //   - every file in skills/<name>/references/ is linked from that skill's SKILL.md
 //     or from another of its reference files (no orphans)
+//   - every skill but marketing-mode is command only and linked from a marketing-mode playbook
 //   - every description is at most 500 characters, and all of them together at most 24,000
 //     (Claude Code drops descriptions past a ~30,000-character skill listing; see evals/triggers/README.md)
 // With --base:
@@ -124,6 +125,21 @@ for (const name of skills) {
     });
     if (!linkedFromSibling) errors.push(`skills/${name}/references/${file}: not linked from SKILL.md or any sibling reference`);
   }
+}
+
+// Entry and playbooks: marketing-mode is the only skill the model loads by itself; every
+// other skill is command only and must be linked from a marketing-mode playbook, or nothing reaches it.
+const ENTRY = "marketing-mode";
+const playbookDir = resolve(ROOT, "skills", ENTRY, "references", "playbooks");
+const playbooks = existsSync(playbookDir)
+  ? readdirSync(playbookDir).filter((f) => f.endsWith(".md")).map((f) => read(`skills/${ENTRY}/references/playbooks/${f}`)).join("\n")
+  : "";
+for (const name of skills.includes(ENTRY) ? skills : []) {
+  if (name === ENTRY) continue;
+  if (!/^disable-model-invocation:\s*true\s*$/m.test(frontmatter(read(`skills/${name}/SKILL.md`))))
+    errors.push(`skills/${name}/SKILL.md: add disable-model-invocation: true; only ${ENTRY} loads by itself`);
+  if (!playbooks.includes(`../../../${name}/SKILL.md`))
+    errors.push(`${name}: no ${ENTRY} playbook links it; add it to one in skills/${ENTRY}/references/playbooks/`);
 }
 
 // Bumps vs base

@@ -1,8 +1,9 @@
 ---
 name: referrals
 description: "When the user wants referral and affiliate programs or word of mouth, or asks what to reward, how much to pay, or which loop to start with: refer-a-friend incentives, commissions and payouts, partner programs, 'made with' badges, review campaigns. For launch virality, see launch. For creator deals, see influencer-marketing."
+disable-model-invocation: true
 metadata:
-  version: 2.2.4
+  version: 2.2.5
 ---
 
 # Referral & Affiliate Programs
@@ -277,7 +278,7 @@ For implementation, see the [tools registry](https://github.com/coreyhaines31/ma
 
 ## Related Skills
 
-- **launch**: For launching referral program effectively
-- **emails**: For referral nurture campaigns
-- **marketing-psychology**: For understanding referral motivation
-- **analytics**: For tracking referral attribution
+- [launch](../launch/SKILL.md): For launching referral program effectively
+- [emails](../emails/SKILL.md): For referral nurture campaigns
+- [marketing-psychology](../marketing-psychology/SKILL.md): For understanding referral motivation
+- [analytics](../analytics/SKILL.md): For tracking referral attribution

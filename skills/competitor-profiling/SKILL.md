@@ -1,8 +1,9 @@
 ---
 name: competitor-profiling
 description: "When the user wants to research competitors into dated profiles, or asks what a rival charges, claims, or is doing, or whether a conclusion about them is fair: positioning, pricing, features, reviews, SEO, observed facts kept apart from inference. For comparison pages, see competitors. For battle cards, see sales-enablement. For accounts you sell to, see prospecting. For how a competitor grew, see reverse-engineer-marketing."
+disable-model-invocation: true
 metadata:
-  version: 2.1.8
+  version: 2.1.9
 ---
 
 # Competitor Profiling
@@ -429,14 +430,14 @@ Only ask if not answered by context or input:
 
 ## Related Skills
 
-- **competitors**: For creating comparison/alternative pages from these profiles
-- **reverse-engineer-marketing**: For a dated teardown of how a competitor grew, which moves lined up with growth, and plays to copy
-- **prospecting**: For broader list-building qualification (this skill does deep research on specific accounts; prospecting builds the initial list)
-- **customer-research**: For mining reviews and community sentiment in depth
-- **content-strategy**: For using competitor content gaps to plan your own content
-- **seo-audit**: For auditing your own site relative to competitors
-- **link-building**: For turning competitors' referring domains into a link gap prospect list
-- **sales-enablement**: For turning profiles into battle cards and sales collateral
-- **ads**: For analyzing competitor ad strategies
-- **pricing**: For deeper pricing analysis informed by competitor profiles
-- **marketing-plan**: For sizing the market (TAM/SAM/SOM) with its market-sizing reference, including competitor-led estimates
+- [competitors](../competitors/SKILL.md): For creating comparison/alternative pages from these profiles
+- [reverse-engineer-marketing](../reverse-engineer-marketing/SKILL.md): For a dated teardown of how a competitor grew, which moves lined up with growth, and plays to copy
+- [prospecting](../prospecting/SKILL.md): For broader list-building qualification (this skill does deep research on specific accounts; prospecting builds the initial list)
+- [customer-research](../customer-research/SKILL.md): For mining reviews and community sentiment in depth
+- [content-strategy](../content-strategy/SKILL.md): For using competitor content gaps to plan your own content
+- [seo-audit](../seo-audit/SKILL.md): For auditing your own site relative to competitors
+- [link-building](../link-building/SKILL.md): For turning competitors' referring domains into a link gap prospect list
+- [sales-enablement](../sales-enablement/SKILL.md): For turning profiles into battle cards and sales collateral
+- [ads](../ads/SKILL.md): For analyzing competitor ad strategies
+- [pricing](../pricing/SKILL.md): For deeper pricing analysis informed by competitor profiles
+- [marketing-plan](../marketing-plan/SKILL.md): For sizing the market (TAM/SAM/SOM) with its market-sizing reference, including competitor-led estimates

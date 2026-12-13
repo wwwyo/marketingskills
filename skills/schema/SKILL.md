@@ -1,8 +1,9 @@
 ---
 name: schema
 description: "When the user wants to add, fix, or validate schema markup (JSON-LD), or asks which type fits a page or whether some markup is allowed: product, review, recipe, FAQ, rich result eligibility (FAQ no longer earns Google rich results), Search Console errors. For broader SEO, see seo-audit. For AI search, see ai-seo."
+disable-model-invocation: true
 metadata:
-  version: 2.0.5
+  version: 2.0.6
 ---
 
 # Schema Markup
@@ -185,7 +186,7 @@ You can combine multiple schema types on one page using `@graph`:
 
 ## Related Skills
 
-- **seo-audit**: For overall SEO including schema review
-- **ai-seo**: For AI search optimization (schema helps AI understand content)
-- **programmatic-seo**: For templated schema at scale
-- **site-architecture**: For breadcrumb structure and navigation schema planning
+- [seo-audit](../seo-audit/SKILL.md): For overall SEO including schema review
+- [ai-seo](../ai-seo/SKILL.md): For AI search optimization (schema helps AI understand content)
+- [programmatic-seo](../programmatic-seo/SKILL.md): For templated schema at scale
+- [site-architecture](../site-architecture/SKILL.md): For breadcrumb structure and navigation schema planning

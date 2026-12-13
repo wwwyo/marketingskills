@@ -1,8 +1,9 @@
 ---
 name: cold-email
 description: "When the user wants to write or run B2B cold outbound, or asks whether an opener, reason to reach out, or email works or why nobody replies: cold emails, follow-ups, sending domains, deliverability, LinkedIn, cadences. Send from secondary domains, verify lists first, turn off open tracking, stop every channel when a prospect replies. No AI tells like 'it's not X, it's Y'. For the list, see prospecting. For lifecycle email, see emails. For call scripts, see sales-enablement."
+disable-model-invocation: true
 metadata:
-  version: 2.2.4
+  version: 2.2.5
 ---
 
 # Cold Email Writing
@@ -158,7 +159,7 @@ Before presenting, gut-check:
   - Self-answered questions ("The result? 40% more meetings.") and colon reveals. A real question you want them to answer is fine
   - Stock phrases: "Here's the thing," "I'll be honest," "Quick question" as an opener, "Say goodbye to," "Unlock," "Take it to the next level"
   - Em dashes
-  - For the full blacklist, use the **copywriting** skill's AI-tells reference
+  - For the full blacklist, use the [copywriting](../copywriting/SKILL.md) skill's AI-tells reference
 - HTML, images, or multiple links
 - Fake "Re:" or "Fwd:" subject lines
 - Identical templates with only {{FirstName}} swapped
@@ -204,11 +205,11 @@ Instantly's webhooks (reply received, lead interested, bounced, unsubscribed) ar
 
 ## Related Skills
 
-- **prospecting**: For building and qualifying the prospect list, signals, enrichment, verification, and account research — the natural upstream step before cold-email
-- **copywriting**: For landing pages and web copy
-- **emails**: For lifecycle/nurture email sequences (not cold outreach)
-- **social**: For LinkedIn and social posts
-- **product-marketing**: For establishing foundational positioning
-- **revops**: For lead scoring, routing, pipeline management, and the outbound stage model
-- **sales-enablement**: For cold call scripts, voicemails, and deal-stage objections
-- **marketing-loops**: For running outbound on a schedule (signal sweeps, reply triage, domain health, sequence reviews)
+- [prospecting](../prospecting/SKILL.md): For building and qualifying the prospect list, signals, enrichment, verification, and account research — the natural upstream step before cold-email
+- [copywriting](../copywriting/SKILL.md): For landing pages and web copy
+- [emails](../emails/SKILL.md): For lifecycle/nurture email sequences (not cold outreach)
+- [social](../social/SKILL.md): For LinkedIn and social posts
+- [product-marketing](../product-marketing/SKILL.md): For establishing foundational positioning
+- [revops](../revops/SKILL.md): For lead scoring, routing, pipeline management, and the outbound stage model
+- [sales-enablement](../sales-enablement/SKILL.md): For cold call scripts, voicemails, and deal-stage objections
+- [marketing-loops](../marketing-loops/SKILL.md): For running outbound on a schedule (signal sweeps, reply triage, domain health, sequence reviews)

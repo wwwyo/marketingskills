@@ -1,8 +1,9 @@
 ---
 name: image
 description: "When the user wants to create, generate, edit, or optimize marketing images, or asks which approach to take (generate, design, or photograph): blog heroes, social graphics, product mockups, banners, OG images. For ad images, see ad-creative. For video, see video."
+disable-model-invocation: true
 metadata:
-  version: 2.0.6
+  version: 2.0.7
 ---
 
 # Image
@@ -331,10 +332,10 @@ Generate OG images programmatically for pages with dynamic content (blog posts, 
 
 ## Related Skills
 
-- **ad-creative**: For paid ad image creative, platform-specific ad specs, and scaled ad production
-- **video**: For AI video production and programmatic video
-- **social**: For what to post and content strategy
-- **cro**: For image placement and conversion optimization on landing pages
-- **seo-audit**: For image SEO (alt text, file names, lazy loading)
-- **aso**: For app store screenshot specs and optimization
-- **directory-submissions**: For Product Hunt gallery images and directory listing visuals
+- [ad-creative](../ad-creative/SKILL.md): For paid ad image creative, platform-specific ad specs, and scaled ad production
+- [video](../video/SKILL.md): For AI video production and programmatic video
+- [social](../social/SKILL.md): For what to post and content strategy
+- [cro](../cro/SKILL.md): For image placement and conversion optimization on landing pages
+- [seo-audit](../seo-audit/SKILL.md): For image SEO (alt text, file names, lazy loading)
+- [aso](../aso/SKILL.md): For app store screenshot specs and optimization
+- [directory-submissions](../directory-submissions/SKILL.md): For Product Hunt gallery images and directory listing visuals

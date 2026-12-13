@@ -1,8 +1,9 @@
 ---
 name: lead-magnets
 description: "When the user wants to plan or improve a lead magnet, or asks what to give away for emails or how much to ask in return (gating, form fields): checklists, templates, ebooks, gated guides, content upgrades. For interactive tools, see free-tools. For the follow-up sequence, see emails. For popups that capture emails, see popups."
+disable-model-invocation: true
 metadata:
-  version: 2.1.4
+  version: 2.1.5
 ---
 
 # Lead Magnets
@@ -118,7 +119,7 @@ Goal: Help implement. Remove friction to purchase.
 | Template | "Ready-to-Use Sales Email Templates" |
 | Free trial | "14-Day Free Trial" |
 | Implementation guide | "Migration Checklist: Switch in 30 Minutes" |
-| ROI calculator | "Calculate Your Savings" (→ see **free-tools**) |
+| ROI calculator | "Calculate Your Savings" (→ see [free-tools](../free-tools/SKILL.md)) |
 
 ---
 
@@ -149,8 +150,8 @@ Rule of thumb: Ask for the minimum needed. Every extra field reduces conversion 
 - Add social proof: "Downloaded by 5,000+ marketers"
 - Reduce risk: "No spam. Unsubscribe anytime."
 
-**For form optimization**: See **cro** skill
-**For popup implementation**: See **popups** skill
+**For form optimization**: See [cro](../cro/SKILL.md) skill
+**For popup implementation**: See [popups](../popups/SKILL.md) skill
 
 ---
 
@@ -165,7 +166,7 @@ Rule of thumb: Ask for the minimum needed. Every extra field reduces conversion 
 5. **Form** — Minimal fields, clear CTA button
 6. **FAQ** — Address hesitations (Is it really free? What format?)
 
-**For landing page optimization**: See **cro** skill
+**For landing page optimization**: See [cro](../cro/SKILL.md) skill
 
 ### Delivery Methods
 
@@ -300,12 +301,12 @@ When creating a lead magnet strategy, provide:
 
 ## Related Skills
 
-- **free-tools**: For interactive tools as lead magnets (calculators, graders, quizzes)
-- **copywriting**: For writing the lead magnet content itself
-- **emails**: For nurture sequences after lead capture
-- **cro**: For optimizing lead magnet landing pages and capture forms
-- **popups**: For popup-based lead capture
-- **content-strategy**: For content planning and topic selection
-- **analytics**: For measuring lead magnet performance
-- **ads**: For paid promotion of lead magnets
-- **social**: For social media promotion
+- [free-tools](../free-tools/SKILL.md): For interactive tools as lead magnets (calculators, graders, quizzes)
+- [copywriting](../copywriting/SKILL.md): For writing the lead magnet content itself
+- [emails](../emails/SKILL.md): For nurture sequences after lead capture
+- [cro](../cro/SKILL.md): For optimizing lead magnet landing pages and capture forms
+- [popups](../popups/SKILL.md): For popup-based lead capture
+- [content-strategy](../content-strategy/SKILL.md): For content planning and topic selection
+- [analytics](../analytics/SKILL.md): For measuring lead magnet performance
+- [ads](../ads/SKILL.md): For paid promotion of lead magnets
+- [social](../social/SKILL.md): For social media promotion

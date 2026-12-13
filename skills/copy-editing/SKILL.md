@@ -1,8 +1,9 @@
 ---
 name: copy-editing
 description: "When the user wants to edit, tighten, proofread, or refresh existing copy, or asks whether to keep, cut, or change a line in it, without rewriting from scratch. Every edit removes AI tells: 'it's not X, it's Y' reveals, 'no X, no Y, no Z' lists, and sentences that trail into extra comma clauses. A request to fix one line gets a point edit to that line only. For new copy, see copywriting."
+disable-model-invocation: true
 metadata:
-  version: 2.2.4
+  version: 2.2.5
 ---
 
 # Copy Editing
@@ -382,7 +383,7 @@ Run this on every edit, after the sweeps. A reader who spots an AI tell tends to
 
 **Leave these alone:** FAQ questions, a single "No card required" by the CTA, a list of three when there really are three features, and a clause after a comma that adds a new fact ("Imports run nightly, keeping your existing IDs").
 
-For the full blacklist with examples, use the **copywriting** skill's AI-tells reference.
+For the full blacklist with examples, use the [copywriting](../copywriting/SKILL.md) skill's AI-tells reference.
 
 ---
 
@@ -474,10 +475,10 @@ Copy editing isn't just for new content. Existing pages decay over time — outd
 
 ## Related Skills
 
-- **copywriting**: For writing new copy from scratch (use this skill to edit after your first draft is complete)
-- **cro**: For broader page optimization beyond copy
-- **marketing-psychology**: For understanding why certain edits improve conversion
-- **ab-testing**: For testing copy variations
+- [copywriting](../copywriting/SKILL.md): For writing new copy from scratch (use this skill to edit after your first draft is complete)
+- [cro](../cro/SKILL.md): For broader page optimization beyond copy
+- [marketing-psychology](../marketing-psychology/SKILL.md): For understanding why certain edits improve conversion
+- [ab-testing](../ab-testing/SKILL.md): For testing copy variations
 
 ---
 

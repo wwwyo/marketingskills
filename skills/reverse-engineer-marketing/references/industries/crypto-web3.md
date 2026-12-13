@@ -69,12 +69,12 @@ Load this pack for exchanges, wallets, DeFi protocols, layer-1 and layer-2 netwo
 
 | Play | Run it with |
 |---|---|
-| A referral program with on-chain or account rewards | **referrals** |
-| Integration and partner listings that bring distribution | **co-marketing** |
-| A founder-led presence on X with build-in-public updates | **social** |
-| Docs and guides that rank for "how to" searches in the category | **content-strategy**, **programmatic-seo** |
-| A community program with clear roles and recognition | **community-marketing** |
-| A launch sequence for new features, chains, or seasons | **launch** |
+| A referral program with on-chain or account rewards | [referrals](../../../referrals/SKILL.md) |
+| Integration and partner listings that bring distribution | [co-marketing](../../../co-marketing/SKILL.md) |
+| A founder-led presence on X with build-in-public updates | [social](../../../social/SKILL.md) |
+| Docs and guides that rank for "how to" searches in the category | [content-strategy](../../../content-strategy/SKILL.md), [programmatic-seo](../../../programmatic-seo/SKILL.md) |
+| A community program with clear roles and recognition | [community-marketing](../../../community-marketing/SKILL.md) |
+| A launch sequence for new features, chains, or seasons | [launch](../../../launch/SKILL.md) |
 
 ## Metrics to Ask About
 

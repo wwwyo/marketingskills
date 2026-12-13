@@ -67,13 +67,13 @@ Load this pack for hotels, vacation rentals, restaurants and chains, and travel 
 
 | Play | Run it with |
 |---|---|
-| A member rate or direct-booking perk promoted on the booking page | **offers**, **cro** |
-| A loyalty program built around repeat visits | **referrals**, **emails** |
-| Location pages with local content, menus, and schema | **programmatic-seo**, **schema** |
-| A creator program for local food or travel creators | **influencer-marketing** |
-| Seasonal and event campaigns to fill slow periods | **events**, **emails** |
-| An email and SMS capture offer on the site | **popups**, **sms** |
-| A review request flow after every stay or meal | **referrals** |
+| A member rate or direct-booking perk promoted on the booking page | [offers](../../../offers/SKILL.md), [cro](../../../cro/SKILL.md) |
+| A loyalty program built around repeat visits | [referrals](../../../referrals/SKILL.md), [emails](../../../emails/SKILL.md) |
+| Location pages with local content, menus, and schema | [programmatic-seo](../../../programmatic-seo/SKILL.md), [schema](../../../schema/SKILL.md) |
+| A creator program for local food or travel creators | [influencer-marketing](../../../influencer-marketing/SKILL.md) |
+| Seasonal and event campaigns to fill slow periods | [events](../../../events/SKILL.md), [emails](../../../emails/SKILL.md) |
+| An email and SMS capture offer on the site | [popups](../../../popups/SKILL.md), [sms](../../../sms/SKILL.md) |
+| A review request flow after every stay or meal | [referrals](../../../referrals/SKILL.md) |
 
 ## Metrics to Ask About
 

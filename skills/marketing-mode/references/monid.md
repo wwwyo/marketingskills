@@ -10,7 +10,7 @@ Reach for Monid only after the free sources. Use the Marketing tools (App Store,
 - X when FxTwitter search comes back empty or fails, and you need fuller coverage.
 - Google search results and SERP features for a query.
 - Scraping a page or a list of pages a fetch cannot read.
-- Finding or enriching people and companies (emails, roles, firmographics) for **prospecting** or **cold-email**.
+- Finding or enriching people and companies (emails, roles, firmographics) for [prospecting](../../prospecting/SKILL.md) or [cold-email](../../cold-email/SKILL.md).
 
 ## How to run it
 

@@ -1,8 +1,9 @@
 ---
 name: social
 description: "When the user wants organic social content for LinkedIn, X, Instagram, TikTok, or Facebook, or asks what to post, which format to favor, or from which account: posts, threads, carousels, short-form video scripts, calendars, build-in-public posts from commits, listening. No AI tells like 'it's not X, it's Y' or broetry. For content strategy, see content-strategy. For paid ads, see ad-creative. For press, see public-relations."
+disable-model-invocation: true
 metadata:
-  version: 2.5.6
+  version: 2.5.7
 ---
 
 # Social Content
@@ -131,7 +132,7 @@ Social-specific tells:
 - **Manufactured vulnerability**: "I'll be honest, I was terrified..." with no real story behind it.
 - **Emoji as bullets**: 🚀 ✅ 💡 leading every line.
 
-Keep fragments and lists of three to one per post. For the full blacklist, use the **copywriting** skill's AI-tells reference.
+Keep fragments and lists of three to one per post. For the full blacklist, use the [copywriting](../copywriting/SKILL.md) skill's AI-tells reference.
 
 **For build-in-public posts from the commit log** (after a release, a merged PR or a deploy): See [references/ship-post.md](references/ship-post.md). It reads the git log and diff, asks the developer what changed for users, and drafts one X post and one subreddit post with hard rules: no number that isn't in the commits or the developer's answer, no claims about user behaviour nobody reported, drafts only.
 
@@ -458,8 +459,8 @@ Tools: CapCut (free), Descript, Captions.ai, Premiere Pro
 
 ## Related Skills
 
-- **copywriting**: For longer-form content that feeds social
-- **launch**: For coordinating social with launches
-- **reverse-engineer-marketing**: For reading a company's content patterns, house style, and formulas across every channel
-- **emails**: For nurturing social audience via email
-- **marketing-psychology**: For understanding what drives engagement
+- [copywriting](../copywriting/SKILL.md): For longer-form content that feeds social
+- [launch](../launch/SKILL.md): For coordinating social with launches
+- [reverse-engineer-marketing](../reverse-engineer-marketing/SKILL.md): For reading a company's content patterns, house style, and formulas across every channel
+- [emails](../emails/SKILL.md): For nurturing social audience via email
+- [marketing-psychology](../marketing-psychology/SKILL.md): For understanding what drives engagement

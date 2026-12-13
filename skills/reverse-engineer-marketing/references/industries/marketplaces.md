@@ -66,13 +66,13 @@ Load this pack for two-sided or multi-sided marketplaces and gig platforms. A ma
 
 | Play | Run it with |
 |---|---|
-| Programmatic pages per service and city, with real supply data on each | **programmatic-seo** |
-| A supply-side referral bonus in the thinnest markets | **referrals** |
-| A launch sequence per city: supply first, then local demand | **launch** |
-| Lead capture or waitlist on empty search results | **popups**, **cro** |
-| A guarantee that removes the buyer's main risk | **offers** |
-| Supply recruiting ads with earnings-first copy | **ads**, **ad-creative** |
-| Supply-side community for retention and word of mouth | **community-marketing** |
+| Programmatic pages per service and city, with real supply data on each | [programmatic-seo](../../../programmatic-seo/SKILL.md) |
+| A supply-side referral bonus in the thinnest markets | [referrals](../../../referrals/SKILL.md) |
+| A launch sequence per city: supply first, then local demand | [launch](../../../launch/SKILL.md) |
+| Lead capture or waitlist on empty search results | [popups](../../../popups/SKILL.md), [cro](../../../cro/SKILL.md) |
+| A guarantee that removes the buyer's main risk | [offers](../../../offers/SKILL.md) |
+| Supply recruiting ads with earnings-first copy | [ads](../../../ads/SKILL.md), [ad-creative](../../../ad-creative/SKILL.md) |
+| Supply-side community for retention and word of mouth | [community-marketing](../../../community-marketing/SKILL.md) |
 
 ## Metrics to Ask About
 

@@ -66,13 +66,13 @@ Load this pack for marketing, design, and development agencies, IT services and 
 
 | Play | Run it with |
 |---|---|
-| Niche positioning for one industry or platform | **product-marketing**, **copywriting** |
-| Productized, fixed-price offers with a clear scope | **offers**, **pricing** |
-| Founder-led content on one channel | **social**, **content-strategy** |
-| Partner directory listings and tier upgrades | **co-marketing**, **directory-submissions** |
-| A case study program by industry | **sales-enablement** |
-| A client and partner referral program | **referrals** |
-| Targeted outbound to a defined account list | **prospecting**, **cold-email** |
+| Niche positioning for one industry or platform | [product-marketing](../../../product-marketing/SKILL.md), [copywriting](../../../copywriting/SKILL.md) |
+| Productized, fixed-price offers with a clear scope | [offers](../../../offers/SKILL.md), [pricing](../../../pricing/SKILL.md) |
+| Founder-led content on one channel | [social](../../../social/SKILL.md), [content-strategy](../../../content-strategy/SKILL.md) |
+| Partner directory listings and tier upgrades | [co-marketing](../../../co-marketing/SKILL.md), [directory-submissions](../../../directory-submissions/SKILL.md) |
+| A case study program by industry | [sales-enablement](../../../sales-enablement/SKILL.md) |
+| A client and partner referral program | [referrals](../../../referrals/SKILL.md) |
+| Targeted outbound to a defined account list | [prospecting](../../../prospecting/SKILL.md), [cold-email](../../../cold-email/SKILL.md) |
 
 ## Metrics to Ask About
 

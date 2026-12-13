@@ -65,13 +65,13 @@ Load this pack when the target grows by selling franchises: restaurant, fitness,
 
 | Play | Run it with |
 |---|---|
-| Location page system with per-unit content and reviews | **programmatic-seo**, **schema** |
-| Investor webinar and Discovery Day program | **events**, **emails** |
-| Franchise development site built around unit economics | **copywriting**, **cro** |
-| Local marketing playbook and templates for franchisees | **marketing-plan**, **ad-creative** |
-| Broker and portal channel with tracked cost per sale | **revops**, **attribution** |
-| Franchisee referral program for new owners | **referrals** |
-| Review consistency program across units | **referrals**, **social** |
+| Location page system with per-unit content and reviews | [programmatic-seo](../../../programmatic-seo/SKILL.md), [schema](../../../schema/SKILL.md) |
+| Investor webinar and Discovery Day program | [events](../../../events/SKILL.md), [emails](../../../emails/SKILL.md) |
+| Franchise development site built around unit economics | [copywriting](../../../copywriting/SKILL.md), [cro](../../../cro/SKILL.md) |
+| Local marketing playbook and templates for franchisees | [marketing-plan](../../../marketing-plan/SKILL.md), [ad-creative](../../../ad-creative/SKILL.md) |
+| Broker and portal channel with tracked cost per sale | [revops](../../../revops/SKILL.md), [attribution](../../../attribution/SKILL.md) |
+| Franchisee referral program for new owners | [referrals](../../../referrals/SKILL.md) |
+| Review consistency program across units | [referrals](../../../referrals/SKILL.md), [social](../../../social/SKILL.md) |
 
 ## Metrics to Ask About
 

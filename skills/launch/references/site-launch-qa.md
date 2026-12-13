@@ -15,7 +15,7 @@ Run it in three passes: before the switch, at the switch, and in the first two w
 **Forms and conversions**
 - [ ] Submit every form with a test entry and confirm it reaches the inbox, CRM, or tool it should
 - [ ] Confirmation messages and redirects work, and spam protection doesn't block real submissions
-- [ ] Conversion tracking fires on the confirmed submission, not the button click (the `conversion-tracking` skill covers the setup and the test)
+- [ ] Conversion tracking fires on the confirmed submission, not the button click (the [conversion-tracking](../../conversion-tracking/SKILL.md) skill covers the setup and the test)
 - [ ] Analytics is installed once, on every page, with internal traffic filtered
 - [ ] Consent banner works and tags respect it
 
@@ -25,7 +25,7 @@ Run it in three passes: before the switch, at the switch, and in the first two w
 - [ ] Staging is `noindex` or password-protected, and production is **not** (the most common launch-day SEO failure is shipping the staging `noindex`)
 - [ ] `robots.txt` allows the pages you want indexed; the XML sitemap lists production URLs
 - [ ] Structured data validates (Rich Results Test for Google features, Schema Markup Validator for everything else)
-- [ ] For a migration: the redirect map is loaded and tested on a sample of old URLs (see the `site-architecture` skill's platforms and migration reference)
+- [ ] For a migration: the redirect map is loaded and tested on a sample of old URLs (see the [site-architecture](../../site-architecture/SKILL.md) skill's platforms and migration reference)
 
 **Performance and access**
 - [ ] Core Web Vitals are acceptable on the key templates, on mobile

@@ -67,12 +67,12 @@ Legal status varies by jurisdiction and product and changes frequently. Treat ev
 
 | Play | Run it with |
 |---|---|
-| A launch playbook per new market, with a dated offer and partner plan | **launch**, **offers** |
-| An affiliate program with clear, compliant terms | **referrals** |
-| Market-specific landing pages with local teams and events | **programmatic-seo**, **site-architecture** |
-| Partnership and sponsorship activations with trackable codes | **co-marketing**, **attribution** |
-| Lifecycle promos tied to the sports calendar | **emails**, **sms** |
-| Comparison and review site presence | **competitors**, **link-building** |
+| A launch playbook per new market, with a dated offer and partner plan | [launch](../../../launch/SKILL.md), [offers](../../../offers/SKILL.md) |
+| An affiliate program with clear, compliant terms | [referrals](../../../referrals/SKILL.md) |
+| Market-specific landing pages with local teams and events | [programmatic-seo](../../../programmatic-seo/SKILL.md), [site-architecture](../../../site-architecture/SKILL.md) |
+| Partnership and sponsorship activations with trackable codes | [co-marketing](../../../co-marketing/SKILL.md), [attribution](../../../attribution/SKILL.md) |
+| Lifecycle promos tied to the sports calendar | [emails](../../../emails/SKILL.md), [sms](../../../sms/SKILL.md) |
+| Comparison and review site presence | [competitors](../../../competitors/SKILL.md), [link-building](../../../link-building/SKILL.md) |
 
 ## Metrics to Ask About
 

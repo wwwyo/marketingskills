@@ -1,8 +1,9 @@
 ---
 name: ab-testing
 description: "When the user wants to plan, run, or read A/B tests, or asks a judgement call on one: is the result real, can we stop, which version won, is this worth testing at all: sample size, duration, significance, hypotheses, and experiment backlogs. For tracking setup, see analytics. For page-level conversion fixes, see cro."
+disable-model-invocation: true
 metadata:
-  version: 2.0.7
+  version: 2.0.8
 ---
 
 # A/B Test Setup
@@ -356,6 +357,6 @@ Over time, your playbook becomes a library of proven growth patterns specific to
 
 ## Related Skills
 
-- **cro**: For generating test ideas based on CRO principles
-- **analytics**: For setting up test measurement
-- **copywriting**: For creating variant copy
+- [cro](../cro/SKILL.md): For generating test ideas based on CRO principles
+- [analytics](../analytics/SKILL.md): For setting up test measurement
+- [copywriting](../copywriting/SKILL.md): For creating variant copy

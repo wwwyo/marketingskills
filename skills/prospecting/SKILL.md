@@ -1,8 +1,9 @@
 ---
 name: prospecting
 description: "When the user wants to find and qualify prospects for outbound, or asks who to target first, which signal to prioritize, or where to spot buyers with the problem: buying signals, enrichment, verification, account research. Verify emails before a sequence, never scrape LinkedIn: define audiences in Sales Navigator and pull contacts from licensed data. For outreach, see cold-email. For competitor research, see competitor-profiling."
+disable-model-invocation: true
 metadata:
-  version: 1.5.3
+  version: 1.5.4
 ---
 
 # Prospecting
@@ -268,10 +269,10 @@ For implementation, see the [tools registry](https://github.com/coreyhaines31/ma
 
 ## Related Skills
 
-- **cold-email**: For writing outbound sequences against the qualified list (the natural next step after prospecting)
-- **customer-research**: For understanding why current customers buy — informs the ICP definition
-- **competitor-profiling**: For researching competitors. Research on accounts you're selling to lives here, in [references/account-research.md](references/account-research.md)
-- **revops**: For lead routing, lifecycle, and CRM handoff after prospecting
-- **sales-enablement**: For battle cards and one-pagers used in the outreach
-- **directory-submissions**: For inbound discovery surfaces (the prospects might find you back)
-- **product-marketing**: For the ICP definition that anchors every prospecting engagement
+- [cold-email](../cold-email/SKILL.md): For writing outbound sequences against the qualified list (the natural next step after prospecting)
+- [customer-research](../customer-research/SKILL.md): For understanding why current customers buy — informs the ICP definition
+- [competitor-profiling](../competitor-profiling/SKILL.md): For researching competitors. Research on accounts you're selling to lives here, in [references/account-research.md](references/account-research.md)
+- [revops](../revops/SKILL.md): For lead routing, lifecycle, and CRM handoff after prospecting
+- [sales-enablement](../sales-enablement/SKILL.md): For battle cards and one-pagers used in the outreach
+- [directory-submissions](../directory-submissions/SKILL.md): For inbound discovery surfaces (the prospects might find you back)
+- [product-marketing](../product-marketing/SKILL.md): For the ICP definition that anchors every prospecting engagement

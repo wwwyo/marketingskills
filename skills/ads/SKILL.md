@@ -1,8 +1,9 @@
 ---
 name: ads
 description: "When the user wants to plan, run, or fix paid ads on Google, Meta, and LinkedIn, or asks a judgement call on them: are ads worth it, which channel or budget split, why CPA rose, kill or keep a campaign. End with facts, hypotheses, and missing data; label unavailable inputs MISSING instead of estimating. For ad copy, see ad-creative. For pixels and CAPI, see conversion-tracking. For landing pages, see cro."
+disable-model-invocation: true
 metadata:
-  version: 2.7.4
+  version: 2.7.5
 ---
 
 # Paid Ads
@@ -314,7 +315,7 @@ Use Meta to screen headlines fast, then prove the winner on the page:
 
 1. Screen a manageable set of headline hypotheses with enough traffic for each. Compare CTR alongside qualified conversions, cost, and sample sizes; a high-CTR headline can attract visitors who do not buy.
 2. Treat the apparent winner as a candidate. Ordinary ad variations with optimized delivery are exploratory; use an appropriate randomized ad experiment for a causal ad comparison. Account for multiple comparisons when screening many variants.
-3. Mirror the candidate's promise in a truthful landing-page variant, then run a fresh randomized landing-page test against the unchanged landing page. Keep incoming ads and traffic allocation consistent across page variants; predefine the primary conversion metric, guardrails, sample size, and stopping rule (see `ab-testing`).
+3. Mirror the candidate's promise in a truthful landing-page variant, then run a fresh randomized landing-page test against the unchanged landing page. Keep incoming ads and traffic allocation consistent across page variants; predefine the primary conversion metric, guardrails, sample size, and stopping rule (see [ab-testing](../ab-testing/SKILL.md)).
 4. Report the observed effect and uncertainty. There is no guaranteed minimum conversion lift; keep the original page when evidence does not justify replacing it.
 
 Message continuity is a useful hypothesis, but an ad result does not establish the effect of changing the page. Confirm it with new visitors rather than reusing the screening result as proof.
@@ -387,7 +388,7 @@ The most common scaling failure: a business at a 40 ROAS spending $5k/month, ref
 
 Before launching campaigns, ensure proper tracking and account setup.
 
-**For complete setup checklists by platform**: See [references/platform-setup-checklists.md](references/platform-setup-checklists.md). For conversion pixel installation and event setup, see the **conversion-tracking** skill.
+**For complete setup checklists by platform**: See [references/platform-setup-checklists.md](references/platform-setup-checklists.md). For conversion pixel installation and event setup, see the [conversion-tracking](../conversion-tracking/SKILL.md) skill.
 
 ### Universal Pre-Launch Checklist
 - [ ] Conversion tracking tested with real conversion
@@ -462,16 +463,16 @@ For implementation, see the [tools registry](https://github.com/coreyhaines31/ma
 | **LinkedIn Ads** | B2B, job title targeting | - | [linkedin-ads.md](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/linkedin-ads.md) |
 | **TikTok Ads** | Younger demographics, video | - | [tiktok-ads.md](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/tiktok-ads.md) |
 
-For tracking setup, see the **conversion-tracking** skill; tool guides: [ga4.md](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/ga4.md), [segment.md](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/segment.md)
+For tracking setup, see the [conversion-tracking](../conversion-tracking/SKILL.md) skill; tool guides: [ga4.md](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/ga4.md), [segment.md](https://github.com/coreyhaines31/marketingskills/blob/main/tools/integrations/segment.md)
 
 ---
 
 ## Related Skills
 
-- **ad-creative**: For generating and iterating ad headlines, descriptions, and creative at scale
-- **revops**: For the CRM side of ABM — lead scoring, routing, and the offline conversion loop
+- [ad-creative](../ad-creative/SKILL.md): For generating and iterating ad headlines, descriptions, and creative at scale
+- [revops](../revops/SKILL.md): For the CRM side of ABM — lead scoring, routing, and the offline conversion loop
 - **customer-research / competitor-profiling / positioning**: Voice-of-customer that feeds ad copy and angles; and turning an organic-teardown shortlist + the personas doc from [creative-research-automation.md](references/creative-research-automation.md) into full competitor dossiers and positioning
-- **copywriting**: For landing page copy that converts ad traffic
-- **conversion-tracking**: For pixel and conversion tag installation, CAPI and server-side delivery, and tracking audits. Launching without conversion tracking is the first strategy mistake above
-- **analytics / attribution**: The blended-CAC inputs behind [payback-period.md](references/payback-period.md); **pricing** sets the ARPU + plan structure that drive its Payback math (why blended LTV:CAC hides $9-vs-$999 variance)
+- [copywriting](../copywriting/SKILL.md): For landing page copy that converts ad traffic
+- [conversion-tracking](../conversion-tracking/SKILL.md): For pixel and conversion tag installation, CAPI and server-side delivery, and tracking audits. Launching without conversion tracking is the first strategy mistake above
+- **analytics / attribution**: The blended-CAC inputs behind [payback-period.md](references/payback-period.md); [pricing](../pricing/SKILL.md) sets the ARPU + plan structure that drive its Payback math (why blended LTV:CAC hides $9-vs-$999 variance)
 - **ab-testing / cro**: For landing page tests and post-click conversion rates that improve ROAS

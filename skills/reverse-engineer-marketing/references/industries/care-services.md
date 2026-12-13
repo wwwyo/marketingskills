@@ -65,13 +65,13 @@ Load this pack when the target provides care for people: senior living, home car
 
 | Play | Run it with |
 |---|---|
-| Guides for family decision makers (paying for care, choosing care) | **content-strategy**, **lead-magnets** |
-| Location pages with ratings, licensing, and real staff | **programmatic-seo**, **schema** |
-| Tour and open house program with follow-up | **events**, **emails** |
-| Professional referral partner program | **co-marketing**, **sales-enablement** |
-| Review program for families after move-in or enrollment | **referrals** |
-| Waitlist and capacity messaging for full locations | **cro**, **copywriting** |
-| Caregiver recruiting as a marketing channel | **ads**, **social** |
+| Guides for family decision makers (paying for care, choosing care) | [content-strategy](../../../content-strategy/SKILL.md), [lead-magnets](../../../lead-magnets/SKILL.md) |
+| Location pages with ratings, licensing, and real staff | [programmatic-seo](../../../programmatic-seo/SKILL.md), [schema](../../../schema/SKILL.md) |
+| Tour and open house program with follow-up | [events](../../../events/SKILL.md), [emails](../../../emails/SKILL.md) |
+| Professional referral partner program | [co-marketing](../../../co-marketing/SKILL.md), [sales-enablement](../../../sales-enablement/SKILL.md) |
+| Review program for families after move-in or enrollment | [referrals](../../../referrals/SKILL.md) |
+| Waitlist and capacity messaging for full locations | [cro](../../../cro/SKILL.md), [copywriting](../../../copywriting/SKILL.md) |
+| Caregiver recruiting as a marketing channel | [ads](../../../ads/SKILL.md), [social](../../../social/SKILL.md) |
 
 ## Metrics to Ask About
 

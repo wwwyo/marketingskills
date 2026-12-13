@@ -68,13 +68,13 @@ With approval, under the user's real identity:
 
 | Play | Run it with |
 |---|---|
-| Shorter quote flow with the price shown earlier | **cro**, **signup** |
-| State and line landing pages with real rate and coverage content | **programmatic-seo**, **seo-audit** |
-| Quote abandonment follow-up with compliant consent | **emails**, **sms** |
-| Embedded partnerships with companies that already own the moment of need | **co-marketing** |
-| Comparison and "best [line] insurance" placement | **competitors**, **public-relations** |
-| Bundling offer at quote and renewal | **offers**, **pricing** |
-| Calculators for coverage amounts and costs | **free-tools** |
+| Shorter quote flow with the price shown earlier | [cro](../../../cro/SKILL.md), [signup](../../../signup/SKILL.md) |
+| State and line landing pages with real rate and coverage content | [programmatic-seo](../../../programmatic-seo/SKILL.md), [seo-audit](../../../seo-audit/SKILL.md) |
+| Quote abandonment follow-up with compliant consent | [emails](../../../emails/SKILL.md), [sms](../../../sms/SKILL.md) |
+| Embedded partnerships with companies that already own the moment of need | [co-marketing](../../../co-marketing/SKILL.md) |
+| Comparison and "best [line] insurance" placement | [competitors](../../../competitors/SKILL.md), [public-relations](../../../public-relations/SKILL.md) |
+| Bundling offer at quote and renewal | [offers](../../../offers/SKILL.md), [pricing](../../../pricing/SKILL.md) |
+| Calculators for coverage amounts and costs | [free-tools](../../../free-tools/SKILL.md) |
 
 ## Metrics to Ask About
 
