@@ -22,7 +22,7 @@ Current versions of all skills. Agents can compare against local versions to che
 | copywriting | 2.3.6 | 2026-12-13 |
 | cro | 2.0.7 | 2026-12-13 |
 | customer-research | 2.0.9 | 2026-12-13 |
-| demand-research | 1.5.2 | 2026-12-13 |
+| demand-research | 1.5.3 | 2026-12-24 |
 | directory-submissions | 2.1.8 | 2026-12-13 |
 | emails | 2.1.8 | 2026-12-13 |
 | events | 1.0.4 | 2026-12-13 |
@@ -61,6 +61,10 @@ Current versions of all skills. Agents can compare against local versions to che
 | video | 2.4.4 | 2026-12-13 |
 
 ## Recent Changes
+
+### 2.16.15 (2026-12-24)
+
+- **demand-research** (1.5.2 → 1.5.3): cut from 5,941 to 1,409 characters. The opening check is a checklist, and tool names and settings stay in the find-demand playbook. What it looks for and how it judges is unchanged.
 
 ### 2.16.14 (2026-12-13)
 
