@@ -70,6 +70,10 @@ node scripts/check-versions.mjs --base origin/main
 
 It fails if a changed skill didn't bump `metadata.version`, if `VERSIONS.md` disagrees with any SKILL.md, if the repo version didn't bump (or has no `### x.y.z` block), or if a file in `references/` isn't linked from anywhere in its skill. Changes only under a skill's `evals/` don't need a bump, since they don't change what installed users get.
 
+### Length of this fork's own markdown
+
+The files listed in `scripts/markdown.lint.config.ts` hold at most 2,000 characters each (`bun run lint:md`, half-width counts as 0.5; code blocks, frontmatter and URLs are not counted). Add a skill or guide this fork creates to that list. Leave procedures to official docs and write what trips people up, as bullets or a checklist.
+
 ## Agent Skills Specification
 
 Skills follow the [Agent Skills spec](https://agentskills.io/specification.md).
