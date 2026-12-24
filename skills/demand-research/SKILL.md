@@ -18,6 +18,7 @@ Read `.agents/product-marketing.md` if it exists. Ask only for what is missing.
 - **Area:** if none is named, search wide. Do not lean toward the user's current projects.
 - **Build:** a static page, a site with a server, or a SaaS.
 - **Revenue:** paid features, not ads, unless the user says otherwise.
+- **Off limits:** areas the user will not touch. Leave them out from the start.
 
 ## 1. Complaints first
 

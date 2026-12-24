@@ -64,7 +64,7 @@ Current versions of all skills. Agents can compare against local versions to che
 
 ### 2.16.15 (2026-12-24)
 
-- **demand-research** (1.5.2 → 1.5.3): cut from 5,941 to 1,379 characters. The opening check is a checklist, and tool names and settings stay in the find-demand playbook. What it looks for and how it judges is unchanged.
+- **demand-research** (1.5.2 → 1.5.3): cut from 5,941 to 1,409 characters. The opening check is a checklist, and tool names and settings stay in the find-demand playbook. What it looks for and how it judges is unchanged.
 
 ### 2.16.14 (2026-12-13)
 
